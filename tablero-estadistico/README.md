@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 06 · Statistics Dashboard
+# No. 06 · Tablero estadístico
 
 **Registered state:** ◐ In development · **Front:** P2 Institutional management
 
@@ -27,7 +27,7 @@ To consolidate statistical information: active users and indicators by period, p
 | Step | State | Detail |
 | --- | --- | --- |
 | 1 · The before | ◌ No baseline | To document: Definition of active user and starting data |
-| 2 · What was done | ● Seen | Reached the account selector; no account chosen and no data seen |
+| 2 · What exists today | ● Seen | Reached the account selector; no account chosen and no data seen |
 | 3 · The after | ◌ To validate | No before/after comparison |
 | 4 · The evidence | ◐ Declared | Access: restricted |
 

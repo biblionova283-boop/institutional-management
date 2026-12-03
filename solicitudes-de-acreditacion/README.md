@@ -2,46 +2,46 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 07 · Acquisitions Dashboard
+# No. 11 · Solicitudes de acreditación
 
 **Registered state:** ◇ Planned · **Front:** P2 Institutional management
 
-> Dashboard to follow the budget for acquiring resources.
+> Route to request support in accreditation processes.
 
 ## For whom
 
-Library management and administrative areas.
+To document.
 
 ## Why it was created (per the registry)
 
-To follow the budget execution for printed and digital resources.
+To document.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
 ## Figures read
 
-- **0** linked reports (not found or not tested)
+- **0** automated flows confirmed (not found or not tested)
 
 ## Documentation route
 
 | Step | State | Detail |
 | --- | --- | --- |
-| 1 · The before | ◌ No baseline | To document: How budget execution was tracked |
-| 2 · What was done | ◐ Declared | Recorded as in development at the time consulted |
+| 1 · The before | ◌ No baseline | To document: How these requests were handled |
+| 2 · What exists today | ● Seen | The route appears in the service offer |
 | 3 · The after | ◌ To validate | No before/after comparison |
-| 4 · The evidence | ◌ To validate | Access: no link |
+| 4 · The evidence | ● Seen | Access: open |
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
 ## What was seen, what is declared and what is missing
 
-**◐ Declared**
+**● Seen**
 
-- Recorded as in development at the time consulted
+- The route appears in the service offer
 
 **◌ To validate**
 
-- Report, data sources, owner and planned date
+- Automation, owner and volume handled
 
 ---
 

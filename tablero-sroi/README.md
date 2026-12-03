@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 05 · Social Return Dashboard
+# No. 05 · Tablero SROI
 
 **Registered state:** ● In operation · **Front:** P2 Institutional management
 
@@ -34,7 +34,7 @@ To turn usage data into decisions and show the social value of the library.
 | Step | State | Detail |
 | --- | --- | --- |
 | 1 · The before | ◌ No baseline | To document: How resource use was valued |
-| 2 · What was done | ● Seen | Costs by resource and year, in two currencies |
+| 2 · What exists today | ● Seen | Costs by resource and year, in two currencies |
 | 3 · The after | ◌ To validate | No before/after comparison |
 | 4 · The evidence | ● Seen | Access: open |
 

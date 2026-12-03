@@ -14,14 +14,14 @@ Este repositorio reúne las fichas de 8 iniciativas de un conjunto de 14 servici
 
 | N.º | Iniciativa | Estado | Acceso a la evidencia |
 | --- | --- | --- | --- |
-| 05 | [Tablero de retorno social](social-return-dashboard/README.es.md) | ● En operación | abierta |
-| 06 | [Tablero estadístico](statistics-dashboard/README.es.md) | ◐ En desarrollo | restringida |
-| 07 | [Tablero de adquisiciones](acquisitions-dashboard/README.es.md) | ◇ En proyección | sin enlace |
-| 08 | [Asistente de catalogación con IA](ai-cataloguing-assistant/README.es.md) | ◐ En desarrollo | sin enlace |
-| 09 | [Solicitudes de reserva de espacios](space-booking-requests/README.es.md) | ● En operación | abierta |
-| 10 | [Solicitudes de marketing](marketing-requests/README.es.md) | ○ Por verificar | sin enlace |
-| 11 | [Solicitudes de acreditación](accreditation-requests/README.es.md) | ◇ En proyección | abierta |
-| 12 | [Solicitudes de formación de usuarios](user-training-requests/README.es.md) | ◇ En proyección | sin enlace |
+| 05 | [Tablero SROI](tablero-sroi/README.es.md) | ● En operación | abierta |
+| 06 | [Tablero estadístico](tablero-estadistico/README.es.md) | ◐ En desarrollo | restringida |
+| 07 | [Tablero de adquisiciones](tablero-de-adquisiciones/README.es.md) | ◇ En proyección | sin enlace |
+| 08 | [Catalog-IA](catalog-ia/README.es.md) | ◐ En desarrollo | sin enlace |
+| 09 | [Solicitudes de reserva de espacios](solicitudes-de-reserva-de-espacios/README.es.md) | ● En operación | abierta |
+| 10 | [Solicitudes de marketing](solicitudes-de-marketing/README.es.md) | ○ Por verificar | sin enlace |
+| 11 | [Solicitudes de acreditación](solicitudes-de-acreditacion/README.es.md) | ◇ En proyección | abierta |
+| 12 | [Solicitudes de formación de usuarios](solicitudes-de-formacion-de-usuarios/README.es.md) | ◇ En proyección | sin enlace |
 
 ## Cómo leer las fichas
 

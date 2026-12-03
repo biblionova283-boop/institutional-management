@@ -14,14 +14,14 @@ This repository gathers the sheets of 8 initiatives from a set of 14 digital ser
 
 | No. | Initiative | State | Access to the evidence |
 | --- | --- | --- | --- |
-| 05 | [Social Return Dashboard](social-return-dashboard/README.md) | ● In operation | open |
-| 06 | [Statistics Dashboard](statistics-dashboard/README.md) | ◐ In development | restricted |
-| 07 | [Acquisitions Dashboard](acquisitions-dashboard/README.md) | ◇ Planned | no link |
-| 08 | [AI Cataloguing Assistant](ai-cataloguing-assistant/README.md) | ◐ In development | no link |
-| 09 | [Space Booking Requests](space-booking-requests/README.md) | ● In operation | open |
-| 10 | [Marketing Requests](marketing-requests/README.md) | ○ To verify | no link |
-| 11 | [Accreditation Requests](accreditation-requests/README.md) | ◇ Planned | open |
-| 12 | [User Training Requests](user-training-requests/README.md) | ◇ Planned | no link |
+| 05 | [Tablero SROI](tablero-sroi/README.md) | ● In operation | open |
+| 06 | [Tablero estadístico](tablero-estadistico/README.md) | ◐ In development | restricted |
+| 07 | [Tablero de adquisiciones](tablero-de-adquisiciones/README.md) | ◇ Planned | no link |
+| 08 | [Catalog-IA](catalog-ia/README.md) | ◐ In development | no link |
+| 09 | [Solicitudes de reserva de espacios](solicitudes-de-reserva-de-espacios/README.md) | ● In operation | open |
+| 10 | [Solicitudes de marketing](solicitudes-de-marketing/README.md) | ○ To verify | no link |
+| 11 | [Solicitudes de acreditación](solicitudes-de-acreditacion/README.md) | ◇ Planned | open |
+| 12 | [Solicitudes de formación de usuarios](solicitudes-de-formacion-de-usuarios/README.md) | ◇ Planned | no link |
 
 ## How to read the sheets
 

@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 10 · Marketing Requests
+# No. 10 · Solicitudes de marketing
 
 **Registered state:** ○ To verify · **Front:** P2 Institutional management
 
@@ -27,7 +27,7 @@ To document.
 | Step | State | Detail |
 | --- | --- | --- |
 | 1 · The before | ◌ No baseline | To document: Scope and intake flow |
-| 2 · What was done | ● Seen | Mentioned among the self-service requests |
+| 2 · What exists today | ● Seen | Mentioned among the self-service requests |
 | 3 · The after | ◌ To validate | No before/after comparison |
 | 4 · The evidence | ◌ To validate | Access: no link |
 

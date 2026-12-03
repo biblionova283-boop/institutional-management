@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 09 · Space Booking Requests
+# No. 09 · Solicitudes de reserva de espacios
 
 **Registered state:** ● In operation · **Front:** P2 Institutional management
 
@@ -30,7 +30,7 @@ To speed up the scheduling of library spaces.
 | Step | State | Detail |
 | --- | --- | --- |
 | 1 · The before | ◌ No baseline | To document: Earlier response times |
-| 2 · What was done | ● Seen | Public service page |
+| 2 · What exists today | ● Seen | Public service page |
 | 3 · The after | ◌ To validate | No before/after comparison |
 | 4 · The evidence | ● Seen | Access: open |
 

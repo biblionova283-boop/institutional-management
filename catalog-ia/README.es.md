@@ -2,50 +2,46 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# N.º 06 · Tablero estadístico
+# N.º 08 · Catalog-IA
 
 **Estado registrado:** ◐ En desarrollo · **Frente:** P2 Gestión institucional
 
-> Tablero de indicadores de gestión de la biblioteca, en desarrollo.
+> Modelo de lenguaje que propone metadatos, materias y clasificación para los registros.
 
 ## Para quién
 
-Dirección de biblioteca y áreas de gestión.
+Personal de procesos técnicos.
 
 ## Por qué se creó (según el registro)
 
-Consolidar la información estadística: usuarios activos e indicadores por periodo, programa y tipo de usuario.
+Apoyar la catalogación de forma semiautomática, con validación humana prevista.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
 ## Datos leídos
 
-- **0** datos vistos (no encontrado o no probado)
+- **0** pruebas piloto registradas (no encontrado o no probado)
 
 ## Ruta de documentación
 
 | Paso | Estado | Detalle |
 | --- | --- | --- |
-| 1 · El antes | ◌ Sin línea base | Por documentar: Definición de usuario activo y datos de partida |
-| 2 · Lo que se hizo | ● Visto | Se llegó al selector de cuentas; sin cuenta elegida ni datos vistos |
+| 1 · El antes | ◌ Sin línea base | Por documentar: Tiempo por registro en la catalogación manual |
+| 2 · Lo que existe hoy | ◐ Declarado | Registrado en desarrollo; validación humana prevista |
 | 3 · El después | ◌ Por validar | Sin comparación antes/después |
-| 4 · La evidencia | ◐ Declarado | Acceso: restringida |
+| 4 · La evidencia | ◌ Por validar | Acceso: sin enlace |
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
 ## Qué se vio, qué se declara y qué falta
 
-**● Visto**
-
-- Se llegó al selector de cuentas; sin cuenta elegida ni datos vistos
-
 **◐ Declarado**
 
-- Previsto por periodo, programa y tipo de usuario
+- Registrado en desarrollo; validación humana prevista
 
 **◌ Por validar**
 
-- Acceso autorizado y definición de usuario activo
+- Muestra piloto, acuerdo con catalogación experta y tiempo por registro
 
 ---
 

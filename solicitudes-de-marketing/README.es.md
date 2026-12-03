@@ -27,7 +27,7 @@ Por documentar.
 | Paso | Estado | Detalle |
 | --- | --- | --- |
 | 1 · El antes | ◌ Sin línea base | Por documentar: Alcance y flujo de entrada |
-| 2 · Lo que se hizo | ● Visto | Mención entre las solicitudes autogestionables |
+| 2 · Lo que existe hoy | ● Visto | Mención entre las solicitudes autogestionables |
 | 3 · El después | ◌ Por validar | Sin comparación antes/después |
 | 4 · La evidencia | ◌ Por validar | Acceso: sin enlace |
 

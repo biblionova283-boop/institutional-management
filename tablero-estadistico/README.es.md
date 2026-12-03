@@ -2,46 +2,50 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# N.º 08 · Asistente de catalogación con IA
+# N.º 06 · Tablero estadístico
 
 **Estado registrado:** ◐ En desarrollo · **Frente:** P2 Gestión institucional
 
-> Modelo de lenguaje que propone metadatos, materias y clasificación para los registros.
+> Tablero de indicadores de gestión de la biblioteca, en desarrollo.
 
 ## Para quién
 
-Personal de procesos técnicos.
+Dirección de biblioteca y áreas de gestión.
 
 ## Por qué se creó (según el registro)
 
-Apoyar la catalogación de forma semiautomática, con validación humana prevista.
+Consolidar la información estadística: usuarios activos e indicadores por periodo, programa y tipo de usuario.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
 ## Datos leídos
 
-- **0** pruebas piloto registradas (no encontrado o no probado)
+- **0** datos vistos (no encontrado o no probado)
 
 ## Ruta de documentación
 
 | Paso | Estado | Detalle |
 | --- | --- | --- |
-| 1 · El antes | ◌ Sin línea base | Por documentar: Tiempo por registro en la catalogación manual |
-| 2 · Lo que se hizo | ◐ Declarado | Registrado en desarrollo; validación humana prevista |
+| 1 · El antes | ◌ Sin línea base | Por documentar: Definición de usuario activo y datos de partida |
+| 2 · Lo que existe hoy | ● Visto | Se llegó al selector de cuentas; sin cuenta elegida ni datos vistos |
 | 3 · El después | ◌ Por validar | Sin comparación antes/después |
-| 4 · La evidencia | ◌ Por validar | Acceso: sin enlace |
+| 4 · La evidencia | ◐ Declarado | Acceso: restringida |
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
 ## Qué se vio, qué se declara y qué falta
 
+**● Visto**
+
+- Se llegó al selector de cuentas; sin cuenta elegida ni datos vistos
+
 **◐ Declarado**
 
-- Registrado en desarrollo; validación humana prevista
+- Previsto por periodo, programa y tipo de usuario
 
 **◌ Por validar**
 
-- Muestra piloto, acuerdo con catalogación experta y tiempo por registro
+- Acceso autorizado y definición de usuario activo
 
 ---
 

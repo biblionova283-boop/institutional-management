@@ -27,7 +27,7 @@ Por documentar.
 | Paso | Estado | Detalle |
 | --- | --- | --- |
 | 1 · El antes | ◌ Sin línea base | Por documentar: Cómo se atendían estas solicitudes |
-| 2 · Lo que se hizo | ● Visto | La ruta figura en la oferta de servicios |
+| 2 · Lo que existe hoy | ● Visto | La ruta figura en la oferta de servicios |
 | 3 · El después | ◌ Por validar | Sin comparación antes/después |
 | 4 · La evidencia | ● Visto | Acceso: abierta |
 

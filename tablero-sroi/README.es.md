@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# N.º 05 · Tablero de retorno social
+# N.º 05 · Tablero SROI
 
 **Estado registrado:** ● En operación · **Frente:** P2 Gestión institucional
 
@@ -34,7 +34,7 @@ Convertir datos de uso en decisiones y evidenciar el valor social de la bibliote
 | Paso | Estado | Detalle |
 | --- | --- | --- |
 | 1 · El antes | ◌ Sin línea base | Por documentar: Cómo se valoraba el uso de los recursos |
-| 2 · Lo que se hizo | ● Visto | Costos por recurso y año, en dos monedas |
+| 2 · Lo que existe hoy | ● Visto | Costos por recurso y año, en dos monedas |
 | 3 · El después | ◌ Por validar | Sin comparación antes/después |
 | 4 · La evidencia | ● Visto | Acceso: abierta |
 

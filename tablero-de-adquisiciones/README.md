@@ -2,32 +2,32 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 08 · AI Cataloguing Assistant
+# No. 07 · Tablero de adquisiciones
 
-**Registered state:** ◐ In development · **Front:** P2 Institutional management
+**Registered state:** ◇ Planned · **Front:** P2 Institutional management
 
-> Language model that proposes metadata, subjects and classification for records.
+> Dashboard to follow the budget for acquiring resources.
 
 ## For whom
 
-Technical-processing staff.
+Library management and administrative areas.
 
 ## Why it was created (per the registry)
 
-To support cataloguing in a semi-automatic way, with human validation planned.
+To follow the budget execution for printed and digital resources.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
 ## Figures read
 
-- **0** pilot tests recorded (not found or not tested)
+- **0** linked reports (not found or not tested)
 
 ## Documentation route
 
 | Step | State | Detail |
 | --- | --- | --- |
-| 1 · The before | ◌ No baseline | To document: Time per record in manual cataloguing |
-| 2 · What was done | ◐ Declared | Recorded as in development; human validation planned |
+| 1 · The before | ◌ No baseline | To document: How budget execution was tracked |
+| 2 · What exists today | ◐ Declared | Recorded as in development at the time consulted |
 | 3 · The after | ◌ To validate | No before/after comparison |
 | 4 · The evidence | ◌ To validate | Access: no link |
 
@@ -37,11 +37,11 @@ To support cataloguing in a semi-automatic way, with human validation planned.
 
 **◐ Declared**
 
-- Recorded as in development; human validation planned
+- Recorded as in development at the time consulted
 
 **◌ To validate**
 
-- Pilot sample, agreement with expert cataloguing and time per record
+- Report, data sources, owner and planned date
 
 ---
 

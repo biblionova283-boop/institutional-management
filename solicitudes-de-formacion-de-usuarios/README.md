@@ -2,46 +2,46 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 11 · Accreditation Requests
+# No. 12 · Solicitudes de formación de usuarios
 
 **Registered state:** ◇ Planned · **Front:** P2 Institutional management
 
-> Route to request support in accreditation processes.
+> Flow to request library training sessions.
 
 ## For whom
 
-To document.
+Teachers, programmes and departments.
 
 ## Why it was created (per the registry)
 
-To document.
+To centralise and order training requests.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
 ## Figures read
 
-- **0** automated flows confirmed (not found or not tested)
+- **0** forms confirmed (not found or not tested)
 
 ## Documentation route
 
 | Step | State | Detail |
 | --- | --- | --- |
-| 1 · The before | ◌ No baseline | To document: How these requests were handled |
-| 2 · What was done | ● Seen | The route appears in the service offer |
+| 1 · The before | ◌ No baseline | To document: How training requests were received |
+| 2 · What exists today | ◐ Declared | Recorded as in development |
 | 3 · The after | ◌ To validate | No before/after comparison |
-| 4 · The evidence | ● Seen | Access: open |
+| 4 · The evidence | ◌ To validate | Access: no link |
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
 ## What was seen, what is declared and what is missing
 
-**● Seen**
+**◐ Declared**
 
-- The route appears in the service offer
+- Recorded as in development
 
 **◌ To validate**
 
-- Automation, owner and volume handled
+- Form, owner and go-live date
 
 ---
 

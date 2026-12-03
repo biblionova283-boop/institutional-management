@@ -30,7 +30,7 @@ Agilizar el agendamiento de los espacios de la biblioteca.
 | Paso | Estado | Detalle |
 | --- | --- | --- |
 | 1 · El antes | ◌ Sin línea base | Por documentar: Tiempos de respuesta previos |
-| 2 · Lo que se hizo | ● Visto | Página pública del servicio |
+| 2 · Lo que existe hoy | ● Visto | Página pública del servicio |
 | 3 · El después | ◌ Por validar | Sin comparación antes/después |
 | 4 · La evidencia | ● Visto | Acceso: abierta |
 

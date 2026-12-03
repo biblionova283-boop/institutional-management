@@ -27,7 +27,7 @@ Dar seguimiento a la ejecución presupuestal de recursos bibliográficos y digit
 | Paso | Estado | Detalle |
 | --- | --- | --- |
 | 1 · El antes | ◌ Sin línea base | Por documentar: Cómo se seguía la ejecución del presupuesto |
-| 2 · Lo que se hizo | ◐ Declarado | Registrado en desarrollo en el corte consultado |
+| 2 · Lo que existe hoy | ◐ Declarado | Registrado en desarrollo en el corte consultado |
 | 3 · El después | ◌ Por validar | Sin comparación antes/después |
 | 4 · La evidencia | ◌ Por validar | Acceso: sin enlace |
 
