@@ -33,6 +33,20 @@ To document.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## How it was built (technical)
+
+Only what the sources record; nothing is inferred.
+
+- ◐ Mentioned among the self-service requests on the hub page; at the cut of the earlier registry it was pending documentation.
+- ◌ Nothing about how it is built was seen.
+
+**Not documented yet, to confirm with the owner:**
+
+- ◌ Whether an operating form exists and what it connects to
+- ◌ Scope and owners
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## What was seen, what is declared and what is missing
 
 **● Seen**

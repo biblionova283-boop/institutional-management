@@ -33,6 +33,21 @@ Consolidar la información estadística: usuarios activos e indicadores por peri
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Cómo se construyó (técnico)
+
+Solo lo que registran las fuentes; no se infiere nada.
+
+- ◐ Un informe en Power BI, registrado en desarrollo, pensado para consolidar estadísticas de la biblioteca: usuarios activos e indicadores de gestión por periodo, programa y tipo de usuario.
+- ◌ El enlace es de acceso restringido (inicio de sesión institucional). Llegó al selector de cuentas; no se eligió ninguna cuenta ni se vieron datos del informe.
+
+**Aún sin documentar, por confirmar con quien lo gestiona:**
+
+- ◌ Fuentes de datos y frecuencia de actualización
+- ◌ La definición de «usuario activo»
+- ◌ Páginas y filtros del informe
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## Qué se vio, qué se declara y qué falta
 
 **● Visto**

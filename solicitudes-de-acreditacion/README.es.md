@@ -33,6 +33,20 @@ Por documentar.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Cómo se construyó (técnico)
+
+Solo lo que registran las fuentes; no se infiere nada.
+
+- ● La página institucional muestra que existe una ruta de solicitud.
+- ◌ No se demuestra que sea un flujo automatizado; en el corte del registro anterior figuraba pendiente.
+
+**Aún sin documentar, por confirmar con quien lo gestiona:**
+
+- ◌ Si el flujo está automatizado y con qué herramientas
+- ◌ Quién lo gestiona y cuántas solicitudes atiende
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## Qué se vio, qué se declara y qué falta
 
 **● Visto**

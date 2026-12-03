@@ -40,6 +40,22 @@ Convertir datos de uso en decisiones y evidenciar el valor social de la bibliote
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Cómo se construyó (técnico)
+
+Solo lo que registran las fuentes; no se infiere nada.
+
+- ● Un informe de Looker Studio, abierto públicamente sin iniciar sesión el 3 de diciembre de 2026, titulado como una vista de costo-beneficio de recursos de biblioteca, con una página principal y una pestaña de menú llamada «SROI».
+- ● Muestra el histórico de uso por recurso de 2020 a 2026 y dos tablas de costos por año en dos monedas.
+- ● Existen dos ID de informe distintos: el enlazado por el hub original y el enviado para esta revisión; se documentan como referencias separadas.
+- ◌ No se vio un cálculo de retorno social (método, supuestos, razón costo-beneficio) en la página leída; la pestaña «SROI» no se revisó.
+
+**Aún sin documentar, por confirmar con quien lo gestiona:**
+
+- ◌ La fuente de datos del informe y quién lo mantiene
+- ◌ El método SROI, los supuestos y el periodo
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## Qué se vio, qué se declara y qué falta
 
 **● Visto**

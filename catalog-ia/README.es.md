@@ -33,6 +33,20 @@ Apoyar la catalogación de forma semiautomática, con validación humana previst
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Cómo se construyó (técnico)
+
+Solo lo que registran las fuentes; no se infiere nada.
+
+- ◐ Registrado en desarrollo: un modelo de lenguaje para asignar metadatos, materias y clasificación Dewey de forma semiautomática en procesos técnicos.
+- ◌ No se vio evidencia pública de operación ni de cómo está construido.
+
+**Aún sin documentar, por confirmar con quien lo gestiona:**
+
+- ◌ Qué modelo se usa y cómo se invoca
+- ◌ La validación humana de cada registro y la tasa de acierto frente a catalogación manual
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## Qué se vio, qué se declara y qué falta
 
 **◐ Declarado**

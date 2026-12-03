@@ -33,6 +33,20 @@ To centralise and order training requests.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## How it was built (technical)
+
+Only what the sources record; nothing is inferred.
+
+- ◐ Registered as in development; the purpose is to centralise training requests from teachers, programmes and units.
+- ◌ No evidence of operation or of how it is built was seen.
+
+**Not documented yet, to confirm with the owner:**
+
+- ◌ The entry form and what it connects to
+- ◌ Owner and planned go-live date
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## What was seen, what is declared and what is missing
 
 **◐ Declared**

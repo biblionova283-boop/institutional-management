@@ -33,6 +33,20 @@ To follow the budget execution for printed and digital resources.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## How it was built (technical)
+
+Only what the sources record; nothing is inferred.
+
+- ◐ Registered as in development; its purpose is to follow the acquisition budget for bibliographic and digital resources.
+- ◌ No report link or public evidence exists, so nothing about how it is built was seen.
+
+**Not documented yet, to confirm with the owner:**
+
+- ◌ The tool used, the data source and the report link
+- ◌ Who owns it and the planned date to go live
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## What was seen, what is declared and what is missing
 
 **◐ Declared**

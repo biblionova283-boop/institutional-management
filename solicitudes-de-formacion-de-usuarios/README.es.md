@@ -33,6 +33,20 @@ Centralizar y ordenar las solicitudes de capacitación.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Cómo se construyó (técnico)
+
+Solo lo que registran las fuentes; no se infiere nada.
+
+- ◐ Registrada en desarrollo; el propósito es centralizar las solicitudes de capacitación de docentes, programas y dependencias.
+- ◌ No se vio evidencia de operación ni de cómo está construida.
+
+**Aún sin documentar, por confirmar con quien lo gestiona:**
+
+- ◌ El formulario de entrada y a qué se conecta
+- ◌ Responsable y fecha prevista de puesta en operación
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## Qué se vio, qué se declara y qué falta
 
 **◐ Declarado**

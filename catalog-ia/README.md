@@ -33,6 +33,20 @@ To support cataloguing in a semi-automatic way, with human validation planned.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## How it was built (technical)
+
+Only what the sources record; nothing is inferred.
+
+- ◐ Registered as in development: a language model to assign metadata, subjects and Dewey classification semi-automatically in technical processes.
+- ◌ No public evidence of operation or of how it is built was seen.
+
+**Not documented yet, to confirm with the owner:**
+
+- ◌ Which model is used and how it is called
+- ◌ Human validation of each record and accuracy against manual cataloguing
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## What was seen, what is declared and what is missing
 
 **◐ Declared**

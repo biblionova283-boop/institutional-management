@@ -33,6 +33,20 @@ Por documentar.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Cómo se construyó (técnico)
+
+Solo lo que registran las fuentes; no se infiere nada.
+
+- ◐ Mencionada entre las solicitudes autogestionables de la página del hub; en el corte del registro anterior figuraba pendiente de documentar.
+- ◌ No se vio nada de cómo está construida.
+
+**Aún sin documentar, por confirmar con quien lo gestiona:**
+
+- ◌ Si existe un formulario operativo y a qué se conecta
+- ◌ Alcance y responsables
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## Qué se vio, qué se declara y qué falta
 
 **● Visto**

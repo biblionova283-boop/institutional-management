@@ -40,6 +40,22 @@ To turn usage data into decisions and show the social value of the library.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## How it was built (technical)
+
+Only what the sources record; nothing is inferred.
+
+- ● A Looker Studio report, opened publicly without signing in on 3 Dec 2026, titled as a cost-benefit view of library resources, with a main page and a menu tab called “SROI”.
+- ● It shows resource-usage history from 2020 to 2026 and two cost tables by year in two currencies.
+- ● Two different report IDs exist: the one linked by the original hub and the one sent for this review; they are documented as separate references.
+- ◌ No social-return calculation (method, assumptions, cost-benefit ratio) was seen on the page read; the “SROI” tab was not reviewed.
+
+**Not documented yet, to confirm with the owner:**
+
+- ◌ The data source behind the report and who maintains it
+- ◌ The SROI method, assumptions and period
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## What was seen, what is declared and what is missing
 
 **● Seen**

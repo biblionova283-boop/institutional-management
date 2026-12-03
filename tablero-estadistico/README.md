@@ -33,6 +33,21 @@ To consolidate statistical information: active users and indicators by period, p
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## How it was built (technical)
+
+Only what the sources record; nothing is inferred.
+
+- ◐ A Power BI report, registered as in development, meant to consolidate library statistics: active users and management indicators by period, programme and user type.
+- ◌ The link is restricted (organisation sign-in). It reached the account selector; no account was chosen and no report data was seen.
+
+**Not documented yet, to confirm with the owner:**
+
+- ◌ Data sources and refresh schedule
+- ◌ The definition of “active user”
+- ◌ Pages and filters of the report
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## What was seen, what is declared and what is missing
 
 **● Seen**

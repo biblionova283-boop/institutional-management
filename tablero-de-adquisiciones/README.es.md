@@ -33,6 +33,20 @@ Dar seguimiento a la ejecución presupuestal de recursos bibliográficos y digit
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Cómo se construyó (técnico)
+
+Solo lo que registran las fuentes; no se infiere nada.
+
+- ◐ Registrado en desarrollo; su propósito es seguir el presupuesto de adquisición de recursos bibliográficos y digitales.
+- ◌ No hay enlace de informe ni evidencia pública, así que no se vio nada de cómo está construido.
+
+**Aún sin documentar, por confirmar con quien lo gestiona:**
+
+- ◌ La herramienta usada, la fuente de datos y el enlace del informe
+- ◌ Quién lo gestiona y la fecha prevista de puesta en operación
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## Qué se vio, qué se declara y qué falta
 
 **◐ Declarado**

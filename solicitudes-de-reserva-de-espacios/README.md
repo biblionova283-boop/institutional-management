@@ -36,6 +36,21 @@ To speed up the scheduling of library spaces.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## How it was built (technical)
+
+Only what the sources record; nothing is inferred.
+
+- ● The room and space service has a public page.
+- ◐ The registry states that requests run through forms, automation scripts (Apps Script), email and spreadsheets.
+- ◌ The flow itself was not read or tested, so each step being automated is not confirmed.
+
+**Not documented yet, to confirm with the owner:**
+
+- ◌ The entry form and how a request moves through the script and the spreadsheet
+- ◌ Who answers the request and in what time
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## What was seen, what is declared and what is missing
 
 **● Seen**

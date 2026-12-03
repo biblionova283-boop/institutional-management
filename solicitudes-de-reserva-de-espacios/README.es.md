@@ -36,6 +36,21 @@ Agilizar el agendamiento de los espacios de la biblioteca.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Cómo se construyó (técnico)
+
+Solo lo que registran las fuentes; no se infiere nada.
+
+- ● El servicio de salas y espacios tiene una página pública.
+- ◐ El registro indica que las solicitudes funcionan con formularios, scripts de automatización (Apps Script), correo y hojas de cálculo.
+- ◌ El flujo en sí no se leyó ni se probó, así que no se confirma que cada paso esté automatizado.
+
+**Aún sin documentar, por confirmar con quien lo gestiona:**
+
+- ◌ El formulario de entrada y cómo recorre una solicitud el script y la hoja de cálculo
+- ◌ Quién responde la solicitud y en qué tiempo
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## Qué se vio, qué se declara y qué falta
 
 **● Visto**

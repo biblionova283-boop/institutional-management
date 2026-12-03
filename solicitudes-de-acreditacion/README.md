@@ -33,6 +33,20 @@ To document.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## How it was built (technical)
+
+Only what the sources record; nothing is inferred.
+
+- ● The institutional page shows that a request route exists.
+- ◌ It is not shown to be an automated flow; at the cut of the earlier registry it was pending.
+
+**Not documented yet, to confirm with the owner:**
+
+- ◌ Whether the flow is automated and with which tools
+- ◌ Who owns it and how many requests it handles
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## What was seen, what is declared and what is missing
 
 **● Seen**
