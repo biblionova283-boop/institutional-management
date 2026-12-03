@@ -1,0 +1,55 @@
+[English](README.md) · **Español**
+
+<p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
+
+# N.º 09 · Solicitudes de reserva de espacios
+
+**Estado registrado:** ● En operación · **Frente:** P2 Gestión institucional
+
+> Servicio para reservar salas, computadores y espacios colaborativos.
+
+## Para quién
+
+Estudiantes, docentes y personal.
+
+## Por qué se creó (según el registro)
+
+Agilizar el agendamiento de los espacios de la biblioteca.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Datos leídos
+
+- **4** componentes declarados
+- **0** probados (no encontrado o no probado)
+
+- 4 componentes de automatización declarados en el registro: formularios, scripts de automatización, correo y hojas de cálculo. Ninguno se probó de extremo a extremo.
+
+## Ruta de documentación
+
+| Paso | Estado | Detalle |
+| --- | --- | --- |
+| 1 · El antes | ◌ Sin línea base | Por documentar: Tiempos de respuesta previos |
+| 2 · Lo que se hizo | ● Visto | Página pública del servicio |
+| 3 · El después | ◌ Por validar | Sin comparación antes/después |
+| 4 · La evidencia | ● Visto | Acceso: abierta |
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Qué se vio, qué se declara y qué falta
+
+**● Visto**
+
+- Página pública del servicio
+
+**◐ Declarado**
+
+- Automatización registrada, sin prueba integral
+
+**◌ Por validar**
+
+- Flujo de extremo a extremo; solicitudes atendidas y tiempos con periodo
+
+---
+
+Existir un servicio, un enlace o un formulario no se toma como prueba de resultados. Los conteos describen lo leído, no impacto.

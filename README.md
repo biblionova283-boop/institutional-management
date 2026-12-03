@@ -1,3 +1,5 @@
+**English** · [Español](README.es.md)
+
 <p align="center"><img src="assets/banner.svg" alt="Institutional management. Library processes and data solved with in-house tools." width="100%"></p>
 
 # P2 · Institutional management

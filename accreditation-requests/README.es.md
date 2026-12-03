@@ -1,0 +1,48 @@
+[English](README.md) · **Español**
+
+<p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
+
+# N.º 11 · Solicitudes de acreditación
+
+**Estado registrado:** ◇ En proyección · **Frente:** P2 Gestión institucional
+
+> Ruta para solicitar apoyo en procesos de acreditación.
+
+## Para quién
+
+Por documentar.
+
+## Por qué se creó (según el registro)
+
+Por documentar.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Datos leídos
+
+- **0** flujos automatizados confirmados (no encontrado o no probado)
+
+## Ruta de documentación
+
+| Paso | Estado | Detalle |
+| --- | --- | --- |
+| 1 · El antes | ◌ Sin línea base | Por documentar: Cómo se atendían estas solicitudes |
+| 2 · Lo que se hizo | ● Visto | La ruta figura en la oferta de servicios |
+| 3 · El después | ◌ Por validar | Sin comparación antes/después |
+| 4 · La evidencia | ● Visto | Acceso: abierta |
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Qué se vio, qué se declara y qué falta
+
+**● Visto**
+
+- La ruta figura en la oferta de servicios
+
+**◌ Por validar**
+
+- Automatización, responsable y volumen atendido
+
+---
+
+Existir un servicio, un enlace o un formulario no se toma como prueba de resultados. Los conteos describen lo leído, no impacto.
