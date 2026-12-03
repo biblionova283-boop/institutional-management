@@ -1,0 +1,39 @@
+<p align="center"><img src="assets/banner.svg" alt="Institutional management. Library processes and data solved with in-house tools." width="100%"></p>
+
+# P2 · Institutional management
+
+Library processes and data solved with in-house tools.
+
+This repository gathers the sheets of 8 initiatives from a set of 14 digital services and tools of a university library. Each sheet explains what the initiative is, who it is for, why it was created and what evidence exists, separating what was seen, what is declared and what is still to be checked.
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
+## Initiatives
+
+| No. | Initiative | State | Access to the evidence |
+| --- | --- | --- | --- |
+| 05 | [Social Return Dashboard](social-return-dashboard/README.md) | ● In operation | open |
+| 06 | [Statistics Dashboard](statistics-dashboard/README.md) | ◐ In development | restricted |
+| 07 | [Acquisitions Dashboard](acquisitions-dashboard/README.md) | ◇ Planned | no link |
+| 08 | [AI Cataloguing Assistant](ai-cataloguing-assistant/README.md) | ◐ In development | no link |
+| 09 | [Space Booking Requests](space-booking-requests/README.md) | ● In operation | open |
+| 10 | [Marketing Requests](marketing-requests/README.md) | ○ To verify | no link |
+| 11 | [Accreditation Requests](accreditation-requests/README.md) | ◇ Planned | open |
+| 12 | [User Training Requests](user-training-requests/README.md) | ◇ Planned | no link |
+
+## How to read the sheets
+
+- **● Seen:** read directly in a source.
+- **◐ Declared:** stated by a registry or a README, unchecked.
+- **◌ To validate:** still to be seen; the missing item is named.
+- A zero next to a count means something was not found or not tested.
+
+States: ● in operation, ◐ in development, ◇ planned, ○ to verify. Counts describe the selection, not results.
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
+## Colours
+
+<p align="center"><img src="assets/palette.svg" alt="Palette used in the dashboard: green, deep green, soft green, mist and charcoal" width="100%"></p>
+
+The same palette as the [dashboard](https://biblionova283-boop.github.io/ecosystem-dashboard/): green marks action and what was seen, deep green carries text and links, soft tones set the background and charcoal gives structure. Motion is kept to a few slow, quiet movements.

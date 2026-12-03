@@ -1,0 +1,46 @@
+<p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
+
+# No. 07 · Acquisitions Dashboard
+
+**Registered state:** ◇ Planned · **Front:** P2 Institutional management
+
+> Dashboard to follow the budget for acquiring resources.
+
+## For whom
+
+Library management and administrative areas.
+
+## Why it was created (per the registry)
+
+To follow the budget execution for printed and digital resources.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Figures read
+
+- **0** linked reports (not found or not tested)
+
+## Documentation route
+
+| Step | State | Detail |
+| --- | --- | --- |
+| 1 · The before | ◌ No baseline | To document: How budget execution was tracked |
+| 2 · What was done | ◐ Declared | Recorded as in development at the time consulted |
+| 3 · The after | ◌ To validate | No before/after comparison |
+| 4 · The evidence | ◌ To validate | Access: no link |
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## What was seen, what is declared and what is missing
+
+**◐ Declared**
+
+- Recorded as in development at the time consulted
+
+**◌ To validate**
+
+- Report, data sources, owner and planned date
+
+---
+
+A service, a link or a form existing is not taken as proof of results. Counts describe what was read, not impact.
