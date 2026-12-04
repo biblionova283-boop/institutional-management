@@ -4,7 +4,7 @@
 
 # N.º 12 · Solicitudes de formación de usuarios
 
-**Estado registrado:** ◇ En proyección · **Frente:** P2 Gestión institucional
+**Estado registrado:** ◇ En proyección · **Pilar:** Gestión institucional
 
 > Flujo para solicitar capacitaciones de la biblioteca.
 

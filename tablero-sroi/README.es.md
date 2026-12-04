@@ -4,7 +4,7 @@
 
 # N.º 05 · Tablero SROI
 
-**Estado registrado:** ● En operación · **Frente:** P2 Gestión institucional
+**Estado registrado:** ● En operación · **Pilar:** Gestión institucional
 
 > Tablero de costos por recurso y año, pensado para estimar el retorno social de la inversión.
 

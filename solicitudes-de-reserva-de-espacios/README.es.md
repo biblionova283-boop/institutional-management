@@ -4,7 +4,7 @@
 
 # N.º 09 · Solicitudes de reserva de espacios
 
-**Estado registrado:** ● En operación · **Frente:** P2 Gestión institucional
+**Estado registrado:** ● En operación · **Pilar:** Gestión institucional
 
 > Servicio para reservar salas, computadores y espacios colaborativos.
 

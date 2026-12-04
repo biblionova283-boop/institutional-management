@@ -4,7 +4,7 @@
 
 # No. 12 · Solicitudes de formación de usuarios
 
-**Registered state:** ◇ Planned · **Front:** P2 Institutional management
+**Registered state:** ◇ Planned · **Pillar:** Institutional management
 
 > Flow to request library training sessions.
 

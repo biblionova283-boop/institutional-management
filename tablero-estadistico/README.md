@@ -4,7 +4,7 @@
 
 # No. 06 · Tablero estadístico
 
-**Registered state:** ◐ In development · **Front:** P2 Institutional management
+**Registered state:** ◐ In development · **Pillar:** Institutional management
 
 > Dashboard of library management indicators, in development.
 

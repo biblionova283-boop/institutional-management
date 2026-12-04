@@ -4,7 +4,7 @@
 
 # N.º 08 · Catalog-IA
 
-**Estado registrado:** ◐ En desarrollo · **Frente:** P2 Gestión institucional
+**Estado registrado:** ◐ En desarrollo · **Pilar:** Gestión institucional
 
 > Modelo de lenguaje que propone metadatos, materias y clasificación para los registros.
 

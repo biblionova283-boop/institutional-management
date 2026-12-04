@@ -4,7 +4,7 @@
 
 # No. 09 · Solicitudes de reserva de espacios
 
-**Registered state:** ● In operation · **Front:** P2 Institutional management
+**Registered state:** ● In operation · **Pillar:** Institutional management
 
 > Service to book rooms, computers and collaborative spaces.
 

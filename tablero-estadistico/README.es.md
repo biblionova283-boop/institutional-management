@@ -4,7 +4,7 @@
 
 # N.º 06 · Tablero estadístico
 
-**Estado registrado:** ◐ En desarrollo · **Frente:** P2 Gestión institucional
+**Estado registrado:** ◐ En desarrollo · **Pilar:** Gestión institucional
 
 > Tablero de indicadores de gestión de la biblioteca, en desarrollo.
 

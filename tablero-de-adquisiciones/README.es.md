@@ -4,7 +4,7 @@
 
 # N.º 07 · Tablero de adquisiciones
 
-**Estado registrado:** ◇ En proyección · **Frente:** P2 Gestión institucional
+**Estado registrado:** ◇ En proyección · **Pilar:** Gestión institucional
 
 > Tablero para seguir el presupuesto de adquisición de recursos.
 

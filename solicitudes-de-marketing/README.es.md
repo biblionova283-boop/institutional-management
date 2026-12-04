@@ -4,7 +4,7 @@
 
 # N.º 10 · Solicitudes de marketing
 
-**Estado registrado:** ○ Por verificar · **Frente:** P2 Gestión institucional
+**Estado registrado:** ○ Por verificar · **Pilar:** Gestión institucional
 
 > Ruta para pedir apoyo de comunicación a la biblioteca.
 

@@ -2,7 +2,7 @@
 
 <p align="center"><img src="assets/banner.es.svg" alt="Gestión institucional. Procesos y datos de la biblioteca resueltos con herramientas propias." width="100%"></p>
 
-# P2 · Gestión institucional
+# 2 · Gestión institucional
 
 Procesos y datos de la biblioteca resueltos con herramientas propias.
 

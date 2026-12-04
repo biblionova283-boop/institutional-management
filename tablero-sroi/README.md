@@ -4,7 +4,7 @@
 
 # No. 05 · Tablero SROI
 
-**Registered state:** ● In operation · **Front:** P2 Institutional management
+**Registered state:** ● In operation · **Pillar:** Institutional management
 
 > Dashboard of costs by resource and year, meant to estimate the social return on investment.
 

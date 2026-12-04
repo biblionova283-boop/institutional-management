@@ -4,7 +4,7 @@
 
 # No. 11 · Solicitudes de acreditación
 
-**Registered state:** ◇ Planned · **Front:** P2 Institutional management
+**Registered state:** ◇ Planned · **Pillar:** Institutional management
 
 > Route to request support in accreditation processes.
 

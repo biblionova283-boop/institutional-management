@@ -4,7 +4,7 @@
 
 # N.º 11 · Solicitudes de acreditación
 
-**Estado registrado:** ◇ En proyección · **Frente:** P2 Gestión institucional
+**Estado registrado:** ◇ En proyección · **Pilar:** Gestión institucional
 
 > Ruta para solicitar apoyo en procesos de acreditación.
 

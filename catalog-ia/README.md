@@ -4,7 +4,7 @@
 
 # No. 08 · Catalog-IA
 
-**Registered state:** ◐ In development · **Front:** P2 Institutional management
+**Registered state:** ◐ In development · **Pillar:** Institutional management
 
 > Language model that proposes metadata, subjects and classification for records.
 

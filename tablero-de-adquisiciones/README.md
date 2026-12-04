@@ -4,7 +4,7 @@
 
 # No. 07 · Tablero de adquisiciones
 
-**Registered state:** ◇ Planned · **Front:** P2 Institutional management
+**Registered state:** ◇ Planned · **Pillar:** Institutional management
 
 > Dashboard to follow the budget for acquiring resources.
 

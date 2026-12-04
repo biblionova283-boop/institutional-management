@@ -4,7 +4,7 @@
 
 # No. 10 · Solicitudes de marketing
 
-**Registered state:** ○ To verify · **Front:** P2 Institutional management
+**Registered state:** ○ To verify · **Pillar:** Institutional management
 
 > Route to ask the library for communication support.
 
