@@ -18,6 +18,14 @@ To speed up the scheduling of library spaces.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Library tracking panel (cut-off 9 October 2026)
+
+Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+
+- **8,874** reservations in total.
+- Per location: **3,880**, **1,055** and **3,939**.
+- In operation (“room automation”), with a published link.
+
 ## Figures read
 
 - **4** components declared

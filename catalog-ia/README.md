@@ -18,6 +18,12 @@ To support cataloguing in a semi-automatic way, with human validation planned.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Library tracking panel (cut-off 9 October 2026)
+
+Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+
+In development (“technical processes”), no published link.
+
 ## Figures read
 
 - **0** pilot tests recorded (not found or not tested)

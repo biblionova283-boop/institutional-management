@@ -16,12 +16,12 @@ This repository gathers the sheets of 8 initiatives from a set of 14 digital ser
 | --- | --- | --- | --- |
 | 05 | [Tablero SROI](tablero-sroi/README.md) | ● In operation | open |
 | 06 | [Tablero estadístico](tablero-estadistico/README.md) | ◐ In development | restricted |
-| 07 | [Tablero de adquisiciones](tablero-de-adquisiciones/README.md) | ◇ Planned | no link |
+| 07 | [Tablero de adquisiciones](tablero-de-adquisiciones/README.md) | ◐ In development | no link |
 | 08 | [Catalog-IA](catalog-ia/README.md) | ◐ In development | no link |
 | 09 | [Solicitudes de reserva de espacios](solicitudes-de-reserva-de-espacios/README.md) | ● In operation | open |
-| 10 | [Solicitudes de marketing](solicitudes-de-marketing/README.md) | ○ To verify | no link |
-| 11 | [Solicitudes de acreditación](solicitudes-de-acreditacion/README.md) | ◇ Planned | open |
-| 12 | [Solicitudes de formación de usuarios](solicitudes-de-formacion-de-usuarios/README.md) | ◇ Planned | no link |
+| 10 | [Solicitudes de marketing](solicitudes-de-marketing/README.md) | ● In operation | no link |
+| 11 | [Solicitudes de acreditación](solicitudes-de-acreditacion/README.md) | ○ To document | open |
+| 12 | [Solicitudes de formación de usuarios](solicitudes-de-formacion-de-usuarios/README.md) | ◐ In development | no link |
 
 ## How to read the sheets
 
@@ -30,7 +30,7 @@ This repository gathers the sheets of 8 initiatives from a set of 14 digital ser
 - **◌ To validate:** still to be seen; the missing item is named.
 - A zero next to a count means something was not found or not tested.
 
-States: ● in operation, ◐ in development, ◇ planned, ○ to verify. Counts describe the selection, not results.
+States: ● in operation, ◐ in development, ○ to document. Counts describe the selection, not results.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 

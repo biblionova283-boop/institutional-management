@@ -18,6 +18,12 @@ Convertir datos de uso en decisiones y evidenciar el valor social de la bibliote
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Panel de seguimiento de la biblioteca (corte 9 de octubre de 2026)
+
+Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
+
+En operación («retorno social de la inversión»), con enlace publicado.
+
 ## Datos leídos
 
 - **7** años (2020–2026)

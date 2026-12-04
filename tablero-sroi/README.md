@@ -18,6 +18,12 @@ To turn usage data into decisions and show the social value of the library.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Library tracking panel (cut-off 9 October 2026)
+
+Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+
+In operation (“social return on investment”), with a published link.
+
 ## Figures read
 
 - **7** years (2020–2026)

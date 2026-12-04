@@ -4,7 +4,7 @@
 
 # No. 07 · Tablero de adquisiciones
 
-**Registered state:** ◇ Planned · **Pillar:** Institutional management
+**Registered state:** ◐ In development · **Pillar:** Institutional management
 
 > Dashboard to follow the budget for acquiring resources.
 
@@ -17,6 +17,12 @@ Library management and administrative areas.
 To follow the budget execution for printed and digital resources.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Library tracking panel (cut-off 9 October 2026)
+
+Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+
+In development (“budget execution”), no published link.
 
 ## Figures read
 

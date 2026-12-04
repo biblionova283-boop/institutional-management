@@ -18,6 +18,12 @@ Apoyar la catalogación de forma semiautomática, con validación humana previst
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Panel de seguimiento de la biblioteca (corte 9 de octubre de 2026)
+
+Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
+
+En desarrollo («procesos técnicos»), sin enlace publicado.
+
 ## Datos leídos
 
 - **0** pruebas piloto registradas (no encontrado o no probado)

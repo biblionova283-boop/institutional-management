@@ -4,7 +4,7 @@
 
 # N.º 11 · Solicitudes de acreditación
 
-**Estado registrado:** ◇ En proyección · **Pilar:** Gestión institucional
+**Estado registrado:** ○ Por documentar · **Pilar:** Gestión institucional
 
 > Ruta para solicitar apoyo en procesos de acreditación.
 
@@ -17,6 +17,12 @@ Por documentar.
 Por documentar.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Panel de seguimiento de la biblioteca (corte 9 de octubre de 2026)
+
+Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
+
+Estado: **por documentar**, sin enlace publicado.
 
 ## Datos leídos
 

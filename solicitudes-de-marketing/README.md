@@ -4,7 +4,7 @@
 
 # No. 10 · Solicitudes de marketing
 
-**Registered state:** ○ To verify · **Pillar:** Institutional management
+**Registered state:** ● In operation · **Pillar:** Institutional management
 
 > Route to ask the library for communication support.
 
@@ -17,6 +17,13 @@ To document.
 To document.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Library tracking panel (cut-off 9 October 2026)
+
+Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+
+- **64** requests.
+- In operation (“marketing-request automation”), no published link.
 
 ## Figures read
 

@@ -18,6 +18,14 @@ Agilizar el agendamiento de los espacios de la biblioteca.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Panel de seguimiento de la biblioteca (corte 9 de octubre de 2026)
+
+Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
+
+- **8.874** reservas en total.
+- Por sede: **3.880**, **1.055** y **3.939**.
+- En operación («automatización de salas»), con enlace publicado.
+
 ## Datos leídos
 
 - **4** componentes declarados

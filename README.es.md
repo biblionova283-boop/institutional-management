@@ -16,12 +16,12 @@ Este repositorio reúne las fichas de 8 iniciativas de un conjunto de 14 servici
 | --- | --- | --- | --- |
 | 05 | [Tablero SROI](tablero-sroi/README.es.md) | ● En operación | abierta |
 | 06 | [Tablero estadístico](tablero-estadistico/README.es.md) | ◐ En desarrollo | restringida |
-| 07 | [Tablero de adquisiciones](tablero-de-adquisiciones/README.es.md) | ◇ En proyección | sin enlace |
+| 07 | [Tablero de adquisiciones](tablero-de-adquisiciones/README.es.md) | ◐ En desarrollo | sin enlace |
 | 08 | [Catalog-IA](catalog-ia/README.es.md) | ◐ En desarrollo | sin enlace |
 | 09 | [Solicitudes de reserva de espacios](solicitudes-de-reserva-de-espacios/README.es.md) | ● En operación | abierta |
-| 10 | [Solicitudes de marketing](solicitudes-de-marketing/README.es.md) | ○ Por verificar | sin enlace |
-| 11 | [Solicitudes de acreditación](solicitudes-de-acreditacion/README.es.md) | ◇ En proyección | abierta |
-| 12 | [Solicitudes de formación de usuarios](solicitudes-de-formacion-de-usuarios/README.es.md) | ◇ En proyección | sin enlace |
+| 10 | [Solicitudes de marketing](solicitudes-de-marketing/README.es.md) | ● En operación | sin enlace |
+| 11 | [Solicitudes de acreditación](solicitudes-de-acreditacion/README.es.md) | ○ Por documentar | abierta |
+| 12 | [Solicitudes de formación de usuarios](solicitudes-de-formacion-de-usuarios/README.es.md) | ◐ En desarrollo | sin enlace |
 
 ## Cómo leer las fichas
 
@@ -30,7 +30,7 @@ Este repositorio reúne las fichas de 8 iniciativas de un conjunto de 14 servici
 - **◌ Por validar:** falta verlo; se nombra el dato que falta.
 - Un cero junto a un conteo indica algo no encontrado o no probado.
 
-Los estados son: ● en operación, ◐ en desarrollo, ◇ en proyección, ○ por verificar. Los conteos describen la selección, no resultados.
+Los estados son: ● en operación, ◐ en desarrollo, ○ por documentar. Los conteos describen la selección, no resultados.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 

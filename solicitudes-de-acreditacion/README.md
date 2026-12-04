@@ -4,7 +4,7 @@
 
 # No. 11 · Solicitudes de acreditación
 
-**Registered state:** ◇ Planned · **Pillar:** Institutional management
+**Registered state:** ○ To document · **Pillar:** Institutional management
 
 > Route to request support in accreditation processes.
 
@@ -17,6 +17,12 @@ To document.
 To document.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Library tracking panel (cut-off 9 October 2026)
+
+Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+
+State: **to document**, no published link.
 
 ## Figures read
 
