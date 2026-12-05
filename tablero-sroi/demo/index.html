@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tablero SROI · Réplica / Replica</title>
+<style>
+:root{--verde:#7FB536;--verde-t:#4D7A17;--verde-f:#F0F9E8;--mag:#E6007E;--mag-f:#FCE6F2;--carbon:#444;--tinta:#333;--suave:#5F6672;--sans:"Century Gothic","Avenir Next","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--sans);color:var(--tinta);background:#f6f8f4;line-height:1.5}
+.top{position:sticky;top:0;z-index:30;background:var(--carbon);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .9rem;padding:.55rem 1rem}
+.top a.brand{color:#fff;text-decoration:none;border-bottom:2px solid transparent;padding-bottom:1px}.top a.brand:hover,.top a.brand:focus-visible{border-color:var(--verde)}
+.top b{font-size:.9rem}.top b i{font-style:normal;color:var(--verde)}
+.top button,.top a.b{font:500 .8rem/1 var(--sans);color:#fff;background:transparent;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:.4rem .85rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem}
+.top button:hover,.top a.b:hover{background:rgba(255,255,255,.14)}
+.top button[aria-pressed=true]{background:var(--verde);color:#1d2b0b;border-color:var(--verde);font-weight:600}
+.top svg{width:1rem;height:1rem;fill:currentColor}
+.aviso{max-width:64rem;margin:1rem auto 0;padding:.7rem 1rem;border:1px solid #DCEFC6;background:var(--verde-f);border-radius:12px;font-size:.84rem;color:var(--suave)}
+main{max-width:64rem;margin:1rem auto 7rem;padding:0 1rem}
+.gon{outline:3px solid var(--verde-t);outline-offset:4px;border-radius:10px}
+:focus-visible{outline:3px solid var(--verde-t);outline-offset:2px}
+/* informe */
+.rep{background:#fff;border-radius:14px;box-shadow:0 2px 14px rgba(0,0,0,.08);overflow:hidden}
+.rep-bar{display:flex;align-items:center;gap:.6rem;padding:.5rem .9rem;background:#fafafa;border-bottom:1px solid #e3e6e1;font-size:.82rem;color:var(--suave)}
+.rep-bar b{color:var(--tinta);font-weight:600}
+.tabs{display:flex;gap:.3rem;padding:.5rem .9rem 0;border-bottom:1px solid #e3e6e1;background:#fafafa}
+.tabs button{font:600 .85rem/1 var(--sans);border:0;border-bottom:3px solid transparent;background:transparent;padding:.65rem .9rem;cursor:pointer;color:var(--suave);min-height:2.6rem}
+.tabs button[aria-selected=true]{color:var(--tinta);border-color:var(--mag)}
+.page{padding:1rem;display:none}.page.on{display:block}
+.ttl{display:flex;align-items:center;justify-content:space-between;gap:1rem;background:var(--mag);color:#fff;border-radius:8px;padding:.6rem 1rem}
+.ttl h1{margin:0;font-size:clamp(1.15rem,3.4vw,1.7rem);line-height:1.15}
+.ttl .ico{flex:none;width:2.4rem;height:2.4rem;border-radius:10px;background:var(--verde);display:grid;place-items:center}.ttl .ico svg{width:1.4rem;height:1.4rem;fill:#fff}
+.ctl{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:.8rem 0 .4rem}
+.ctl label{font:700 .62rem/1 var(--sans);letter-spacing:.12em;color:#fff;background:var(--verde-t);padding:.45rem .6rem;border-radius:6px 0 0 6px;margin-right:-.6rem}
+.ctl select{font:500 .85rem var(--sans);border:1px solid var(--verde-t);border-radius:0 6px 6px 0;padding:.4rem .6rem;background:#fff;min-height:2.2rem}
+.chip{display:none;align-items:center;gap:.4rem;font-size:.8rem;background:var(--mag-f);border:1px solid var(--mag);border-radius:999px;padding:.3rem .5rem .3rem .8rem}.chip.on{display:inline-flex}
+.chip button{border:0;background:var(--mag);color:#fff;border-radius:50%;width:1.4rem;height:1.4rem;cursor:pointer;font-size:.8rem;line-height:1}
+.txt{font-size:.82rem;color:#333;margin:.5rem 0}
+.txt p{margin:.4rem 0}
+h2.tt{margin:.9rem 0 .3rem;font-size:1rem}
+.tw{overflow-x:auto;border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:.76rem;min-width:44rem}
+th{background:var(--verde);color:#fff;text-align:right;padding:.35rem .5rem;font-weight:700;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th:nth-child(2){text-align:left}#t-sroi{min-width:0}
+td{white-space:nowrap;padding:.32rem .5rem;border-bottom:1px solid #e6e9e3;text-align:right;font-variant-numeric:tabular-nums}
+td.n{color:#777;width:1.6rem}td.r{text-align:left;font-weight:500;white-space:normal;min-width:11rem}
+tbody tr[data-i]{cursor:pointer}tbody tr[data-i]:hover{background:var(--verde-f)}
+tbody tr.sel{background:var(--mag-f);outline:2px solid var(--mag);outline-offset:-2px}
+tbody tr.dim{opacity:.35}
+tr.tot td{font-weight:700;border-top:2px solid var(--verde-t)}
+.pg{font-size:.72rem;color:var(--suave);text-align:right;margin:.25rem 0}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start}
+.box{background:var(--mag);color:#fff;border-radius:8px;padding:.8rem 1rem;font-size:.8rem;font-weight:600}
+.box p{margin:.3rem 0}
+.legend{display:flex;flex-wrap:wrap;gap:.2rem .8rem;font-size:.72rem;margin:.3rem 0}.legend i{display:inline-block;width:.8rem;height:.5rem;margin-right:.3rem;border-radius:2px}
+svg.ch{width:100%;height:auto;display:block}
+.kd{background:var(--verde-f);border:1px solid #DCEFC6;border-radius:10px;padding:.8rem 1rem}
+.kd h3{margin:0 0 .5rem;color:var(--mag);font-size:1rem;text-align:right}
+.kd ul{list-style:none;margin:0;padding:0;font-size:.8rem}.kd li{margin:.45rem 0}.kd small{display:block;color:var(--suave)}
+.kd b{color:var(--tinta)}
+.mth{display:grid;grid-template-columns:1.1fr 1fr;gap:1rem;align-items:start}
+.mt-h{background:var(--mag);color:#fff;font-weight:700;border-radius:6px;padding:.5rem .8rem;margin:.5rem 0;font-size:.95rem;text-align:center}
+.fx{border:2px solid var(--verde);background:#fff;border-radius:10px;padding:.9rem;text-align:center;margin:.8rem 0}
+.fx .eq{display:flex;align-items:center;justify-content:center;gap:.7rem;flex-wrap:wrap}
+.fx .fr{display:inline-flex;flex-direction:column;align-items:center;font-weight:700}
+.fx .fr span:first-child{border-bottom:3px solid var(--mag);padding:0 .6rem .15rem;font-size:1.05rem}.fx .fr span:last-child{font-size:.78rem;padding-top:.15rem}
+.fx .op{font-size:1.6rem;color:var(--mag);font-weight:700}
+.fx .res{font-size:1.4rem;font-weight:700;color:var(--tinta)}.fx small{display:block;font-size:.75rem;color:var(--suave)}
+.fx p{font-size:.8rem;margin:.7rem 0 0}.fx p b{color:var(--verde-t)}
+.upd{font-size:.72rem;color:var(--suave);margin:.8rem 0 0}
+/* guia */
+.guia{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:40;width:min(46rem,calc(100% - 1.2rem));background:var(--carbon);color:#fff;border-radius:18px;padding:.9rem 1.1rem;box-shadow:0 14px 40px rgba(0,0,0,.35)}
+.guia[hidden]{display:none}
+.guia .gp{height:4px;background:rgba(255,255,255,.18);border-radius:4px;overflow:hidden;margin:0 0 .6rem}.guia .gp i{display:block;height:100%;width:0;background:var(--verde);transition:width .4s}
+.guia .gk{margin:0;font:600 .66rem/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--verde)}
+.guia .gt{margin:.15rem 0 .3rem;font:700 1.02rem/1.25 var(--sans)}
+.guia .gx{margin:0;font-size:.9rem;line-height:1.45;color:#eef1f3}
+.guia .gb{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem;align-items:center}
+.guia button,.guia a{font:500 .82rem/1 var(--sans);border-radius:999px;padding:.5rem .95rem;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem}
+.guia button:hover:not(:disabled),.guia a:hover{background:rgba(255,255,255,.14)}
+.guia button:disabled{opacity:.4;cursor:default}.guia .pr{background:var(--verde);border-color:var(--verde);color:#1d2b0b;font-weight:600}
+.guia button[aria-pressed=true]{background:rgba(255,255,255,.22);border-color:#fff}
+.guia svg{width:1rem;height:1rem;fill:currentColor}
+@media (max-width:48rem){.row2,.mth{grid-template-columns:1fr}}
+@media (max-width:36rem){
+.page{padding:.6rem}.ttl{padding:.5rem .7rem}
+.guia{bottom:.5rem;width:calc(100% - 1rem);padding:.65rem .8rem;border-radius:14px;max-height:40vh;overflow-y:auto}.guia .gp{margin-bottom:.4rem}.guia .gk{font-size:.6rem}.guia .gt{font-size:.92rem;margin:.1rem 0 .2rem}.guia .gx{font-size:.8rem;line-height:1.38}.guia .gb{gap:.35rem;margin-top:.5rem}.guia button,.guia a{font-size:.76rem;padding:.5rem .75rem;min-height:2.2rem}
+main{margin-bottom:14rem}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.top,.guia,.aviso{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" id="brand" href="https://biblionova283-boop.github.io/ecosystem-dashboard/es.html#inicio" title="Volver al tablero"><b>Tablero SROI <i>· <span data-t="rep">Réplica</span></i></b></a>
+  <span style="flex:1"></span>
+  <button type="button" id="bg" aria-pressed="false"><span data-t="guide">Guía</span></button>
+  <button type="button" id="l-es" aria-pressed="true" lang="es">ES</button>
+  <button type="button" id="l-en" aria-pressed="false" lang="en">EN</button>
+  <a class="b" href="https://github.com/biblionova283-boop/institutional-management/tree/main/tablero-sroi" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span data-t="gh">Ver en GitHub</span></a>
+</header>
+<p class="aviso" data-t="note">Réplica de demostración para revisión ciega: se retiraron logos, nombres y ubicaciones, y los importes y usos son ficticios (los reales no se publican). La estructura es la del informe: se puede filtrar por proveedor y elegir un recurso.</p>
+<main>
+<div class="rep" id="rep">
+  <div class="rep-bar"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#7FB536" d="M3 3h4v18H3zM10 9h4v12h-4zM17 14h4v7h-4z"/></svg><b data-t="rtitle">Costos - Beneficio Recursos de Biblioteca</b></div>
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tab-main" aria-selected="true" data-tab="main"><span data-t="t1">Matriz principal</span></button>
+    <button role="tab" id="tab-sroi" aria-selected="false" data-tab="sroi">SROI</button>
+  </div>
+
+  <section class="page on" id="pg-main" role="tabpanel" aria-labelledby="tab-main">
+    <div class="ttl" id="g-ttl"><h1 data-t="h1">Costo-Beneficio Recursos de Biblioteca</h1><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5v14zM6.5 19H20v2H6.5a1 1 0 010-2z"/></svg></div></div>
+    <div class="ctl"><label for="prov" data-t="prov">PROVEEDOR</label><select id="prov" aria-label="Proveedor"></select><span class="chip" id="chip"><span id="chipt"></span><button type="button" id="chipx" aria-label="Quitar filtro">✕</button></span></div>
+    <div class="txt" data-t="intro" id="g-intro"></div>
+    <h2 class="tt" data-t="tcop">Costos por año (moneda local)</h2>
+    <div class="tw" id="g-cop"><table id="t-cop"></table></div><p class="pg" id="pg-cop"></p>
+    <h2 class="tt" data-t="tusd">Costos por año (dólar)</h2>
+    <div class="tw" id="g-usd"><table id="t-usd"></table></div><p class="pg" id="pg-usd"></p>
+    <div class="row2" style="margin-top:1rem">
+      <div id="g-chart"><h2 class="tt" data-t="thist">Histórico de uso del recurso</h2><div class="legend" id="lg"></div><svg class="ch" id="ch1" viewBox="0 0 640 270" role="img" aria-label="Histórico de uso"></svg></div>
+      <div class="box" data-t="chtxt" id="g-box"></div>
+    </div>
+    <p class="upd" data-t="upd">Datos ficticios para la réplica.</p>
+  </section>
+
+  <section class="page" id="pg-sroi" role="tabpanel" aria-labelledby="tab-sroi">
+    <div class="ttl"><h1 data-t="h1">Costo-Beneficio Recursos de Biblioteca</h1><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5v14zM6.5 19H20v2H6.5a1 1 0 010-2z"/></svg></div></div>
+    <div class="ctl"><label for="prov2" data-t="prov">PROVEEDOR</label><select id="prov2" aria-label="Proveedor"></select><span class="chip" id="chip2"><span id="chipt2"></span><button type="button" id="chipx2" aria-label="Quitar filtro">✕</button></span></div>
+    <div class="row2">
+      <div><h2 class="tt" data-t="ttx">Costos por transacción (moneda local)</h2><div class="tw" id="g-trans"><table id="t-trx"></table></div><p class="pg" id="pg-trx"></p></div>
+      <div class="txt" data-t="trtxt" style="align-self:center;text-align:right"></div>
+    </div>
+    <div class="row2" style="margin-top:.8rem">
+      <div class="kd" id="g-kd25"><h3 data-t="kd25">Datos clave 2025</h3><ul id="kd25"></ul></div>
+      <div class="kd" id="g-kd26"><h3 data-t="kd26">Datos clave 2026</h3><ul id="kd26"></ul></div>
+    </div>
+    <div class="mt-h" data-t="mth" id="g-mth">Ejercicio metodológico: cálculo del SROI</div>
+    <div class="mth">
+      <div class="txt" data-t="mtxt"></div>
+      <div class="fx" id="g-fx"></div>
+    </div>
+    <div class="txt" data-t="mtxt2"></div>
+    <div class="row2" style="align-items:start;margin-top:.5rem">
+      <div><div class="tw" id="g-sroi"><table id="t-sroi"></table></div><p class="pg" id="pgn-sroi"></p></div>
+      <div><h2 class="tt" data-t="tsr">SROI costo-beneficio recursos biblioteca (dólar)</h2><div class="legend" id="lg2"></div><svg class="ch" id="ch2" viewBox="0 0 640 270" role="img" aria-label="SROI"></svg></div>
+    </div>
+    <p class="upd" data-t="upd"></p>
+  </section>
+</div>
+</main>
+
+<div class="guia" id="guia" role="region" aria-label="Guía" hidden>
+  <div class="gp"><i></i></div>
+  <p class="gk"></p><p class="gt"></p><p class="gx"></p>
+  <div class="gb">
+    <button type="button" id="ga"></button><button type="button" id="gn" class="pr"></button><button type="button" id="gs"></button>
+    <button type="button" id="gv" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 00-2.5-4v8a4.5 4.5 0 002.5-4z"/></svg><span id="gvt"></span></button>
+    <a id="gh" href="https://docs.google.com/document/d/1ermUmBkErbYgd1n7f4aAujtP0gOY0asQ87sz7IHNSQE/preview" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6V2zm8 1.5V8h4.5L14 3.5zM8 12h8v1.6H8V12zm0 3.4h8V17H8v-1.6z"/></svg><span></span></a>
+  </div>
+</div>
+
+<script>
+(function () {
+  /* ---------- datos ficticios (deterministas) ---------- */
+  var YEARS = [2020, 2021, 2022, 2023, 2024, 2025, 2026];
+  var R = [
+    ["Scopus", "Elsevier", 28000, 9000, 2020],
+    ["ScienceDirect + Freedom Collection", "Elsevier", 34000, 14000, 2020],
+    ["Gale", "Gale", 17000, 2600, 2021],
+    ["Oxford Journals", "Oxford University Press", 2200, 3200, 2020],
+    ["Emerald (estudios de caso)", "Emerald", 9000, 2200, 2022],
+    ["Euromonitor", "Euromonitor", 11000, 1400, 2024],
+    ["APA PsycBooks", "APA", 7000, 2000, 2022],
+    ["BMJ Evidence-Based Medicine", "BMJ", 6500, 800, 2025],
+    ["Evidence-Based Nursing", "BMJ", 3800, 500, 2025],
+    ["Harvard Business Review + Business History Review", "Harvard Business Publishing", 5200, 1800, 2021],
+    ["AccessMedicina + AccessMedicine", "McGraw Hill", 26000, 10000, 2020],
+    ["E-libro", "E-libro", 20000, 13000, 2020],
+    ["Ebooks 7/24", "Ebooks 7/24", 16000, 8500, 2021],
+    ["Multilegis (bases jurídicas)", "Multilegis", 13000, 4500, 2021]
+  ];
+  var FX = 3900;                       /* tasa ficticia moneda local por dólar */
+  var SHADOW = { 2025: 31, 2026: 32 };  /* valor sombra por consulta (USD) */
+  function rnd(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  var COST = [], USE = [];
+  R.forEach(function (r, i) {
+    var g = rnd(101 + i * 17), c = [], u = [];
+    YEARS.forEach(function (y, k) {
+      if (y < r[4]) { c.push(0); u.push(0); return; }
+      var grow = 1 + 0.07 * (y - r[4]);
+      c.push(Math.round(r[2] * grow * (0.9 + g() * 0.25)));
+      u.push(Math.round(r[3] * (1 + 0.1 * (y - r[4])) * (0.8 + g() * 0.4) * (y === 2026 ? 0.85 : 1)));
+    });
+    COST.push(c); USE.push(u);
+  });
+
+  /* ---------- textos ---------- */
+  var T = {
+    es: {
+      rep: "Réplica", guide: "Guía", gh: "Ver en GitHub",
+      note: "Réplica de demostración para revisión ciega: se retiraron logos, nombres y ubicaciones, y los importes y usos son ficticios (los reales no se publican). La estructura es la del informe: se puede filtrar por proveedor y elegir un recurso.",
+      rtitle: "Costos - Beneficio Recursos de Biblioteca", t1: "Matriz principal", h1: "Costo-Beneficio Recursos de Biblioteca", prov: "PROVEEDOR", all: "Todos",
+      intro: "<p>Este informe reúne información correspondiente a los últimos seis años. En la tabla Costos por Año, puede elegir el producto para consultar detalles específicos. Al hacerlo, se aplicará un filtro que actualizará automáticamente las demás tablas.</p><p>En la esquina superior derecha de cada gráfico encontrará el ícono de configuración, que le permitirá ajustar la visibilidad del contenido y personalizar la información mostrada.</p>",
+      tcop: "Costos por año (moneda local)", tusd: "Costos por año (dólar)", thist: "Histórico de uso del recurso", rec: "RECURSO", tot: "Total", of: "de",
+      chtxt: "<p>El gráfico de la izquierda presenta el histórico de uso de los productos por año, indicando la cantidad de personas que han utilizado cada recurso. Asimismo, permite seleccionar el producto deseado, aplicando automáticamente un filtro en las demás tablas relacionadas.</p><p>Además, incluye una opción de configuración que facilita descartar determinados años o incorporar nuevos periodos según sea necesario.</p>",
+      upd: "Datos ficticios para la réplica. El informe real se actualiza periódicamente y no publica estos importes.",
+      ttx: "Costos por transacción (moneda local)",
+      trtxt: "<p>La tabla de la izquierda almacena y presenta el costo asociado a los movimientos de recursos, desglosado por cada año de disponibilidad.</p><p>Además, cada producto seleccionado genera un filtro que se aplica de manera automática a todos los contenidos relacionados, permitiendo una visualización coherente y segmentada de la información.</p>",
+      kd25: "Datos clave 2025", kd26: "Datos clave 2026", inv: "Inversión realizada", pob: "Población beneficiada", uso: "Uso efectivo", vs: "Valor sombra del mercado", usr: "usuarios", trx: "transacciones", prom: "USD en promedio por consulta",
+      s1: "Suscripción a bases de datos académicas", s2: "Estudiantes e investigadores", s3: "Registradas en el año", s4: "Este valor se mantiene.",
+      mth: "Ejercicio metodológico: cálculo del SROI",
+      mtxt: "<p>Con el propósito de dar claridad sobre cómo se obtiene el Retorno Social de la Inversión (SROI), este apartado explica el procedimiento y presenta los resultados consolidados.</p><p><b>Nota:</b> el indicador varía según el recurso analizado. Cada plataforma tiene un volumen de movimientos y un costo de suscripción propios; las cifras de este ejemplo reflejan el impacto total acumulado y cambian al seleccionar un recurso.</p>",
+      mtxt2: "<p>La matriz siguiente muestra la distribución por recurso: el beneficio individual se obtiene al multiplicar el volumen de transacciones de cada base de datos o libro digital por el valor sombra, y se compara con su costo.</p>",
+      ut: "Uso total 2026", ct: "Costo recursos en dólar 2026", sroi: "SROI",
+      concl: "Por cada dólar invertido en el portafolio de recursos digitales, la biblioteca devuelve a la comunidad un equivalente de",
+      tsr: "SROI costo-beneficio recursos biblioteca (dólar)",
+      aria: "Fila", sel: "Recurso seleccionado:"
+    },
+    en: {
+      rep: "Replica", guide: "Guide", gh: "View on GitHub",
+      note: "Demo replica for blind review: logos, names and locations were removed, and amounts and usage are fictitious (the real ones are not published). The structure is that of the report: you can filter by provider and pick a resource.",
+      rtitle: "Cost - Benefit Library Resources", t1: "Main matrix", h1: "Cost-Benefit Library Resources", prov: "PROVIDER", all: "All",
+      intro: "<p>This report gathers information for the last six years. In the Costs per Year table you can pick a product to see specific details. Doing so applies a filter that automatically updates the other tables.</p><p>In the top-right corner of each chart you will find the settings icon, which lets you adjust what is shown and customise the information.</p>",
+      tcop: "Costs per year (local currency)", tusd: "Costs per year (US dollar)", thist: "Usage history of the resource", rec: "RESOURCE", tot: "Total", of: "of",
+      chtxt: "<p>The chart on the left shows each product’s usage history by year, as the number of people who used each resource. It also lets you select a product, which automatically filters the related tables.</p><p>It also includes a setting to exclude some years or add new periods as needed.</p>",
+      upd: "Fictitious data for the replica. The real report is updated periodically and does not publish these amounts.",
+      ttx: "Costs per transaction (local currency)",
+      trtxt: "<p>The table on the left stores and shows the cost associated with resource movements, broken down by each year of availability.</p><p>Each product you select also applies a filter automatically to all related content, giving a consistent, segmented view of the information.</p>",
+      kd25: "Key figures 2025", kd26: "Key figures 2026", inv: "Investment made", pob: "Beneficiary population", uso: "Effective use", vs: "Market shadow value", usr: "users", trx: "transactions", prom: "USD on average per query",
+      s1: "Subscription to academic databases", s2: "Students and researchers", s3: "Recorded during the year", s4: "This value is maintained.",
+      mth: "Methodological exercise: SROI calculation",
+      mtxt: "<p>To make clear how the Social Return on Investment (SROI) is obtained, this section explains the procedure and shows the consolidated results.</p><p><b>Note:</b> the indicator varies by resource. Each platform has its own volume of movements and subscription cost; the figures in this example reflect the total accumulated impact and change when you select a resource.</p>",
+      mtxt2: "<p>The matrix below shows the breakdown by resource: the individual benefit is obtained by multiplying the number of transactions of each database or e-book by the shadow value, and comparing it with its cost.</p>",
+      ut: "Total use 2026", ct: "Resource cost in dollars 2026", sroi: "SROI",
+      concl: "For every dollar invested in the digital resources portfolio, the library returns to the community an equivalent of",
+      tsr: "SROI cost-benefit library resources (US dollar)",
+      aria: "Row", sel: "Selected resource:"
+    }
+  };
+  var lang = "es", tab = "main", sel = -1, prov = "";
+  function t(k) { return T[lang][k]; }
+  function nf(n, d) { d = d || 0; var s = Math.abs(n).toFixed(d), p = s.split("."), a = p[0].replace(/\B(?=(\d{3})+(?!\d))/g, lang === "es" ? "." : ","); return (n < 0 ? "-" : "") + a + (p[1] ? (lang === "es" ? "," : ".") + p[1] : ""); }
+  function money(n) { return n ? "$ " + nf(n) : "0"; }
+  function usd(i, k) { return COST[i][k]; }
+  function visible() { var out = []; R.forEach(function (r, i) { if (!prov || r[1] === prov) out.push(i); }); return out; }
+  function sum(arr, k, f) { return arr.reduce(function (a, i) { return a + f(i, k); }, 0); }
+  function sroi(i, y) { var k = YEARS.indexOf(y), c = COST[i][k]; return c ? USE[i][k] * SHADOW[y] / c : 0; }
+
+  /* ---------- tablas ---------- */
+  function trCls(i) { return sel < 0 ? "" : (i === sel ? "sel" : "dim"); }
+  function table(id, valf, totf, pgid, extra) {
+    var rows = visible(), h = "<thead><tr><th>#</th><th>" + t("rec") + "</th>" + (extra ? extra.map(function (c) { return "<th>" + c + "</th>"; }).join("") : YEARS.map(function (y) { return "<th>" + y + "</th>"; }).join("")) + "</tr></thead><tbody>";
+    rows.forEach(function (i, n) { h += "<tr data-i='" + i + "' class='" + trCls(i) + "' tabindex='0' role='button' aria-pressed='" + (i === sel) + "' aria-label='" + t("aria") + " " + R[i][0].replace(/'/g, "") + "'><td class='n'>" + (n + 1) + ".</td><td class='r'>" + R[i][0] + "</td>" + valf(i) + "</tr>"; });
+    h += "</tbody>"; var tf = totf(sel >= 0 ? [sel] : rows); if (tf) h += "<tfoot><tr class='tot'><td></td><td class='r'>" + t("tot") + "</td>" + tf + "</tr></tfoot>";
+    document.getElementById(id).innerHTML = h;
+    if (pgid) document.getElementById(pgid).textContent = "1 - " + rows.length + " / " + rows.length;
+  }
+  function renderTables() {
+    table("t-cop", function (i) { return YEARS.map(function (y, k) { return "<td>" + money(COST[i][k] * FX) + "</td>"; }).join(""); },
+      function (rows) { return YEARS.map(function (y, k) { return "<td>" + money(sum(rows, k, function (i, k) { return COST[i][k] * FX; })) + "</td>"; }).join(""); }, "pg-cop");
+    table("t-usd", function (i) { return YEARS.map(function (y, k) { return "<td>" + (COST[i][k] ? "$" + nf(COST[i][k]) : "0") + "</td>"; }).join(""); },
+      function (rows) { return YEARS.map(function (y, k) { return "<td>$" + nf(sum(rows, k, function (i, k) { return COST[i][k]; })) + "</td>"; }).join(""); }, "pg-usd");
+    table("t-trx", function (i) { return YEARS.map(function (y, k) { return "<td>" + (USE[i][k] ? money(Math.round(COST[i][k] * FX / USE[i][k])) : "$ 0") + "</td>"; }).join(""); },
+      function () { return ""; }, "pg-trx");
+    table("t-sroi", function (i) { return "<td>$" + nf(sroi(i, 2025), 2) + "</td><td>$" + nf(sroi(i, 2026), 2) + "</td>"; },
+      function (rows) { return [2025, 2026].map(function (y) { var k = YEARS.indexOf(y), c = sum(rows, k, function (i, k) { return COST[i][k]; }), u = sum(rows, k, function (i, k) { return USE[i][k]; }); return "<td>$" + nf(c ? u * SHADOW[y] / c : 0, 2) + "</td>"; }).join(""); }, "pgn-sroi", ["SROI 2025", "SROI 2026"]);
+  }
+
+  /* ---------- gráficos ---------- */
+  var COLS = ["#B8DA8C", "#9CCB63", "#7FB536", "#5D9A1F", "#F58BC2", "#E6007E", "#B3005F"];
+  function axis(max, W, H, L, B) {
+    var step = max > 40000 ? 20000 : max > 15000 ? 10000 : max > 5000 ? 5000 : 2000, s = "";
+    for (var v = 0; v <= max; v += step) { var y = H - B - (v / max) * (H - B - 12); s += "<line x1='" + L + "' x2='" + (W - 6) + "' y1='" + y + "' y2='" + y + "' stroke='#e3e6e1'/><text x='" + (L - 5) + "' y='" + (y + 3) + "' font-size='9' fill='#666' text-anchor='end'>" + (v >= 1000 ? nf(v / 1000) + (lang === "es" ? " mil" : "k") : v) + "</text>"; }
+    return s;
+  }
+  function short(s) { return s.length > 11 ? s.slice(0, 10) + "…" : s; }
+  function chartUse() {
+    var rows = sel >= 0 ? [sel] : visible().slice(0, 8), W = 640, H = 270, L = 38, B = 46, max = 0;
+    rows.forEach(function (i) { USE[i].forEach(function (v) { if (v > max) max = v; }); }); max = Math.ceil(max / 5000) * 5000 || 5000;
+    var gw = (W - L - 10) / rows.length, bw = Math.min(rows.length < 3 ? 40 : 14, (gw - 8) / YEARS.length), s = axis(max, W, H, L, B);
+    rows.forEach(function (i, n) {
+      var x0 = L + n * gw + (gw - bw * YEARS.length) / 2;
+      YEARS.forEach(function (y, k) { var v = USE[i][k], h = (v / max) * (H - B - 12); s += "<rect x='" + (x0 + k * bw) + "' y='" + (H - B - h) + "' width='" + (bw - 1) + "' height='" + h + "' fill='" + COLS[k] + "'><title>" + R[i][0] + " " + y + ": " + nf(v) + "</title></rect>"; });
+      s += "<text transform='translate(" + (L + n * gw + gw / 2) + "," + (H - B + 8) + ") rotate(35)' font-size='9' fill='#555'>" + short(R[i][0]) + "</text>";
+    });
+    document.getElementById("ch1").innerHTML = s;
+    document.getElementById("lg").innerHTML = YEARS.map(function (y, k) { return "<span><i style='background:" + COLS[k] + "'></i>" + y + "</span>"; }).join("");
+  }
+  function chartSroi() {
+    var rows = sel >= 0 ? [sel] : visible().slice(0, 8), W = 640, H = 270, L = 38, B = 46, max = 0;
+    rows.forEach(function (i) { [2025, 2026].forEach(function (y) { var v = sroi(i, y); if (v > max) max = v; }); }); var step = max > 60 ? 20 : max > 25 ? 10 : 5; max = Math.ceil(max / step) * step || step;
+    var gw = (W - L - 10) / rows.length, bw = Math.min(rows.length < 3 ? 60 : 22, (gw - 8) / 2), s = "";
+    for (var v = 0; v <= max; v += step) { var y0 = H - B - (v / max) * (H - B - 12); s += "<line x1='" + L + "' x2='" + (W - 6) + "' y1='" + y0 + "' y2='" + y0 + "' stroke='#e3e6e1'/><text x='" + (L - 5) + "' y='" + (y0 + 3) + "' font-size='9' fill='#666' text-anchor='end'>" + v + "</text>"; }
+    rows.forEach(function (i, n) {
+      var x0 = L + n * gw + (gw - bw * 2) / 2;
+      [2025, 2026].forEach(function (y, k) { var v = sroi(i, y), h = (v / max) * (H - B - 12); s += "<rect x='" + (x0 + k * bw) + "' y='" + (H - B - h) + "' width='" + (bw - 1) + "' height='" + h + "' fill='" + (k ? "#E6007E" : "#7FB536") + "'><title>" + R[i][0] + " " + y + ": $" + nf(v, 2) + "</title></rect>" + (v ? "<text x='" + (x0 + k * bw + bw / 2) + "' y='" + (H - B - h - 3) + "' font-size='7.5' fill='#333' text-anchor='middle'>" + nf(v, 1) + "</text>" : ""); });
+      s += "<text transform='translate(" + (L + n * gw + gw / 2) + "," + (H - B + 8) + ") rotate(35)' font-size='9' fill='#555'>" + short(R[i][0]) + "</text>";
+    });
+    document.getElementById("ch2").innerHTML = s;
+    document.getElementById("lg2").innerHTML = "<span><i style='background:#7FB536'></i>SROI 2025</span><span><i style='background:#E6007E'></i>SROI 2026</span>";
+  }
+
+  /* ---------- datos clave y fórmula ---------- */
+  function totals(y) { var rows = sel >= 0 ? [sel] : visible(), k = YEARS.indexOf(y); return { c: sum(rows, k, function (i, k) { return COST[i][k]; }), u: sum(rows, k, function (i, k) { return USE[i][k]; }) }; }
+  function kd(y) {
+    var a = totals(y), pop = 40000;
+    return "<li><b>" + t("inv") + ": $" + nf(a.c, 2) + " USD</b><small>" + t("s1") + "</small></li><li><b>" + t("pob") + ": ~" + nf(pop) + " " + t("usr") + "</b><small>" + t("s2") + "</small></li><li><b>" + t("uso") + ": " + nf(a.u) + " " + t("trx") + "</b><small>" + t("s3") + "</small></li><li><b>" + t("vs") + ": $" + SHADOW[y] + " " + t("prom") + "</b><small>" + t("s4") + "</small></li>";
+  }
+  function fx() {
+    var a = totals(2026), r = a.c ? a.u * SHADOW[2026] / a.c : 0;
+    document.getElementById("g-fx").innerHTML = "<div class='eq'><div class='fr'><span>" + nf(a.u) + " × $" + SHADOW[2026] + ",00 USD</span><span>" + t("ct") + ": $" + nf(a.c, 2) + "</span></div><span class='op'>=</span><div><small>" + t("sroi") + "</small><span class='res'>$" + nf(r, 2) + "</span></div></div><p>" + t("concl") + " <b>$" + nf(r, 2) + "</b>.</p>" + (sel >= 0 ? "<small>" + t("sel") + " " + R[sel][0] + "</small>" : "");
+  }
+
+  /* ---------- pintar todo ---------- */
+  function fillProv() {
+    var vs = []; R.forEach(function (r) { if (vs.indexOf(r[1]) < 0) vs.push(r[1]); });
+    ["prov", "prov2"].forEach(function (id) { var s = document.getElementById(id); s.innerHTML = "<option value=''>" + t("all") + "</option>" + vs.map(function (v) { return "<option value='" + v + "'>" + v + "</option>"; }).join(""); s.value = prov; });
+  }
+  function paint() {
+    document.documentElement.lang = lang;
+    [].forEach.call(document.querySelectorAll("[data-t]"), function (e) { var k = e.getAttribute("data-t"); if (T[lang][k] != null) { if (/^(intro|chtxt|trtxt|mtxt|mtxt2)$/.test(k)) e.innerHTML = T[lang][k]; else e.textContent = T[lang][k]; } });
+    document.getElementById("brand").title = lang === "es" ? "Volver al tablero" : "Back to the board";
+    document.getElementById("brand").href = "https://biblionova283-boop.github.io/ecosystem-dashboard/" + (lang === "es" ? "es.html" : "index.html") + "#inicio";
+    document.getElementById("l-es").setAttribute("aria-pressed", lang === "es"); document.getElementById("l-en").setAttribute("aria-pressed", lang === "en");
+    fillProv(); renderTables(); chartUse(); chartSroi();
+    document.getElementById("kd25").innerHTML = kd(2025); document.getElementById("kd26").innerHTML = kd(2026); fx();
+    ["chip", "chip2"].forEach(function (id, n) { var c = document.getElementById(id); c.classList.toggle("on", sel >= 0); document.getElementById(n ? "chipt2" : "chipt").textContent = sel >= 0 ? R[sel][0] : ""; });
+    try { history.replaceState(null, "", "?lang=" + lang); } catch (e) {}
+    if (!panel.hidden) show(paso);
+  }
+  function setTab(k) {
+    tab = k;
+    ["main", "sroi"].forEach(function (x) { document.getElementById("pg-" + x).classList.toggle("on", x === k); document.getElementById("tab-" + x).setAttribute("aria-selected", x === k); });
+  }
+  function pick(i) { sel = (sel === i) ? -1 : i; paint(); }
+  document.addEventListener("click", function (e) {
+    var tr = e.target.closest && e.target.closest("tr[data-i]"); if (tr) { pick(+tr.getAttribute("data-i")); return; }
+    var tb = e.target.closest && e.target.closest("[data-tab]"); if (tb) setTab(tb.getAttribute("data-tab"));
+  });
+  document.addEventListener("keydown", function (e) { if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches("tr[data-i]")) { e.preventDefault(); pick(+e.target.getAttribute("data-i")); } });
+  ["prov", "prov2"].forEach(function (id) { document.getElementById(id).addEventListener("change", function (e) { prov = e.target.value; sel = -1; paint(); }); });
+  ["chipx", "chipx2"].forEach(function (id) { document.getElementById(id).addEventListener("click", function () { sel = -1; paint(); }); });
+  document.getElementById("l-es").addEventListener("click", function () { lang = "es"; paint(); });
+  document.getElementById("l-en").addEventListener("click", function () { lang = "en"; paint(); });
+
+  /* ---------- guía ---------- */
+  var UI = { es: { step: "Paso", of: "de", prev: "Anterior", next: "Siguiente", fin: "Terminar", close: "Cerrar", voz: "Narrar", gh: "Ficha técnica" }, en: { step: "Step", of: "of", prev: "Back", next: "Next", fin: "Finish", close: "Close", voz: "Narrate", gh: "Technical sheet" } };
+  var G = [
+    { tab: "main", sel: "#g-ttl", pick: -1, es: ["Costo-Beneficio de recursos de biblioteca", "Es un informe de Looker Studio con dos pestañas: «Matriz principal» y «SROI». Reúne costos y uso de cada recurso, año por año, de 2020 a 2026. En esta réplica los importes son ficticios; la estructura es la del informe."], en: ["Cost-benefit of library resources", "It is a Looker Studio report with two tabs: “Main matrix” and “SROI”. It gathers the cost and use of each resource, year by year, from 2020 to 2026. In this replica the amounts are fictitious; the structure is the report’s."] },
+    { tab: "main", sel: "#g-cop", pick: -1, es: ["Costos por año, en moneda local", "Una fila por recurso (bases de datos, libros y revistas) y una columna por año, con el total al pie. El informe real cuenta 97 filas; aquí se muestran 14. Se puede filtrar por proveedor con el selector de arriba."], en: ["Costs per year, in local currency", "One row per resource (databases, books and journals) and one column per year, with the total at the bottom. The real report counts 97 rows; 14 are shown here. You can filter by provider with the selector above."] },
+    { tab: "main", sel: "#g-usd", pick: -1, es: ["Los mismos costos, en dólares", "La segunda tabla repite el costo por recurso y año en dólares. Es la moneda que se usa después para calcular el SROI."], en: ["The same costs, in dollars", "The second table repeats the cost per resource and year in dollars. It is the currency later used to compute the SROI."] },
+    { tab: "main", sel: "#t-usd tbody tr:nth-child(1)", pick: 0, es: ["Elige un recurso y todo se filtra", "Al elegir un recurso, por ejemplo Scopus, las demás tablas y el gráfico se actualizan solos: se atenúan los otros recursos y el total pasa a ser el de ese recurso. Se quita con la ✕ o volviendo a pulsar la fila."], en: ["Pick a resource and everything filters", "When you pick a resource, for example Scopus, the other tables and the chart update by themselves: the other resources fade and the total becomes that resource’s. Remove it with the ✕ or by pressing the row again."] },
+    { tab: "main", sel: "#g-chart", pick: 0, es: ["Histórico de uso del recurso", "Las barras muestran cuántas personas usaron cada recurso en cada año. Con un recurso elegido, el gráfico muestra solo sus siete años. Tiene una opción para descartar años o sumar periodos nuevos."], en: ["Usage history of the resource", "The bars show how many people used each resource in each year. With a resource picked, the chart shows only its seven years. It has an option to drop years or add new periods."] },
+    { tab: "sroi", sel: "#g-trans", pick: -1, es: ["Pestaña SROI: costo por transacción", "La segunda pestaña empieza con el costo por transacción: lo que cuesta cada consulta o movimiento de un recurso, año por año. Sirve para comparar recursos caros con recursos muy usados."], en: ["SROI tab: cost per transaction", "The second tab starts with the cost per transaction: what each query or movement of a resource costs, year by year. It helps compare expensive resources with heavily used ones."] },
+    { tab: "sroi", sel: "#g-kd25", pick: -1, es: ["Datos clave 2025 y 2026", "Dos tarjetas resumen cada año: inversión realizada en dólares, población beneficiada, uso efectivo en transacciones y el valor sombra del mercado, es decir, lo que costaría cada consulta si la persona tuviera que pagarla."], en: ["Key figures 2025 and 2026", "Two cards summarise each year: investment made in dollars, beneficiary population, effective use in transactions and the market shadow value, that is, what each query would cost if the person had to pay for it."] },
+    { tab: "sroi", sel: "#g-fx", pick: -1, es: ["Ejercicio metodológico: cómo se calcula", "El SROI multiplica las transacciones del año por el valor sombra de cada consulta y lo compara con el costo de los recursos. El resultado se lee como cuántos dólares de valor recibe la comunidad por cada dólar invertido."], en: ["Methodological exercise: how it is calculated", "The SROI multiplies the year’s transactions by the shadow value of each query and compares it with the cost of the resources. The result reads as how many dollars of value the community receives for each dollar invested."] },
+    { tab: "sroi", sel: "#g-sroi", pick: -1, es: ["SROI por recurso", "La matriz final calcula el indicador de cada recurso para 2025 y 2026 y lo grafica. Permite ver qué recursos devuelven más valor por dólar y cuáles menos, que es la base para decidir qué mantener."], en: ["SROI per resource", "The final matrix computes the indicator for each resource for 2025 and 2026 and charts it. It shows which resources return more value per dollar and which less, which is the basis for deciding what to keep."] },
+    { tab: "sroi", sel: null, pick: -1, es: ["Qué falta documentar", "El informe ya calcula el indicador, pero el método, los supuestos y el periodo del SROI no están documentados, ni la fuente de datos ni quién lo mantiene. Eso es lo que sigue, y la ficha técnica lo declara abiertamente."], en: ["What is still to document", "The report already computes the indicator, but the SROI method, assumptions and period are not documented, nor is the data source or who maintains it. That is what comes next, and the technical sheet states it openly."] }
+  ];
+  var panel = document.getElementById("guia"), paso = 0, marked = null;
+  function show(i) {
+    paso = Math.max(0, Math.min(G.length - 1, i)); var g = G[paso], U = UI[lang];
+    if (marked) marked.classList.remove("gon");
+    setTab(g.tab); if ((g.pick >= 0 ? g.pick : -1) !== sel) { sel = g.pick >= 0 ? g.pick : -1; paint2(); }
+    var el = g.sel ? document.querySelector(g.sel) : null; marked = el;
+    if (el) { el.classList.add("gon"); el.scrollIntoView({ behavior: "instant", block: "center" }); }
+    panel.querySelector(".gk").textContent = U.step + " " + (paso + 1) + " " + U.of + " " + G.length;
+    panel.querySelector(".gt").textContent = g[lang][0]; panel.querySelector(".gx").textContent = g[lang][1];
+    panel.querySelector(".gp i").style.width = ((paso + 1) / G.length * 100) + "%";
+    var a = document.getElementById("ga"), s = document.getElementById("gn");
+    a.textContent = U.prev; a.disabled = paso === 0; s.textContent = paso === G.length - 1 ? U.fin : U.next; document.getElementById("gs").textContent = U.close;
+    document.getElementById("gvt").textContent = U.voz; panel.querySelector("#gh span").textContent = U.gh;
+    say();
+  }
+  function paint2() { var keep = panel.hidden; var p = paso; panelHold = true; paintCore(); panelHold = false; }
+  var panelHold = false;
+  function paintCore() {
+    renderTables(); chartUse(); chartSroi();
+    document.getElementById("kd25").innerHTML = kd(2025); document.getElementById("kd26").innerHTML = kd(2026); fx();
+    ["chip", "chip2"].forEach(function (id, n) { var c = document.getElementById(id); c.classList.toggle("on", sel >= 0); document.getElementById(n ? "chipt2" : "chipt").textContent = sel >= 0 ? R[sel][0] : ""; });
+  }
+  var synth = window.speechSynthesis && window.SpeechSynthesisUtterance ? window.speechSynthesis : null, voz = false, tm = null, gv = document.getElementById("gv");
+  if (!synth) gv.hidden = true;
+  function stopVoz() { if (synth) synth.cancel(); clearTimeout(tm); }
+  function offVoz() { stopVoz(); voz = false; gv.setAttribute("aria-pressed", "false"); }
+  function say() {
+    stopVoz(); if (!voz || !synth || panel.hidden) return;
+    var g = G[paso], u = new SpeechSynthesisUtterance(g[lang][0] + ". " + g[lang][1]), done = false; u.lang = lang === "es" ? "es-ES" : "en-US";
+    function nx() { if (done) return; done = true; if (!voz || panel.hidden) return; if (paso >= G.length - 1) offVoz(); else tm = setTimeout(function () { show(paso + 1); }, 900); }
+    u.onend = nx; u.onerror = nx; synth.speak(u);
+  }
+  gv.addEventListener("click", function () { voz = !voz; gv.setAttribute("aria-pressed", voz ? "true" : "false"); if (voz) say(); else stopVoz(); });
+  document.addEventListener("visibilitychange", function () { if (document.hidden) offVoz(); });
+  window.addEventListener("pagehide", offVoz);
+  function open() { panel.hidden = false; document.getElementById("bg").setAttribute("aria-pressed", "true"); show(0); document.getElementById("gn").focus({ preventScroll: true }); }
+  function close() { offVoz(); panel.hidden = true; document.getElementById("bg").setAttribute("aria-pressed", "false"); if (marked) marked.classList.remove("gon"); }
+  document.getElementById("bg").addEventListener("click", function () { panel.hidden ? open() : close(); });
+  document.getElementById("ga").addEventListener("click", function () { show(paso - 1); });
+  document.getElementById("gn").addEventListener("click", function () { paso >= G.length - 1 ? close() : show(paso + 1); });
+  document.getElementById("gs").addEventListener("click", close);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !panel.hidden) close(); });
+
+  var q = /[?&]lang=en/.test(location.search); if (q) lang = "en";
+  paint();
+})();
+</script>
+</body>
+</html>
