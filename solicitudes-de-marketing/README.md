@@ -2,68 +2,121 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 10 · Solicitudes de marketing
+# No. 09 · Solicitudes de marketing
 
-**Registered state:** ● In operation · **Pillar:** Institutional management
+**Status:** ● In operation · **Pillar:** Institutional management · **Version:** 1.0 · **Data cut-off:** 9 October 2026 (tracking dashboard) and 4 December 2026 (review)
 
-> Route to ask the library for communication support.
+> This route brings the library's communication requests into a single channel and keeps them on record.
 
-## For whom
-
-To document.
-
-## Why it was created (per the registry)
-
-To document.
+**Full technical sheet:** [Google Docs](https://docs.google.com/document/d/163pED1b-Z2L_9D0OvsyjpyPyavo797WdOKhxMgdz2WA/preview)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Library tracking panel (cut-off 9 October 2026)
+## 1. Identification of the initiative
 
-Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+| Field | Information |
+| --- | --- |
+| Name | Solicitudes de marketing: a route to request communication support from the library. |
+| Institution and unit | Higher-education institution - Library Area. |
+| Pillar in BiblioNova | Institutional management. |
+| Status | In operation according to the tracking dashboard (9 October 2026). No link published on the dashboard. |
+| Audience | Those who need communication for library events, services or campaigns (scope to be specified). |
+| Team | Libraries Team. |
+| Contact | biblionova283@gmail.com |
 
-- **64** requests.
-- In operation (“marketing-request automation”), no published link.
+## 2. Problem and opportunity
 
-## Figures read
+Communication requests (pieces, promotion of events and services) arrive through scattered channels and are hard to organize and prioritize.
 
-- **0** forms confirmed (not found or not tested)
+The opportunity is a single route to make them, which keeps a record of every request.
 
-## Documentation route
+The scope and the intake flow are not documented; they appear in section 9.
 
-| Step | State | Detail |
+## 3. Solution and innovation
+
+A route for requesting communication support, mentioned among the library's self-service requests and recorded as in operation on the dashboard, with 64 requests.
+
+**What sets it apart**
+
+- A single route to request communication support.
+- A record of requests that makes it possible to count them.
+
+**In one sentence:** This route brings the library's communication requests into a single channel and keeps them on record.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## 4. How it works and technology support
+
+The path was not seen in this review: there is no published link or confirmed form.
+
+| Component | Function | Support |
 | --- | --- | --- |
-| 1 · The before | ◌ No baseline | To document: Scope and intake flow |
-| 2 · What exists today | ● Seen | Mentioned among the self-service requests |
-| 3 · The after | ◌ To validate | No before/after comparison |
-| 4 · The evidence | ◌ To validate | Access: no link |
+| Request route | Receive the communication request. | To be specified. |
+| Record | Count the requests. | Tracking dashboard. |
+
+## 5. Results and available figures
+
+| Data point | Value | Date and source | How to read it |
+| --- | --- | --- | --- |
+| Requests | 64 | 9 October 2026. Library tracking dashboard. | Reported by the team; no defined period. |
+| Confirmed forms | 0 | 9 October 2026. | No form was found or tested. |
+
+The request count is a reported figure not verified here; it does not measure times or the results of the pieces.
+
+## 6. Impact on students, teachers and management
+
+| Group | Expected impact | Evidence to date |
+| --- | --- | --- |
+| Students | Indirect: better promotion of services and events. | No measurement. |
+| Teachers | A clear channel to request promotion of activities. | No measurement. |
+| Management | Organize and count communication requests. | 64 requests recorded. |
+
+It remains to be known who makes requests, what is delivered and in what time.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## How it was built (technical)
+## 7. Implementation, difficulties and continuity
 
-Only what the sources record; nothing is inferred.
+| Milestone | Date | Status |
+| --- | --- | --- |
+| Entry in the tracking dashboard | 9 October 2026 | In operation; 64 requests. |
 
-- ◐ Mentioned among the self-service requests on the hub page; at the cut of the earlier registry it was pending documentation.
-- ◌ Nothing about how it is built was seen.
+**Difficulties**
 
-**Not documented yet, to confirm with the owner:**
+- Scope, those responsible and form undocumented.
+- There is no published link.
 
-- ◌ Whether an operating form exists and what it connects to
-- ◌ Scope and owners
+**Continuity**
+
+- Next steps: document scope, form and those responsible, and define delivery-time indicators.
+- Sustainability: assign someone responsible for the flow.
+- Expansion: connect with the calendar of events and pieces.
+- Replication: the single request route is reusable.
+
+## 8. Evidence for the application
+
+| Code | Evidence | What it supports | Access |
+| --- | --- | --- | --- |
+|  | Tracking dashboard entry, 9 October 2026. | Status of the initiative. | Internal. |
+
+## 9. Data pending validation
+
+- Target audience, motivation and baseline.
+- Whether an operational form exists and what it connects to.
+- Scope, those responsible and delivery times.
+- Period and definition of the 64 requests.
+- Sheet code, start date, those responsible, budget and completion metrics.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## What was seen, what is declared and what is missing
+## 10. Innovation narrative for WURI
 
-**● Seen**
+Communicating well requires knowing what is needed and when. This route gathers the requests in a single channel and counts them.
 
-- Mentioned among the self-service requests
+The innovation is modest and practical: organizing communication work with the same self-service request approach used by other library services.
 
-**◌ To validate**
-
-- Scope, owners and form
+Today it is in operation with 64 reported requests; the scope and the flow are still being documented, and the sheet says so.
 
 ---
 
-A service, a link or a form existing is not taken as proof of results. Counts describe what was read, not impact.
+Everything above comes from the current technical sheet; items marked pending are not verified.
