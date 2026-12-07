@@ -6,7 +6,7 @@
 
 Procesos y datos de la biblioteca resueltos con herramientas propias.
 
-Este repositorio reúne las fichas de 7 iniciativas de un conjunto de 13 servicios y herramientas digitales de una biblioteca universitaria. Cada ficha explica qué es la iniciativa, para quién es, por qué se creó y qué evidencia hay, separando lo visto, lo declarado y lo que falta comprobar.
+Este repositorio reúne las fichas de 3 iniciativas de un conjunto de 9 servicios y herramientas digitales de una biblioteca universitaria. Cada ficha explica qué es la iniciativa, para quién es, por qué se creó y qué evidencia hay, separando lo visto, lo declarado y lo que falta comprobar.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
@@ -16,11 +16,7 @@ Este repositorio reúne las fichas de 7 iniciativas de un conjunto de 13 servici
 | --- | --- | --- | --- |
 | 05 | [Tablero SROI](tablero-sroi/README.es.md) | ● En operación | abierta |
 | 06 | [Tablero estadístico](tablero-estadistico/README.es.md) | ◐ En desarrollo | restringida |
-| 07 | [Catalog-IA](catalog-ia/README.es.md) | ◐ En desarrollo | sin enlace |
-| 08 | [Solicitudes de reserva de espacios](solicitudes-de-reserva-de-espacios/README.es.md) | ● En operación | abierta |
-| 09 | [Solicitudes de marketing](solicitudes-de-marketing/README.es.md) | ● En operación | sin enlace |
-| 10 | [Solicitudes de acreditación](solicitudes-de-acreditacion/README.es.md) | ○ Por documentar | abierta |
-| 11 | [Solicitudes de formación de usuarios](solicitudes-de-formacion-de-usuarios/README.es.md) | ◐ En desarrollo | sin enlace |
+| 07 | [Automatización de solicitudes](automatizacion-de-solicitudes/README.es.md) | ◐ En desarrollo | abierta |
 
 ## Cómo leer las fichas
 
