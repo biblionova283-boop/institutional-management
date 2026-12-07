@@ -8,7 +8,7 @@
 
 > Una sola iniciativa que ordena en rutas las solicitudes autogestionables de la biblioteca: reserva de espacios, marketing, acreditación y formación de usuarios.
 
-**Fichas de los componentes (Google Docs):** [Reserva de espacios](https://docs.google.com/document/d/1BpwwrpxJ5zs6SWL4vWe6PnoVcTF6JSEwbBuv5oBxLHc/preview) · [Marketing](https://docs.google.com/document/d/163pED1b-Z2L_9D0OvsyjpyPyavo797WdOKhxMgdz2WA/preview) · [Acreditación](https://docs.google.com/document/d/1ry0JrrUaa2xpnrJ6Y8jwtuLI1XZn5LC4BjReIAGktFs/preview) · [Formación de usuarios](https://docs.google.com/document/d/1ZOh7Ngc3qid3lhdpbtpwbHTFiuegNk_XEcXCP9eDCTI/preview)
+**Fichas de los componentes (Google Docs):** [Ficha general, con reserva de espacios](https://docs.google.com/document/d/1BpwwrpxJ5zs6SWL4vWe6PnoVcTF6JSEwbBuv5oBxLHc/preview) · [Marketing](https://docs.google.com/document/d/163pED1b-Z2L_9D0OvsyjpyPyavo797WdOKhxMgdz2WA/preview) · [Acreditación](https://docs.google.com/document/d/1ry0JrrUaa2xpnrJ6Y8jwtuLI1XZn5LC4BjReIAGktFs/preview) · [Formación de usuarios](https://docs.google.com/document/d/1ZOh7Ngc3qid3lhdpbtpwbHTFiuegNk_XEcXCP9eDCTI/preview)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
