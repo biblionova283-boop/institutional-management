@@ -6,7 +6,7 @@
 
 **Estado:** ● En operación · **Pilar:** Gestión institucional · **Versión:** 1.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (revisión)
 
-**Fecha de corte de datos: 7 de diciembre de 2026 (hoja de estadística del equipo)**
+**Fecha de corte de datos: 7 de diciembre de 2026**
 
 > El Tablero SROI pone en un solo informe el costo y el uso de cada recurso, año por año, como base para valorar el retorno social de la inversión de la biblioteca.
 
@@ -67,9 +67,9 @@ Una persona autorizada abre el informe, consulta el histórico de uso y las tabl
 | Filas en la tabla en pesos | 97 | 3 de diciembre de 2026. | Contador de la tabla; no se leyeron todas. |
 | Cálculos de retorno vistos | 0 | 3 de diciembre de 2026. | No se vio un cálculo en la página leída. |
 | Estado en el panel | En operación | 9 de octubre de 2026. Panel de seguimiento de la biblioteca. | Con enlace publicado. |
-| Proveedores mapeados | 97 (dato por confirmar) | Sin periodo informado. Reportado en la hoja de estadística del equipo, corte 7 de diciembre de 2026. | La celda de la hoja dice «97 Proveedores mapeados 147 recursos medidos»; se lee así, pero es ambigua: dato por confirmar. |
+| Proveedores mapeados | 97 (dato por confirmar) | Sin periodo informado. Corte 7 de diciembre de 2026. | La celda de la hoja dice «97 Proveedores mapeados 147 recursos medidos»; se lee así, pero es ambigua: dato por confirmar. |
 | Recursos medidos | 147 (dato por confirmar) | Sin periodo informado. Misma fuente. | Misma celda ambigua: dato por confirmar. |
-| Solicitudes realizadas | Sin dato | 7 de diciembre de 2026. Hoja de estadística del equipo. | La hoja no trae cifra. |
+| Solicitudes realizadas | Sin dato | 7 de diciembre de 2026. | La hoja no trae cifra. |
 
 No se publican importes. En la lectura se observaron valores repetidos en la columna de 2021 y un encabezado de año duplicado en la tabla en dólares; se listan en la sección 9. Un tablero de costos no es todavía un cálculo de retorno.
 

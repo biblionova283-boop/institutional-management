@@ -6,7 +6,7 @@
 
 **Status:** ● In operation · **Pillar:** Institutional management · **Version:** 1.0 · **Data cut-off:** October 9, 2026 (tracking panel) and December 4, 2026 (review)
 
-**Data cut-off: December 7, 2026 (team statistics sheet)**
+**Data cut-off: December 7, 2026**
 
 > The Tablero SROI puts the cost and use of each resource in a single report, year by year, as a basis for valuing the social return on the library's investment.
 
@@ -67,9 +67,9 @@ An authorized person opens the report, reviews the usage history and the cost ta
 | Rows in the peso table | 97 | December 3, 2026. | Table counter; not all were read. |
 | Return calculations seen | 0 | December 3, 2026. | No calculation was seen on the page that was read. |
 | Status in the panel | In operation | October 9, 2026. Library tracking panel. | With a published link. |
-| Providers mapped | 97 (to be confirmed) | No period reported. Reported in the team statistics sheet, cut-off December 7, 2026. | The sheet cell reads "97 Proveedores mapeados 147 recursos medidos"; it is read this way but is ambiguous: to be confirmed. |
+| Providers mapped | 97 (to be confirmed) | No period reported. Cut-off December 7, 2026. | The sheet cell reads "97 Proveedores mapeados 147 recursos medidos"; it is read this way but is ambiguous: to be confirmed. |
 | Resources measured | 147 (to be confirmed) | No period reported. Same source. | Same ambiguous cell: to be confirmed. |
-| Requests made | No data | December 7, 2026. Team statistics sheet. | The sheet has no figure. |
+| Requests made | No data | December 7, 2026. | The sheet has no figure. |
 
 No amounts are published. During the review, repeated values were observed in the 2021 column and a duplicated year header in the dollar table; they are listed in section 9. A cost dashboard is not yet a return calculation.
 
