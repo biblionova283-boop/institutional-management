@@ -6,7 +6,7 @@
 
 Library processes and data solved with in-house tools.
 
-This repository gathers the sheets of 8 initiatives from a set of 14 digital services and tools of a university library. Each sheet explains what the initiative is, who it is for, why it was created and what evidence exists, separating what was seen, what is declared and what is still to be checked.
+This repository gathers the sheets of 7 initiatives from a set of 13 digital services and tools of a university library. Each sheet explains what the initiative is, who it is for, why it was created and what evidence exists, separating what was seen, what is declared and what is still to be checked.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
@@ -16,12 +16,11 @@ This repository gathers the sheets of 8 initiatives from a set of 14 digital ser
 | --- | --- | --- | --- |
 | 05 | [Tablero SROI](tablero-sroi/README.md) | ● In operation | open |
 | 06 | [Tablero estadístico](tablero-estadistico/README.md) | ◐ In development | restricted |
-| 07 | [Tablero de adquisiciones](tablero-de-adquisiciones/README.md) | ◐ In development | no link |
-| 08 | [Catalog-IA](catalog-ia/README.md) | ◐ In development | no link |
-| 09 | [Solicitudes de reserva de espacios](solicitudes-de-reserva-de-espacios/README.md) | ● In operation | open |
-| 10 | [Solicitudes de marketing](solicitudes-de-marketing/README.md) | ● In operation | no link |
-| 11 | [Solicitudes de acreditación](solicitudes-de-acreditacion/README.md) | ○ To document | open |
-| 12 | [Solicitudes de formación de usuarios](solicitudes-de-formacion-de-usuarios/README.md) | ◐ In development | no link |
+| 07 | [Catalog-IA](catalog-ia/README.md) | ◐ In development | no link |
+| 08 | [Solicitudes de reserva de espacios](solicitudes-de-reserva-de-espacios/README.md) | ● In operation | open |
+| 09 | [Solicitudes de marketing](solicitudes-de-marketing/README.md) | ● In operation | no link |
+| 10 | [Solicitudes de acreditación](solicitudes-de-acreditacion/README.md) | ○ To document | open |
+| 11 | [Solicitudes de formación de usuarios](solicitudes-de-formacion-de-usuarios/README.md) | ◐ In development | no link |
 
 ## How to read the sheets
 
