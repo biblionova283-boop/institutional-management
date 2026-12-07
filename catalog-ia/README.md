@@ -2,67 +2,123 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 08 · Catalog-IA
+# No. 07 · Catalog-IA
 
-**Registered state:** ◐ In development · **Pillar:** Institutional management
+**Status:** ◐ In development · **Pillar:** Institutional management · **Version:** 1.0 · **Data cut-off:** October 9, 2026 (tracking panel) and December 4, 2026 (review)
 
-> Language model that proposes metadata, subjects and classification for records.
+> Catalog-IA proposes the description, subjects and classification of a record so that the expert only has to validate them.
 
-## For whom
-
-Technical-processing staff.
-
-## Why it was created (per the registry)
-
-To support cataloguing in a semi-automatic way, with human validation planned.
+**Full technical sheet:** [Google Docs](https://docs.google.com/document/d/1jOiBM_-M4x-yRMoCif39PW-nD6UgbXWZrahCwdUzMbM/preview)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Library tracking panel (cut-off 9 October 2026)
+## 1. Identification of the initiative
 
-Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+| Field | Information |
+| --- | --- |
+| Name | Catalog-IA: language model that proposes metadata, subjects and classification. |
+| Institution and unit | Higher-education institution - Library area. |
+| Pillar in BiblioNova | Institutional management. |
+| Status | In development according to the tracking panel (October 9, 2026). No link published in the panel. |
+| Audience | Technical processing staff. |
+| Team | Libraries team. |
+| Contact | biblionova283@gmail.com |
 
-In development (“technical processes”), no published link.
+## 2. Problem and opportunity
 
-## Figures read
+Cataloging a record (describing it, assigning subjects and classifying it) is expert work that takes time, and the volume of new material grows faster than the available staff.
 
-- **0** pilot tests recorded (not found or not tested)
+The opportunity is to support that task with a language model that proposes metadata, subjects and classification, and to let a person validate them.
 
-## Documentation route
+The time per record in manual cataloging is not measured; it is listed in section 9.
 
-| Step | State | Detail |
+## 3. Solution and innovation
+
+Catalog-IA is a language model, registered as in development, that would assign metadata, subjects and Dewey classification semi-automatically in technical processing, with human validation planned.
+
+**What sets it apart**
+
+- Automatic proposal of metadata, subjects and classification.
+- Human validation planned before each record is accepted.
+- Designed for the daily work of technical processing.
+
+**In one sentence:** Catalog-IA proposes the description, subjects and classification of a record so that the expert only has to validate them.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## 4. How it works and technology support
+
+There is not yet a verifiable walkthrough: the initiative is in development. The design envisions the model proposing and the technical processing person reviewing and accepting.
+
+| Component | Function | Support |
 | --- | --- | --- |
-| 1 · The before | ◌ No baseline | To document: Time per record in manual cataloguing |
-| 2 · What exists today | ◐ Declared | Recorded as in development; human validation planned |
-| 3 · The after | ◌ To validate | No before/after comparison |
-| 4 · The evidence | ◌ To validate | Access: no link |
+| Language model | Propose metadata, subjects and Dewey classification. | To be specified. |
+| Human validation | Accept, correct or reject each proposal. | Planned. |
+| Bibliographic records | Material to be cataloged. | Library system. |
+
+## 5. Results and available figures
+
+| Data point | Value | Date and source | How to read it |
+| --- | --- | --- | --- |
+| Status in the panel | In development | October 9, 2026. Library tracking panel. | No link published. |
+| Pilot tests recorded | 0 | October 9, 2026. | No pilot sample was found. |
+
+There are no accuracy figures or time-per-record figures; this sheet does not assume any.
+
+## 6. Impact on students, faculty and management
+
+| Group | Expected impact | Evidence to date |
+| --- | --- | --- |
+| Students | Indirect: material available sooner in the catalog. | No measurement. |
+| Faculty | Indirect: new material cataloged faster. | No measurement. |
+| Management | Reduce the time per record and free expert staff for higher-value tasks. | No measurement; initiative in development. |
+
+The impacts are design expectations. They will be confirmed with a pilot sample compared against manual cataloging.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## How it was built (technical)
+## 7. Implementation, difficulties and continuity
 
-Only what the sources record; nothing is inferred.
+| Milestone | Date | Status |
+| --- | --- | --- |
+| Entry in the tracking panel | October 9, 2026 | In development; human validation planned. |
 
-- ◐ Registered as in development: a language model to assign metadata, subjects and Dewey classification semi-automatically in technical processes.
-- ◌ No public evidence of operation or of how it is built was seen.
+**Difficulties**
 
-**Not documented yet, to confirm with the owner:**
+- There is no public evidence of operation or of how it is built.
+- The accuracy rate compared with expert cataloging is not measured.
 
-- ◌ Which model is used and how it is called
-- ◌ Human validation of each record and accuracy against manual cataloguing
+**Continuity**
+
+- Next steps: define the model and how it is invoked, run a pilot sample, and measure agreement with expert cataloging and time per record.
+- Sustainability: incorporate human validation into the technical processing workflow.
+- Expansion: extend from subjects to full classification and to other types of material.
+- Replication: the proposal-plus-validation workflow is applicable in other libraries.
+
+## 8. Evidence for the application
+
+| Code | Evidence | What it supports | Access |
+| --- | --- | --- | --- |
+|  | Tracking panel entry, October 9, 2026. | Status of the initiative. | Internal. |
+
+## 9. Data pending validation
+
+- Model used and how it is invoked.
+- Pilot sample, agreement with expert cataloging and time per record.
+- How each record is validated and who does it.
+- Planned date for going into operation and link.
+- Sheet code, start date, those responsible, budget and completion metrics.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## What was seen, what is declared and what is missing
+## 10. Innovation narrative for WURI
 
-**◐ Declared**
+Cataloging well is slow and requires experience. Catalog-IA proposes that a language model get the work started and that the expert validate it.
 
-- Recorded as in development; human validation planned
+The innovation lies in keeping human judgment at the center: the AI proposes, the person decides, and the library measures how accurate it is before trusting it.
 
-**◌ To validate**
-
-- Pilot sample, agreement with expert cataloguing and time per record
+Today it is in development and without pilot tests. The sheet presents it that way and names the measurement that is missing.
 
 ---
 
-A service, a link or a form existing is not taken as proof of results. Counts describe what was read, not impact.
+Everything above comes from the current technical sheet; items marked pending are not verified.
