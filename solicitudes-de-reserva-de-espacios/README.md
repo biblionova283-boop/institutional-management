@@ -2,77 +2,129 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 09 · Solicitudes de reserva de espacios
+# No. 08 · Solicitudes de reserva de espacios
 
-**Registered state:** ● In operation · **Pillar:** Institutional management
+**Status:** ● In operation · **Pillar:** Institutional management · **Version:** 1.0 · **Data cut-off:** 9 October 2026 (tracking dashboard) and 4 December 2026 (review)
 
-> Service to book rooms, computers and collaborative spaces.
+> This service replaces the counter and email procedure with a form that is processed automatically, so that a library space can be booked in a few steps.
 
-## For whom
-
-Students, teachers and staff.
-
-## Why it was created (per the registry)
-
-To speed up the scheduling of library spaces.
+**Full technical sheet:** [Google Docs](https://docs.google.com/document/d/1BpwwrpxJ5zs6SWL4vWe6PnoVcTF6JSEwbBuv5oBxLHc/preview)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Library tracking panel (cut-off 9 October 2026)
+## 1. Identification of the initiative
 
-Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+| Field | Information |
+| --- | --- |
+| Name | Solicitudes de reserva de espacios: a service to book rooms, computers and collaborative spaces. |
+| Institution and unit | Higher-education institution - Library Area. |
+| Pillar in BiblioNova | Institutional management. |
+| Status | In operation according to the tracking dashboard (9 October 2026). Public page of the service reviewed. |
+| Audience | Students, teachers and staff. |
+| Team | Libraries Team. |
+| Contact | biblionova283@gmail.com |
 
-- **8,874** reservations in total.
-- Per location: **3,880**, **1,055** and **3,939**.
-- In operation (“room automation”), with a published link.
+## 2. Problem and opportunity
 
-## Figures read
+Booking a room, a computer or a collaborative space at the counter, by phone or by email requires human attention, creates schedule clashes and leaves little record of use.
 
-- **4** components declared
-- **0** tested (not found or not tested)
+The opportunity is to speed up scheduling with an automated flow that records every request.
 
-- 4 automation components declared in the registry: forms, automation scripts, email and spreadsheets. None was tested end to end.
+Previous response times are not documented; they appear in section 9.
 
-## Documentation route
+## 3. Solution and innovation
 
-| Step | State | Detail |
+A service for booking rooms, computers and collaborative spaces with a public page. According to the record, it runs on forms, automation scripts (Apps Script), email and spreadsheets.
+
+**What sets it apart**
+
+- A single entry point for different types of space.
+- Automation with commonly used tools, with no new system in between.
+- A record of every booking, which makes it possible to count its use by campus.
+
+**In one sentence:** This service replaces the counter and email procedure with a form that is processed automatically, so that a library space can be booked in a few steps.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## 4. How it works and technology support
+
+The person opens the service page, fills in the form with the space and the time, and the request goes through the script, the spreadsheet and the confirmation email. The end-to-end flow was not tested in this review.
+
+| Component | Function | Support |
 | --- | --- | --- |
-| 1 · The before | ◌ No baseline | To document: Earlier response times |
-| 2 · What exists today | ● Seen | Public service page |
-| 3 · The after | ◌ To validate | No before/after comparison |
-| 4 · The evidence | ● Seen | Access: open |
+| Public page | Explains the service and gives access to the form. | Library website. |
+| Forms | Collect the request. | Online forms. |
+| Automation scripts | Process and record the request. | Apps Script. |
+| Email | Notify and confirm. | Email. |
+| Spreadsheets | Booking record. | Spreadsheets. |
+
+## 5. Results and available figures
+
+| Data point | Value | Date and source | How to read it |
+| --- | --- | --- | --- |
+| Total bookings | 8,874 | 9 October 2026. Library tracking dashboard. | Reported by the team; no defined period. |
+| Bookings by campus | 3,880 · 1,055 · 3,939 | Same origin. | Three campuses; unnamed. |
+| Declared components | 4 | 9 October 2026. | Forms, scripts, email and spreadsheets; none tested end to end. |
+
+The total number of bookings is a figure reported by the team, neither verified here nor tied to a defined period. A recorded booking does not measure satisfaction or response time.
+
+## 6. Impact on students, teachers and management
+
+| Group | Expected impact | Evidence to date |
+| --- | --- | --- |
+| Students | Book a space without going to the counter. | 8,874 bookings recorded in total. |
+| Teachers | Schedule rooms for academic activities. | Included in the total; no breakdown. |
+| Management | Usage record by campus and less in-person service load. | Bookings by campus on the dashboard. |
+
+The count describes recorded use; it does not measure how much time is saved or the satisfaction of those who book.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## How it was built (technical)
+## 7. Implementation, difficulties and continuity
 
-Only what the sources record; nothing is inferred.
+| Milestone | Date | Status |
+| --- | --- | --- |
+| Entry in the tracking dashboard | 9 October 2026 | In operation, with a published link. |
+| Review of the public page | 3 December 2026 | Done. |
 
-- ● The room and space service has a public page.
-- ◐ The registry states that requests run through forms, automation scripts (Apps Script), email and spreadsheets.
-- ◌ The flow itself was not read or tested, so each step being automated is not confirmed.
+**Difficulties**
 
-**Not documented yet, to confirm with the owner:**
+- The end-to-end flow was not tested.
+- It is not documented who answers the request or how quickly.
+- The total number of bookings has no defined period.
 
-- ◌ The entry form and how a request moves through the script and the spreadsheet
-- ◌ Who answers the request and in what time
+**Continuity**
+
+- Next steps: document the path of a request, measure response times and set a period for the count.
+- Sustainability: define who is responsible for the script and the booking spreadsheet.
+- Expansion: add types of space and automatic reminders.
+- Replication: the form, script and spreadsheet model can be reproduced with free tools.
+
+## 8. Evidence for the application
+
+| Code | Evidence | What it supports | Access |
+| --- | --- | --- | --- |
+| E01 | Public page of the service. | Existence and offering. | Public. |
+| E02 | Tracking dashboard entry, 9 October 2026. | 8,874 bookings and in-operation status. | Internal. |
+
+## 9. Data pending validation
+
+- Entry form and path of a request through the script and spreadsheet.
+- Who answers the request and how quickly; previous baseline.
+- Period and definition of the total bookings and of the figures by campus.
+- Assessment by those who use the service.
+- Sheet code, start date, those responsible, budget and completion metrics.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## What was seen, what is declared and what is missing
+## 10. Innovation narrative for WURI
 
-**● Seen**
+Booking a space usually means writing, waiting and confirming. This service reduces it to a form that is processed automatically.
 
-- Public service page
+The innovation lies in achieving this with common tools (forms, scripts, email and spreadsheets), so that any library can reproduce it without buying a system.
 
-**◐ Declared**
-
-- Automation recorded, no end-to-end test
-
-**◌ To validate**
-
-- End-to-end flow; requests handled and times with period
+Today it is in operation and totals 8,874 reported bookings. It remains to be shown how much time it saves and how satisfied the community is; that measurement is the next step.
 
 ---
 
-A service, a link or a form existing is not taken as proof of results. Counts describe what was read, not impact.
+Everything above comes from the current technical sheet; items marked pending are not verified.
