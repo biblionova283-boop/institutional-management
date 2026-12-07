@@ -6,6 +6,8 @@
 
 **Estado:** ● En operación · **Pilar:** Gestión institucional · **Versión:** 1.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (revisión)
 
+**Fecha de corte de datos: 7 de diciembre de 2026 (hoja de estadística del equipo)**
+
 > El Tablero SROI pone en un solo informe el costo y el uso de cada recurso, año por año, como base para valorar el retorno social de la inversión de la biblioteca.
 
 **Ficha técnica completa:** [Google Docs](https://docs.google.com/document/d/1ermUmBkErbYgd1n7f4aAujtP0gOY0asQ87sz7IHNSQE/preview) · **Réplica interactiva:** [abrir](https://biblionova283-boop.github.io/institutional-management/tablero-sroi/demo/?lang=es)
@@ -65,6 +67,9 @@ Una persona autorizada abre el informe, consulta el histórico de uso y las tabl
 | Filas en la tabla en pesos | 97 | 3 de diciembre de 2026. | Contador de la tabla; no se leyeron todas. |
 | Cálculos de retorno vistos | 0 | 3 de diciembre de 2026. | No se vio un cálculo en la página leída. |
 | Estado en el panel | En operación | 9 de octubre de 2026. Panel de seguimiento de la biblioteca. | Con enlace publicado. |
+| Proveedores mapeados | 97 (dato por confirmar) | Sin periodo informado. Reportado en la hoja de estadística del equipo, corte 7 de diciembre de 2026. | La celda de la hoja dice «97 Proveedores mapeados 147 recursos medidos»; se lee así, pero es ambigua: dato por confirmar. |
+| Recursos medidos | 147 (dato por confirmar) | Sin periodo informado. Misma fuente. | Misma celda ambigua: dato por confirmar. |
+| Solicitudes realizadas | Sin dato | 7 de diciembre de 2026. Hoja de estadística del equipo. | La hoja no trae cifra. |
 
 No se publican importes. En la lectura se observaron valores repetidos en la columna de 2021 y un encabezado de año duplicado en la tabla en dólares; se listan en la sección 9. Un tablero de costos no es todavía un cálculo de retorno.
 
@@ -112,6 +117,7 @@ El impacto en gestión es una expectativa de diseño. Se confirmará cuando exis
 - Fuente de datos del informe y responsable de su mantenimiento.
 - Método SROI, supuestos y periodo; revisión de la pestaña «SROI».
 - Validación de los valores repetidos y del encabezado de año duplicado.
+- Confirmar la celda de la hoja «97 Proveedores mapeados 147 recursos medidos» y su periodo (sin periodo informado).
 - Cuál de los dos identificadores de informe es el vigente.
 - Código de la ficha, fecha de inicio, responsables, presupuesto y métricas de finalización.
 
