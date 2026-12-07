@@ -1,0 +1,117 @@
+[English](README.md) · **Español**
+
+<p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
+
+# N.º 07 · Automatización de solicitudes
+
+**Estado:** ◐ En desarrollo (un componente de cuatro en operación) · **Pilar:** Gestión institucional · **Versión:** 2.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (revisión)
+
+> Una sola iniciativa que ordena en rutas las solicitudes autogestionables de la biblioteca: reserva de espacios, marketing, acreditación y formación de usuarios.
+
+**Fichas de los componentes (Google Docs):** [Reserva de espacios](https://docs.google.com/document/d/1BpwwrpxJ5zs6SWL4vWe6PnoVcTF6JSEwbBuv5oBxLHc/preview) · [Marketing](https://docs.google.com/document/d/163pED1b-Z2L_9D0OvsyjpyPyavo797WdOKhxMgdz2WA/preview) · [Acreditación](https://docs.google.com/document/d/1ry0JrrUaa2xpnrJ6Y8jwtuLI1XZn5LC4BjReIAGktFs/preview) · [Formación de usuarios](https://docs.google.com/document/d/1ZOh7Ngc3qid3lhdpbtpwbHTFiuegNk_XEcXCP9eDCTI/preview)
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## 1. Identificación de la iniciativa
+
+| Campo | Información |
+| --- | --- |
+| Nombre | Automatización de solicitudes: cuatro rutas de solicitud tratadas como una sola iniciativa. |
+| Institución y unidad | Institución de educación superior - Área de Bibliotecas. |
+| Pilar en BiblioNova | Gestión institucional. |
+| Estado | En desarrollo en conjunto; véase la tabla de componentes. |
+| Público | Estudiantes, docentes, programas y dependencias. |
+| Equipo | Equipo de Bibliotecas. |
+| Contacto | biblionova283@gmail.com |
+
+Esta iniciativa reemplaza cuatro fichas separadas (reserva de espacios, marketing, acreditación y formación de usuarios), que ahora son sus componentes. No se retiró nada de su evidencia; queda reunida aquí.
+
+## 2. Problema y oportunidad
+
+Las solicitudes que llegan a una biblioteca (una sala, una pieza gráfica, apoyo a un proceso de acreditación, una capacitación) suelen entrar por mostrador, teléfono o correo, dependen de atención humana y dejan poco registro.
+
+La oportunidad es darle a cada tipo de solicitud una ruta y, donde se pueda, automatizarla con herramientas comunes (formularios, scripts, correo y hojas de cálculo), de modo que cada solicitud quede registrada y pueda contarse.
+
+## 3. Solución e innovación
+
+| Componente | Estado | Qué es |
+| --- | --- | --- |
+| Reserva de espacios | ● En operación | Servicio para reservar salas, computadores y espacios colaborativos, con página pública. Según el registro, funciona con formularios, Apps Script, correo y hojas de cálculo. |
+| Marketing | ● En operación | Ruta para pedir apoyo de comunicación, registrada con 64 solicitudes. No se encontró ni se probó ningún formulario. |
+| Acreditación | ○ Por documentar | Ruta para pedir apoyo en procesos de acreditación; aparece en la oferta de servicios. No se muestra que sea un flujo automatizado. |
+| Formación de usuarios | ◐ En desarrollo | Flujo para reunir las solicitudes de capacitación de docentes, programas y dependencias. No se encontró ni se probó ningún formulario. |
+
+**Qué la distingue**
+
+- Una iniciativa y una lógica para cuatro tipos de solicitud.
+- Automatización con herramientas de uso común, sin un sistema nuevo de por medio.
+- Registro de cada solicitud, que permite contar el uso.
+
+**En una frase:** cada tipo de solicitud tiene una ruta clara y las que se pueden automatizar se automatizan, para que la biblioteca responda con orden y cuente lo que recibe.
+
+## 4. Cómo funciona y soporte tecnológico
+
+En la reserva de espacios, la persona abre la página del servicio, llena el formulario con el espacio y la hora, y la solicitud pasa por el script, la hoja de cálculo y el correo de confirmación; el flujo de punta a punta no se probó en esta revisión. En las otras tres rutas aún no hay un recorrido verificable.
+
+| Componente | Función | Soporte |
+| --- | --- | --- |
+| Página pública | Explica el servicio y da acceso al formulario. | Sitio web de la biblioteca. |
+| Formularios | Recogen la solicitud. | Formularios en línea. |
+| Scripts de automatización | Procesan y registran la solicitud. | Apps Script. |
+| Correo | Avisa y confirma. | Correo electrónico. |
+| Hojas de cálculo | Registro de solicitudes. | Hojas de cálculo. |
+
+## 5. Resultados y cifras disponibles
+
+| Dato | Valor | Fecha y fuente | Cómo leerlo |
+| --- | --- | --- | --- |
+| Reservas de espacios, total | 8.874 | 9 de octubre de 2026. Panel de seguimiento de la biblioteca. | Reportado por el equipo; sin periodo definido. |
+| Reservas por sede | 3.880 · 1.055 · 3.939 | Mismo origen. | Tres sedes; sin nombrar. |
+| Solicitudes de marketing | 64 | 9 de octubre de 2026. Mismo origen. | Reportado por el equipo; sin periodo definido. |
+| Formularios confirmados (marketing, formación) | 0 | 9 de octubre de 2026. | Ninguno encontrado ni probado. |
+| Flujos automatizados confirmados (acreditación) | 0 | 9 de octubre de 2026. | No encontrados o no probados. |
+
+Las cifras las reporta el equipo; no se verificaron aquí ni se atan a un periodo definido. Una solicitud registrada no mide satisfacción ni tiempo de respuesta.
+
+## 6. Impacto en estudiantes, docentes y gestión
+
+| Grupo | Impacto esperado | Evidencia a la fecha |
+| --- | --- | --- |
+| Estudiantes | Pedir un espacio o un servicio sin ir al mostrador. | 8.874 reservas registradas en total. |
+| Docentes | Programar salas, capacitaciones y apoyo de comunicación. | Incluido en los totales; sin desglose. |
+| Gestión | Registro de uso por sede y menos carga de atención presencial. | Reservas por sede en el panel. |
+
+## 7. Implementación, dificultades y continuidad
+
+**Dificultades**
+
+- Solo la reserva de espacios está en operación y su flujo de punta a punta no se probó.
+- No está documentado quién responde cada solicitud ni con qué rapidez.
+- Los totales no tienen periodo definido.
+
+**Continuidad**
+
+- Próximos pasos: documentar el recorrido de una solicitud en cada ruta, medir tiempos de respuesta y fijar un periodo para los conteos.
+- Sostenibilidad: definir responsables de cada script y hoja de cálculo.
+- Expansión: poner en operación acreditación y formación de usuarios y añadir recordatorios automáticos.
+- Réplica: el modelo de formulario, script y hoja de cálculo se puede reproducir con herramientas gratuitas.
+
+## 8. Evidencia para la postulación
+
+| Código | Evidencia | Qué respalda | Acceso |
+| --- | --- | --- | --- |
+| E01 | Página pública del servicio de reservas. | Existencia y oferta. | Pública. |
+| E02 | Entrada del panel de seguimiento, 9 de octubre de 2026. | 8.874 reservas, 64 solicitudes y los estados. | Interno. |
+| E03 | Ruta pública para pedir apoyo de acreditación. | Existencia de la ruta, no de la automatización. | Pública. |
+
+## 9. Datos pendientes de validar
+
+- Formularios de entrada y recorrido de una solicitud en marketing, acreditación y formación de usuarios.
+- Quién responde cada solicitud y con qué rapidez; línea base previa.
+- Periodo y definición de los totales y de las cifras por sede.
+- Fecha de puesta en operación de acreditación y formación de usuarios.
+- Código de ficha, fecha de inicio, responsables, presupuesto y métricas de cierre.
+
+---
+
+Todo lo anterior proviene de las fichas técnicas vigentes; lo marcado como pendiente no está verificado.
