@@ -6,6 +6,8 @@
 
 **Status:** ◐ In development · **Pillar:** Institutional management · **Version:** 1.0 · **Data cut-off:** October 9, 2026 (tracking panel) and December 4, 2026 (review)
 
+**Data cut-off: December 7, 2026 (team statistics sheet)**
+
 > The Tablero estadístico aims to bring the library's management indicators together in a single report, by period, program and user type.
 
 **Full technical sheet:** [Google Docs](https://docs.google.com/document/d/1dvLPDKAXFa2QtiAAPDDS8837NDslTGvQ8XGObuftu2A/preview)
@@ -62,8 +64,10 @@ An authorized person opens the report with their institutional session and consu
 | --- | --- | --- | --- |
 | Status in the panel | In development | October 9, 2026. Library tracking panel. | No link published. |
 | Data seen | 0 | December 3, 2026. | The account selector was reached; no data was seen. |
+| Measure recorded in the sheet | Usage statistics (usability) of academic programs | December 7, 2026. Reported in the team statistics sheet; no period reported. | It is the intended measure; the sheet has no figure. |
+| Users reached and requests | No figure | December 7, 2026. Team statistics sheet. | No data to show. |
 
-This initiative does not have figures yet: no report data was seen and this sheet does not assume any.
+This initiative does not have figures yet: no report data was seen, the team statistics sheet has no figure and this sheet does not assume any.
 
 ## 6. Impact on students, faculty and management
 
