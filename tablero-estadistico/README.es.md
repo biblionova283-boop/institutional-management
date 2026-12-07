@@ -6,7 +6,7 @@
 
 **Estado:** ◐ En desarrollo · **Pilar:** Gestión institucional · **Versión:** 1.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (revisión)
 
-**Fecha de corte de datos: 7 de diciembre de 2026 (hoja de estadística del equipo)**
+**Fecha de corte de datos: 7 de diciembre de 2026**
 
 > El Tablero estadístico busca reunir en un solo informe los indicadores de gestión de la biblioteca, por periodo, programa y tipo de usuario.
 
@@ -64,10 +64,10 @@ Una persona autorizada abre el informe con su sesión institucional y consulta l
 | --- | --- | --- | --- |
 | Estado en el panel | En desarrollo | 9 de octubre de 2026. Panel de seguimiento de la biblioteca. | Sin enlace publicado. |
 | Datos vistos | 0 | 3 de diciembre de 2026. | Se llegó al selector de cuentas; no se vieron datos. |
-| Medida registrada en la hoja | Estadística de uso (usabilidad) de programas académicos | 7 de diciembre de 2026. Reportado en la hoja de estadística del equipo; sin periodo informado. | Es la medida prevista; la hoja no trae cifra. |
-| Usuarios alcanzados y solicitudes | Sin cifra | 7 de diciembre de 2026. Hoja de estadística del equipo. | No hay dato que mostrar. |
+| Programas académicos con estadística de uso (usabilidad) | 108 | 7 de diciembre de 2026. Sin periodo informado. | Cuenta de programas académicos incluidos en la medida de uso; no mide visitas ni usuarios. |
+| Usuarios alcanzados y solicitudes | Sin cifra | 7 de diciembre de 2026. | No hay dato que mostrar. |
 
-Esta iniciativa aún no tiene cifras: no se vieron datos del informe, la hoja de estadística del equipo no trae cifra y esta ficha no las supone.
+La única cifra disponible es la de 108 programas académicos con estadística de uso. No se vieron datos del informe, no hay cifras de usuarios alcanzados ni de solicitudes y esta ficha no las supone.
 
 ## 6. Impacto en estudiantes, docentes y gestión
 
