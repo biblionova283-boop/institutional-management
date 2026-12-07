@@ -67,7 +67,7 @@ En la reserva de espacios, la persona abre la página del servicio, llena el for
 
 | Dato | Valor | Fecha y fuente | Cómo leerlo |
 | --- | --- | --- | --- |
-| Reservas de espacios: solicitudes recibidas | 10.255 | Sin periodo informado. Reportado en la hoja de estadística del equipo, corte 7 de diciembre de 2026. | Reemplaza la cifra anterior del panel de seguimiento (9 de octubre de 2026). Usuarios alcanzados: sin dato. |
+| Reservas de espacios: solicitudes en total | 10.255 | Sin periodo informado. Reportado en la hoja de estadística del equipo, corte 7 de diciembre de 2026. | Reemplaza la cifra anterior del panel de seguimiento (9 de octubre de 2026). Usuarios alcanzados: sin dato. |
 | Marketing: solicitudes recibidas | 74 | Sin periodo informado. Misma fuente. | Reemplaza la cifra anterior del panel de seguimiento. |
 | Marketing: usuarios alcanzados | 9 | Sin periodo informado. Misma fuente. | Reportado en la hoja. |
 | Acreditación: solicitudes recibidas | 15 | Sin periodo informado. Misma fuente. | Solicitudes de programas académicos. |
@@ -75,6 +75,16 @@ En la reserva de espacios, la persona abre la página del servicio, llena el for
 | Formación de usuarios | Sin datos | 7 de diciembre de 2026. Misma fuente. | La hoja no trae solicitudes ni usuarios. |
 | Formularios confirmados (marketing, formación) | 0 | 9 de octubre de 2026. | Ninguno encontrado ni probado. |
 | Flujos automatizados confirmados (acreditación) | 0 | 9 de octubre de 2026. | No encontrados o no probados. |
+
+**Reserva de espacios: solicitudes por tipo de usuario y sede**
+
+Fuente: archivo de solicitudes de espacios de cada sede, leído el 7 de diciembre de 2026. Corresponde a 2.637 de las 10.255 solicitudes en total. Las sedes siguen el orden del archivo.
+
+| Sede | Periodo de las solicitudes | Estudiantes | Docentes | Administrativos | Total |
+| --- | --- | --- | --- | --- | --- |
+| Sede 3 | 21 jul 2025 – 27 oct 2026 | 1.033 | 165 | 71 | 1.271 (2 sin tipo de usuario) |
+| Sede 2 | 23 jul 2025 – 3 nov 2026 | 144 | 112 | 20 | 276 |
+| Sede 1 | 19 may 2025 – 9 nov 2026 | 823 | 220 | 47 | 1.090 |
 
 Las cifras se reportan en la hoja de estadística del equipo (corte 7 de diciembre de 2026); la hoja no informa periodo para ninguna de ellas y la hoja no trae el desglose por sede que se mostraba antes. Una solicitud registrada no mide satisfacción ni tiempo de respuesta.
 

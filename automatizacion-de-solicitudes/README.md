@@ -67,7 +67,7 @@ For space booking, the person opens the service page, fills in the form with the
 
 | Data point | Value | Date and source | How to read it |
 | --- | --- | --- | --- |
-| Space bookings: requests received | 10,255 | No period reported. Reported in the team statistics sheet, cut-off 7 December 2026. | Replaces the earlier tracking-dashboard figure (9 October 2026). Users reached: no data. |
+| Space bookings: requests in total | 10,255 | No period reported. Reported in the team statistics sheet, cut-off 7 December 2026. | Replaces the earlier tracking-dashboard figure (9 October 2026). Users reached: no data. |
 | Marketing: requests received | 74 | No period reported. Same source. | Replaces the earlier tracking-dashboard figure. |
 | Marketing: users reached | 9 | No period reported. Same source. | Reported in the sheet. |
 | Accreditation: requests received | 15 | No period reported. Same source. | Requests from academic programmes. |
@@ -75,6 +75,16 @@ For space booking, the person opens the service page, fills in the form with the
 | User training | No data | 7 December 2026. Same source. | The sheet has no requests or users. |
 | Confirmed forms (marketing, training) | 0 | 9 October 2026. | None found or tested. |
 | Confirmed automated flows (accreditation) | 0 | 9 October 2026. | Not found or not tested. |
+
+**Space bookings: requests by user type and site**
+
+Source: each site’s space-request file, read on 7 December 2026. It covers 2,637 of the 10,255 requests in total. The sites follow the order of the file.
+
+| Site | Period of the requests | Students | Teaching staff | Administrative staff | Total |
+| --- | --- | --- | --- | --- | --- |
+| Site 3 | 21 Jul 2025 – 27 Oct 2026 | 1,033 | 165 | 71 | 1,271 (2 without user type) |
+| Site 2 | 23 Jul 2025 – 3 Nov 2026 | 144 | 112 | 20 | 276 |
+| Site 1 | 19 May 2025 – 9 Nov 2026 | 823 | 220 | 47 | 1,090 |
 
 The figures are reported in the team statistics sheet (cut-off 7 December 2026); the sheet gives no period for any of them and does not carry the breakdown by site that was shown before. A recorded request does not measure satisfaction or response time.
 
