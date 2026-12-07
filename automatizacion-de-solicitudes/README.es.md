@@ -67,7 +67,7 @@ En la reserva de espacios, la persona abre la página del servicio, llena el for
 
 | Dato | Valor | Fecha y fuente | Cómo leerlo |
 | --- | --- | --- | --- |
-| Reservas de espacios: solicitudes en total | 10.255 | Sin periodo informado. Reportado en la hoja de estadística del equipo, corte 7 de diciembre de 2026. | Reemplaza la cifra anterior del panel de seguimiento (9 de octubre de 2026). Usuarios alcanzados: sin dato. |
+| Reservas de espacios: solicitudes en total | 10.255 | 19 may 2025 – 9 nov 2026. Reportado en la hoja de estadística del equipo, corte 7 de diciembre de 2026. | Reemplaza la cifra anterior del panel de seguimiento (9 de octubre de 2026). Usuarios alcanzados: sin dato. |
 | Marketing: solicitudes recibidas | 74 | Sin periodo informado. Misma fuente. | Reemplaza la cifra anterior del panel de seguimiento. |
 | Marketing: usuarios alcanzados | 9 | Sin periodo informado. Misma fuente. | Reportado en la hoja. |
 | Acreditación: solicitudes recibidas | 15 | Sin periodo informado. Misma fuente. | Solicitudes de programas académicos. |
@@ -86,13 +86,13 @@ Fuente: archivo de solicitudes de espacios de cada sede, leído el 7 de diciembr
 | Sede 2 | 23 jul 2025 – 3 nov 2026 | 144 | 112 | 20 | 276 |
 | Sede 1 | 19 may 2025 – 9 nov 2026 | 823 | 220 | 47 | 1.090 |
 
-Las cifras se reportan en la hoja de estadística del equipo (corte 7 de diciembre de 2026); la hoja no informa periodo para ninguna de ellas y la hoja no trae el desglose por sede que se mostraba antes. Una solicitud registrada no mide satisfacción ni tiempo de respuesta.
+Las cifras se reportan en la hoja de estadística del equipo (corte 7 de diciembre de 2026); la hoja no informa periodo para las cifras de marketing y acreditación (el total de reservas de espacios abarca del 19 de mayo de 2025 al 9 de noviembre de 2026) y no trae el desglose por sede que se mostraba antes. Una solicitud registrada no mide satisfacción ni tiempo de respuesta.
 
 ## 6. Impacto en estudiantes, docentes y gestión
 
 | Grupo | Impacto esperado | Evidencia a la fecha |
 | --- | --- | --- |
-| Estudiantes | Pedir un espacio o un servicio sin ir al mostrador. | 10.255 solicitudes de reserva recibidas (hoja de estadística del equipo, sin periodo informado). |
+| Estudiantes | Pedir un espacio o un servicio sin ir al mostrador. | 10.255 solicitudes de reserva recibidas entre el 19 de mayo de 2025 y el 9 de noviembre de 2026 (hoja de estadística del equipo). |
 | Docentes | Programar salas, capacitaciones y apoyo de comunicación. | Incluido en los totales; sin desglose. |
 | Gestión | Registro de uso por sede y menos carga de atención presencial. | La hoja de estadística del equipo no trae desglose por sede; hay cifras por componente (reservas, marketing, acreditación). |
 
@@ -102,7 +102,7 @@ Las cifras se reportan en la hoja de estadística del equipo (corte 7 de diciemb
 
 - Solo la reserva de espacios está en operación y su flujo de punta a punta no se probó.
 - No está documentado quién responde cada solicitud ni con qué rapidez.
-- Los totales no tienen periodo definido.
+- Los totales de marketing y acreditación no tienen periodo definido.
 
 **Continuidad**
 
@@ -117,14 +117,14 @@ Las cifras se reportan en la hoja de estadística del equipo (corte 7 de diciemb
 | --- | --- | --- | --- |
 | E01 | Página pública del servicio de reservas. | Existencia y oferta. | Pública. |
 | E02 | Entrada del panel de seguimiento, 9 de octubre de 2026. | Los estados de los componentes. | Interno. |
-| E04 | Hoja de estadística del equipo, 7 de diciembre de 2026. | 10.255 reservas, 74 solicitudes de marketing, 15 de acreditación de 3 programas; formación sin datos. | Interno. |
+| E04 | Hoja de estadística del equipo, 7 de diciembre de 2026. | 10.255 reservas (19 may 2025 – 9 nov 2026), 74 solicitudes de marketing, 15 de acreditación de 3 programas; formación sin datos. | Interno. |
 | E03 | Ruta pública para pedir apoyo de acreditación. | Existencia de la ruta, no de la automatización. | Pública. |
 
 ## 9. Datos pendientes de validar
 
 - Formularios de entrada y recorrido de una solicitud en marketing, acreditación y formación de usuarios.
 - Quién responde cada solicitud y con qué rapidez; línea base previa.
-- Periodo de los totales por componente (la hoja de estadística no informa periodo) y definición de cada cifra.
+- Periodo de los totales de marketing y acreditación (la hoja de estadística no lo informa) y definición de cada cifra.
 - Usuarios alcanzados en reserva de espacios y cualquier dato de formación de usuarios: la hoja no los trae.
 - Fecha de puesta en operación de acreditación y formación de usuarios.
 - Código de ficha, fecha de inicio, responsables, presupuesto y métricas de cierre.

@@ -67,7 +67,7 @@ For space booking, the person opens the service page, fills in the form with the
 
 | Data point | Value | Date and source | How to read it |
 | --- | --- | --- | --- |
-| Space bookings: requests in total | 10,255 | No period reported. Reported in the team statistics sheet, cut-off 7 December 2026. | Replaces the earlier tracking-dashboard figure (9 October 2026). Users reached: no data. |
+| Space bookings: requests in total | 10,255 | 19 May 2025 to 9 November 2026. Reported in the team statistics sheet, cut-off 7 December 2026. | Replaces the earlier tracking-dashboard figure (9 October 2026). Users reached: no data. |
 | Marketing: requests received | 74 | No period reported. Same source. | Replaces the earlier tracking-dashboard figure. |
 | Marketing: users reached | 9 | No period reported. Same source. | Reported in the sheet. |
 | Accreditation: requests received | 15 | No period reported. Same source. | Requests from academic programmes. |
@@ -86,13 +86,13 @@ Source: each site’s space-request file, read on 7 December 2026. It covers 2,6
 | Site 2 | 23 Jul 2025 – 3 Nov 2026 | 144 | 112 | 20 | 276 |
 | Site 1 | 19 May 2025 – 9 Nov 2026 | 823 | 220 | 47 | 1,090 |
 
-The figures are reported in the team statistics sheet (cut-off 7 December 2026); the sheet gives no period for any of them and does not carry the breakdown by site that was shown before. A recorded request does not measure satisfaction or response time.
+The figures are reported in the team statistics sheet (cut-off 7 December 2026); the sheet gives no period for the marketing and accreditation figures (the space-booking total spans 19 May 2025 to 9 November 2026) and does not carry the breakdown by site that was shown before. A recorded request does not measure satisfaction or response time.
 
 ## 6. Impact on students, teachers and management
 
 | Group | Expected impact | Evidence to date |
 | --- | --- | --- |
-| Students | Request a space or a service without going to the counter. | 10,255 booking requests received (team statistics sheet, no period reported). |
+| Students | Request a space or a service without going to the counter. | 10,255 booking requests received between 19 May 2025 and 9 November 2026 (team statistics sheet). |
 | Teachers | Schedule rooms, training and communication support. | Included in the totals; no breakdown. |
 | Management | Usage record by campus and less in-person service load. | The team statistics sheet has no breakdown by site; there are figures per component (bookings, marketing, accreditation). |
 
@@ -102,7 +102,7 @@ The figures are reported in the team statistics sheet (cut-off 7 December 2026);
 
 - Only space booking is in operation, and its end-to-end flow was not tested.
 - It is not documented who answers each request or how quickly.
-- The totals have no defined period.
+- The marketing and accreditation totals have no defined period.
 
 **Continuity**
 
@@ -117,14 +117,14 @@ The figures are reported in the team statistics sheet (cut-off 7 December 2026);
 | --- | --- | --- | --- |
 | E01 | Public page of the booking service. | Existence and offering. | Public. |
 | E02 | Tracking dashboard entry, 9 October 2026. | The states of the components. | Internal. |
-| E04 | Team statistics sheet, 7 December 2026. | 10,255 bookings, 74 marketing requests, 15 accreditation requests from 3 programmes; training with no data. | Internal. |
+| E04 | Team statistics sheet, 7 December 2026. | 10,255 bookings (19 May 2025 to 9 November 2026), 74 marketing requests, 15 accreditation requests from 3 programmes; training with no data. | Internal. |
 | E03 | Public route to request accreditation support. | Existence of the route, not of automation. | Public. |
 
 ## 9. Data pending validation
 
 - Entry forms and the path of a request in marketing, accreditation and user training.
 - Who answers each request and how quickly; previous baseline.
-- Period of the totals per component (the statistics sheet gives no period) and definition of each figure.
+- Period of the marketing and accreditation totals (the statistics sheet gives none) and definition of each figure.
 - Users reached in space booking and any user-training data: the sheet has none.
 - Date for bringing accreditation and user training into operation.
 - Sheet code, start date, those responsible, budget and completion metrics.
