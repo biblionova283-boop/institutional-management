@@ -6,6 +6,8 @@
 
 **Estado:** ◐ En desarrollo (un componente de cuatro en operación) · **Pilar:** Gestión institucional · **Versión:** 2.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (revisión)
 
+**Fecha de corte de datos: 7 de diciembre de 2026 (hoja de estadística del equipo)**
+
 > Una sola iniciativa que ordena en rutas las solicitudes autogestionables de la biblioteca: reserva de espacios, marketing, acreditación y formación de usuarios.
 
 **Fichas de los componentes (Google Docs):** [Ficha general, con reserva de espacios](https://docs.google.com/document/d/1BpwwrpxJ5zs6SWL4vWe6PnoVcTF6JSEwbBuv5oBxLHc/preview) · [Marketing](https://docs.google.com/document/d/163pED1b-Z2L_9D0OvsyjpyPyavo797WdOKhxMgdz2WA/preview) · [Acreditación](https://docs.google.com/document/d/1ry0JrrUaa2xpnrJ6Y8jwtuLI1XZn5LC4BjReIAGktFs/preview) · [Formación de usuarios](https://docs.google.com/document/d/1ZOh7Ngc3qid3lhdpbtpwbHTFiuegNk_XEcXCP9eDCTI/preview)
@@ -37,8 +39,8 @@ La oportunidad es darle a cada tipo de solicitud una ruta y, donde se pueda, aut
 | Componente | Estado | Qué es |
 | --- | --- | --- |
 | Reserva de espacios | ● En operación | Servicio para reservar salas, computadores y espacios colaborativos, con página pública. Según el registro, funciona con formularios, Apps Script, correo y hojas de cálculo. |
-| Marketing | ● En operación | Ruta para pedir apoyo de comunicación, registrada con 64 solicitudes. No se encontró ni se probó ningún formulario. |
-| Acreditación | ○ Por documentar | Ruta para pedir apoyo en procesos de acreditación; aparece en la oferta de servicios. No se muestra que sea un flujo automatizado. |
+| Marketing | ● En operación | Ruta para pedir apoyo de comunicación, registrada con 74 solicitudes recibidas y 9 usuarios alcanzados (hoja de estadística del equipo, 7 de diciembre de 2026). No se encontró ni se probó ningún formulario. |
+| Acreditación | ○ Por documentar | Ruta para pedir apoyo en procesos de acreditación; aparece en la oferta de servicios. La hoja de estadística del equipo reporta 15 solicitudes recibidas de 3 programas. No se muestra que sea un flujo automatizado. |
 | Formación de usuarios | ◐ En desarrollo | Flujo para reunir las solicitudes de capacitación de docentes, programas y dependencias. No se encontró ni se probó ningún formulario. |
 
 **Qué la distingue**
@@ -65,21 +67,24 @@ En la reserva de espacios, la persona abre la página del servicio, llena el for
 
 | Dato | Valor | Fecha y fuente | Cómo leerlo |
 | --- | --- | --- | --- |
-| Reservas de espacios, total | 8.874 | 9 de octubre de 2026. Panel de seguimiento de la biblioteca. | Reportado por el equipo; sin periodo definido. |
-| Reservas por sede | 3.880 · 1.055 · 3.939 | Mismo origen. | Tres sedes; sin nombrar. |
-| Solicitudes de marketing | 64 | 9 de octubre de 2026. Mismo origen. | Reportado por el equipo; sin periodo definido. |
+| Reservas de espacios: solicitudes recibidas | 10.255 | Sin periodo informado. Reportado en la hoja de estadística del equipo, corte 7 de diciembre de 2026. | Reemplaza la cifra anterior del panel de seguimiento (9 de octubre de 2026). Usuarios alcanzados: sin dato. |
+| Marketing: solicitudes recibidas | 74 | Sin periodo informado. Misma fuente. | Reemplaza la cifra anterior del panel de seguimiento. |
+| Marketing: usuarios alcanzados | 9 | Sin periodo informado. Misma fuente. | Reportado en la hoja. |
+| Acreditación: solicitudes recibidas | 15 | Sin periodo informado. Misma fuente. | Solicitudes de programas académicos. |
+| Acreditación: programas solicitantes | 3 | Sin periodo informado. Misma fuente. | Programas que hicieron solicitudes. |
+| Formación de usuarios | Sin datos | 7 de diciembre de 2026. Misma fuente. | La hoja no trae solicitudes ni usuarios. |
 | Formularios confirmados (marketing, formación) | 0 | 9 de octubre de 2026. | Ninguno encontrado ni probado. |
 | Flujos automatizados confirmados (acreditación) | 0 | 9 de octubre de 2026. | No encontrados o no probados. |
 
-Las cifras las reporta el equipo; no se verificaron aquí ni se atan a un periodo definido. Una solicitud registrada no mide satisfacción ni tiempo de respuesta.
+Las cifras se reportan en la hoja de estadística del equipo (corte 7 de diciembre de 2026); la hoja no informa periodo para ninguna de ellas y la hoja no trae el desglose por sede que se mostraba antes. Una solicitud registrada no mide satisfacción ni tiempo de respuesta.
 
 ## 6. Impacto en estudiantes, docentes y gestión
 
 | Grupo | Impacto esperado | Evidencia a la fecha |
 | --- | --- | --- |
-| Estudiantes | Pedir un espacio o un servicio sin ir al mostrador. | 8.874 reservas registradas en total. |
+| Estudiantes | Pedir un espacio o un servicio sin ir al mostrador. | 10.255 solicitudes de reserva recibidas (hoja de estadística del equipo, sin periodo informado). |
 | Docentes | Programar salas, capacitaciones y apoyo de comunicación. | Incluido en los totales; sin desglose. |
-| Gestión | Registro de uso por sede y menos carga de atención presencial. | Reservas por sede en el panel. |
+| Gestión | Registro de uso por sede y menos carga de atención presencial. | La hoja de estadística del equipo no trae desglose por sede; hay cifras por componente (reservas, marketing, acreditación). |
 
 ## 7. Implementación, dificultades y continuidad
 
@@ -101,14 +106,16 @@ Las cifras las reporta el equipo; no se verificaron aquí ni se atan a un period
 | Código | Evidencia | Qué respalda | Acceso |
 | --- | --- | --- | --- |
 | E01 | Página pública del servicio de reservas. | Existencia y oferta. | Pública. |
-| E02 | Entrada del panel de seguimiento, 9 de octubre de 2026. | 8.874 reservas, 64 solicitudes y los estados. | Interno. |
+| E02 | Entrada del panel de seguimiento, 9 de octubre de 2026. | Los estados de los componentes. | Interno. |
+| E04 | Hoja de estadística del equipo, 7 de diciembre de 2026. | 10.255 reservas, 74 solicitudes de marketing, 15 de acreditación de 3 programas; formación sin datos. | Interno. |
 | E03 | Ruta pública para pedir apoyo de acreditación. | Existencia de la ruta, no de la automatización. | Pública. |
 
 ## 9. Datos pendientes de validar
 
 - Formularios de entrada y recorrido de una solicitud en marketing, acreditación y formación de usuarios.
 - Quién responde cada solicitud y con qué rapidez; línea base previa.
-- Periodo y definición de los totales y de las cifras por sede.
+- Periodo de los totales por componente (la hoja de estadística no informa periodo) y definición de cada cifra.
+- Usuarios alcanzados en reserva de espacios y cualquier dato de formación de usuarios: la hoja no los trae.
 - Fecha de puesta en operación de acreditación y formación de usuarios.
 - Código de ficha, fecha de inicio, responsables, presupuesto y métricas de cierre.
 

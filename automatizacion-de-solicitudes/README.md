@@ -6,6 +6,8 @@
 
 **Status:** ◐ In development (one of four components in operation) · **Pillar:** Institutional management · **Version:** 2.0 · **Data cut-off:** 9 October 2026 (tracking dashboard) and 4 December 2026 (review)
 
+**Data cut-off: 7 December 2026 (team statistics sheet)**
+
 > One initiative that brings the library's self-service requests into ordered routes: booking spaces, marketing, accreditation and user training.
 
 **Component sheets (Google Docs):** [Overall sheet, with space booking](https://docs.google.com/document/d/1BpwwrpxJ5zs6SWL4vWe6PnoVcTF6JSEwbBuv5oBxLHc/preview) · [Marketing](https://docs.google.com/document/d/163pED1b-Z2L_9D0OvsyjpyPyavo797WdOKhxMgdz2WA/preview) · [Accreditation](https://docs.google.com/document/d/1ry0JrrUaa2xpnrJ6Y8jwtuLI1XZn5LC4BjReIAGktFs/preview) · [User training](https://docs.google.com/document/d/1ZOh7Ngc3qid3lhdpbtpwbHTFiuegNk_XEcXCP9eDCTI/preview)
@@ -37,8 +39,8 @@ The opportunity is to give each type of request one route and, where possible, a
 | Component | State | What it is |
 | --- | --- | --- |
 | Space booking | ● In operation | Service to book rooms, computers and collaborative spaces, with a public page. According to the record, it runs on forms, Apps Script, email and spreadsheets. |
-| Marketing | ● In operation | Route to request communication support, recorded with 64 requests. No form was found or tested. |
-| Accreditation | ○ To document | Route to request support in accreditation processes; it appears in the service offering. It is not shown to be an automated flow. |
+| Marketing | ● In operation | Route to request communication support, recorded with 74 requests received and 9 users reached (team statistics sheet, 7 December 2026). No form was found or tested. |
+| Accreditation | ○ To document | Route to request support in accreditation processes; it appears in the service offering. The team statistics sheet reports 15 requests received from 3 programmes. It is not shown to be an automated flow. |
 | User training | ◐ In development | Flow to gather training requests from teachers, programmes and departments. No form was found or tested. |
 
 **What sets it apart**
@@ -65,21 +67,24 @@ For space booking, the person opens the service page, fills in the form with the
 
 | Data point | Value | Date and source | How to read it |
 | --- | --- | --- | --- |
-| Space bookings, total | 8,874 | 9 October 2026. Library tracking dashboard. | Reported by the team; no defined period. |
-| Bookings by campus | 3,880 · 1,055 · 3,939 | Same origin. | Three campuses; unnamed. |
-| Marketing requests | 64 | 9 October 2026. Same origin. | Reported by the team; no defined period. |
+| Space bookings: requests received | 10,255 | No period reported. Reported in the team statistics sheet, cut-off 7 December 2026. | Replaces the earlier tracking-dashboard figure (9 October 2026). Users reached: no data. |
+| Marketing: requests received | 74 | No period reported. Same source. | Replaces the earlier tracking-dashboard figure. |
+| Marketing: users reached | 9 | No period reported. Same source. | Reported in the sheet. |
+| Accreditation: requests received | 15 | No period reported. Same source. | Requests from academic programmes. |
+| Accreditation: requesting programmes | 3 | No period reported. Same source. | Programmes that made requests. |
+| User training | No data | 7 December 2026. Same source. | The sheet has no requests or users. |
 | Confirmed forms (marketing, training) | 0 | 9 October 2026. | None found or tested. |
 | Confirmed automated flows (accreditation) | 0 | 9 October 2026. | Not found or not tested. |
 
-The figures are reported by the team, neither verified here nor tied to a defined period. A recorded request does not measure satisfaction or response time.
+The figures are reported in the team statistics sheet (cut-off 7 December 2026); the sheet gives no period for any of them and does not carry the breakdown by site that was shown before. A recorded request does not measure satisfaction or response time.
 
 ## 6. Impact on students, teachers and management
 
 | Group | Expected impact | Evidence to date |
 | --- | --- | --- |
-| Students | Request a space or a service without going to the counter. | 8,874 bookings recorded in total. |
+| Students | Request a space or a service without going to the counter. | 10,255 booking requests received (team statistics sheet, no period reported). |
 | Teachers | Schedule rooms, training and communication support. | Included in the totals; no breakdown. |
-| Management | Usage record by campus and less in-person service load. | Bookings by campus on the dashboard. |
+| Management | Usage record by campus and less in-person service load. | The team statistics sheet has no breakdown by site; there are figures per component (bookings, marketing, accreditation). |
 
 ## 7. Implementation, difficulties and continuity
 
@@ -101,14 +106,16 @@ The figures are reported by the team, neither verified here nor tied to a define
 | Code | Evidence | What it supports | Access |
 | --- | --- | --- | --- |
 | E01 | Public page of the booking service. | Existence and offering. | Public. |
-| E02 | Tracking dashboard entry, 9 October 2026. | 8,874 bookings, 64 requests and the states. | Internal. |
+| E02 | Tracking dashboard entry, 9 October 2026. | The states of the components. | Internal. |
+| E04 | Team statistics sheet, 7 December 2026. | 10,255 bookings, 74 marketing requests, 15 accreditation requests from 3 programmes; training with no data. | Internal. |
 | E03 | Public route to request accreditation support. | Existence of the route, not of automation. | Public. |
 
 ## 9. Data pending validation
 
 - Entry forms and the path of a request in marketing, accreditation and user training.
 - Who answers each request and how quickly; previous baseline.
-- Period and definition of the totals and of the figures by campus.
+- Period of the totals per component (the statistics sheet gives no period) and definition of each figure.
+- Users reached in space booking and any user-training data: the sheet has none.
 - Date for bringing accreditation and user training into operation.
 - Sheet code, start date, those responsible, budget and completion metrics.
 
