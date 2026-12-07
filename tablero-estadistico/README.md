@@ -4,70 +4,123 @@
 
 # No. 06 · Tablero estadístico
 
-**Registered state:** ◐ In development · **Pillar:** Institutional management
+**Status:** ◐ In development · **Pillar:** Institutional management · **Version:** 1.0 · **Data cut-off:** October 9, 2026 (tracking panel) and December 4, 2026 (review)
 
-> Dashboard of library management indicators, in development.
+> The Tablero estadístico aims to bring the library's management indicators together in a single report, by period, program and user type.
 
-## For whom
-
-Library management and management areas.
-
-## Why it was created (per the registry)
-
-To consolidate statistical information: active users and indicators by period, programme and user type.
+**Full technical sheet:** [Google Docs](https://docs.google.com/document/d/1dvLPDKAXFa2QtiAAPDDS8837NDslTGvQ8XGObuftu2A/preview)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Library tracking panel (cut-off 9 October 2026)
+## 1. Identification of the initiative
 
-Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+| Field | Information |
+| --- | --- |
+| Name | Tablero estadístico: library management indicators. |
+| Institution and unit | Higher-education institution - Library area. |
+| Pillar in BiblioNova | Institutional management. |
+| Status | In development according to the tracking panel (October 9, 2026). No link published in the panel. |
+| Audience | Library management and management areas. |
+| Team | Libraries team. |
+| Contact | biblionova283@gmail.com |
 
-In development (“management indicators”), no published link.
+## 2. Problem and opportunity
 
-## Figures read
+Data on active users and library use live in different systems, and consolidating them by period, program and user type requires repeated manual work.
 
-- **0** data seen (not found or not tested)
+The opportunity is to bring them together in a management-indicator dashboard that can be consulted without building the report each time.
 
-## Documentation route
+The definition of "active user" and the starting data are not documented; they are listed in section 9.
 
-| Step | State | Detail |
+## 3. Solution and innovation
+
+A Power BI report, registered as in development, designed to consolidate the library's statistical information: active users and management indicators by period, program and user type.
+
+**What sets it apart**
+
+- Library statistics consolidated in one place.
+- Planned breakdowns by period, program and user type.
+- Restricted access with institutional sign-in.
+
+**In one sentence:** The Tablero estadístico aims to bring the library's management indicators together in a single report, by period, program and user type.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## 4. How it works and technology support
+
+An authorized person opens the report with their institutional session and consults the indicators. During the review, the account selector was reached; no account was chosen and no data was seen.
+
+| Component | Function | Support |
 | --- | --- | --- |
-| 1 · The before | ◌ No baseline | To document: Definition of active user and starting data |
-| 2 · What exists today | ● Seen | Reached the account selector; no account chosen and no data seen |
-| 3 · The after | ◌ To validate | No before/after comparison |
-| 4 · The evidence | ◐ Declared | Access: restricted |
+| Indicators report | Library management statistics. | Power BI. |
+| Access | Control over who sees the data. | Institutional sign-in. |
+| Data sources | To be specified. | To be documented. |
+
+## 5. Results and available figures
+
+| Data point | Value | Date and source | How to read it |
+| --- | --- | --- | --- |
+| Status in the panel | In development | October 9, 2026. Library tracking panel. | No link published. |
+| Data seen | 0 | December 3, 2026. | The account selector was reached; no data was seen. |
+
+This initiative does not have figures yet: no report data was seen and this sheet does not assume any.
+
+## 6. Impact on students, faculty and management
+
+| Group | Expected impact | Evidence to date |
+| --- | --- | --- |
+| Students | Indirect: services adjusted to their program. | No measurement. |
+| Faculty | Indirect: usage information by program. | No measurement. |
+| Management | Consult consolidated indicators without building manual reports. | No measurement; initiative in development. |
+
+The impacts are design expectations; the initiative is in development.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## How it was built (technical)
+## 7. Implementation, difficulties and continuity
 
-Only what the sources record; nothing is inferred.
+| Milestone | Date | Status |
+| --- | --- | --- |
+| Entry in the tracking panel | October 9, 2026 | In development. |
+| Attempt to read the report | December 3, 2026 | The account selector was reached; no data seen. |
 
-- ◐ A Power BI report, registered as in development, meant to consolidate library statistics: active users and management indicators by period, programme and user type.
-- ◌ The link is restricted (organisation sign-in). It reached the account selector; no account was chosen and no report data was seen.
+**Difficulties**
 
-**Not documented yet, to confirm with the owner:**
+- Restricted access: no report data was seen.
+- The definition of "active user" is not documented.
+- There is no published link or date for going into operation.
 
-- ◌ Data sources and refresh schedule
-- ◌ The definition of “active user”
-- ◌ Pages and filters of the report
+**Continuity**
+
+- Next steps: obtain authorized access, document sources and update frequency, and define "active user".
+- Sustainability: assign someone responsible for data and updates.
+- Expansion: add indicators as they are validated.
+- Replication: the model of indicators by period, program and user type is reusable.
+
+## 8. Evidence for the application
+
+| Code | Evidence | What it supports | Access |
+| --- | --- | --- | --- |
+|  | Tracking panel entry, October 9, 2026. | Status of the initiative. | Internal. |
+
+## 9. Data pending validation
+
+- Authorized access to see the report and its data.
+- Data sources and update frequency.
+- Definition of "active user"; report pages and filters.
+- Planned date for going into operation.
+- Sheet code, start date, those responsible, budget and completion metrics.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## What was seen, what is declared and what is missing
+## 10. Innovation narrative for WURI
 
-**● Seen**
+A library's statistics are usually spread across systems and assembled on request. The Tablero estadístico aims to bring them together in a single management report.
 
-- Reached the account selector; no account chosen and no data seen
+The planned innovation lies in the breakdowns by period, program and user type, which would make it possible to see who uses the library and how.
 
-**◐ Declared**
-
-- Planned by period, programme and user type
-
-**◌ To validate**
-
-- Authorised access and definition of active user
+Today it is in development with no data in sight. The sheet presents it as an initiative under construction, with its pending items made clear.
 
 ---
 
-A service, a link or a form existing is not taken as proof of results. Counts describe what was read, not impact.
+Everything above comes from the current technical sheet; items marked pending are not verified.
