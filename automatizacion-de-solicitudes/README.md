@@ -6,7 +6,7 @@
 
 **Status:** ◐ In development (one of four components in operation) · **Pillar:** Institutional management · **Version:** 2.0 · **Data cut-off:** 9 October 2026 (tracking dashboard) and 4 December 2026 (review)
 
-**Data cut-off: 7 December 2026 (team statistics sheet)**
+**Data cut-off: 7 December 2026**
 
 > One initiative that brings the library's self-service requests into ordered routes: booking spaces, marketing, accreditation and user training.
 
@@ -39,8 +39,8 @@ The opportunity is to give each type of request one route and, where possible, a
 | Component | State | What it is |
 | --- | --- | --- |
 | Space booking | ● In operation | Service to book rooms, computers and collaborative spaces, with a public page. According to the record, it runs on forms, Apps Script, email and spreadsheets. |
-| Marketing | ● In operation | Route to request communication support, recorded with 74 requests received and 9 users reached (team statistics sheet, 7 December 2026). No form was found or tested. |
-| Accreditation | ○ To document | Route to request support in accreditation processes; it appears in the service offering. The team statistics sheet reports 15 requests received from 3 programmes. It is not shown to be an automated flow. |
+| Marketing | ● In operation | Route to request communication support, recorded with 74 requests received and 9 users reached (7 December 2026). No form was found or tested. |
+| Accreditation | ○ To document | Route to request support in accreditation processes; it appears in the service offering. 15 requests are reported received from 3 programmes. It is not shown to be an automated flow. |
 | User training | ◐ In development | Flow to gather training requests from teachers, programmes and departments. No form was found or tested. |
 
 **What sets it apart**
@@ -67,12 +67,14 @@ For space booking, the person opens the service page, fills in the form with the
 
 | Data point | Value | Date and source | How to read it |
 | --- | --- | --- | --- |
-| Space bookings: requests in total | 10,255 | 19 May 2025 to 9 November 2026. Reported in the team statistics sheet, cut-off 7 December 2026. | Replaces the earlier tracking-dashboard figure (9 October 2026). Users reached: no data. |
+| Space bookings: requests in total | 10,255 | 19 May 2025 to 9 November 2026. Cut-off 7 December 2026. | Replaces the earlier tracking-dashboard figure (9 October 2026). |
+| Space bookings: users reached | 2,635 | 19 May 2025 to 9 November 2026. Same source. | Distinct people who used the booking service. |
+| Space bookings: users reached by type | 497 teaching staff and 1,997 students | 19 May 2025 to 9 November 2026. Same source. | They add up to 2,494 of the 2,635 users; the difference is not broken down by type. |
 | Marketing: requests received | 74 | No period reported. Same source. | Replaces the earlier tracking-dashboard figure. |
-| Marketing: users reached | 9 | No period reported. Same source. | Reported in the sheet. |
+| Marketing: users reached | 9 | No period reported. Same source. | Reported figure. |
 | Accreditation: requests received | 15 | No period reported. Same source. | Requests from academic programmes. |
 | Accreditation: requesting programmes | 3 | No period reported. Same source. | Programmes that made requests. |
-| User training | No data | 7 December 2026. Same source. | The sheet has no requests or users. |
+| User training | No data | 7 December 2026. Same source. | No requests or users are reported. |
 | Confirmed forms (marketing, training) | 0 | 9 October 2026. | None found or tested. |
 | Confirmed automated flows (accreditation) | 0 | 9 October 2026. | Not found or not tested. |
 
@@ -86,15 +88,15 @@ Source: each site’s space-request file, read on 7 December 2026. It covers 2,6
 | Site 2 | 23 Jul 2025 – 3 Nov 2026 | 144 | 112 | 20 | 276 |
 | Site 1 | 19 May 2025 – 9 Nov 2026 | 823 | 220 | 47 | 1,090 |
 
-The figures are reported in the team statistics sheet (cut-off 7 December 2026); the sheet gives no period for the marketing and accreditation figures (the space-booking total spans 19 May 2025 to 9 November 2026) and does not carry the breakdown by site that was shown before. A recorded request does not measure satisfaction or response time.
+The figures have a cut-off of 7 December 2026; no period is given for the marketing and accreditation figures (the space-booking totals span 19 May 2025 to 9 November 2026) and the totals do not carry the breakdown by site shown above. A recorded request does not measure satisfaction or response time.
 
 ## 6. Impact on students, teachers and management
 
 | Group | Expected impact | Evidence to date |
 | --- | --- | --- |
-| Students | Request a space or a service without going to the counter. | 10,255 booking requests received between 19 May 2025 and 9 November 2026 (team statistics sheet). |
-| Teachers | Schedule rooms, training and communication support. | Included in the totals; no breakdown. |
-| Management | Usage record by campus and less in-person service load. | The team statistics sheet has no breakdown by site; there are figures per component (bookings, marketing, accreditation). |
+| Students | Request a space or a service without going to the counter. | 10,255 booking requests received between 19 May 2025 and 9 November 2026, with 1,997 students reached. |
+| Teachers | Schedule rooms, training and communication support. | 497 teaching staff reached in space booking; no breakdown in the other components. |
+| Management | Usage record by campus and less in-person service load. | The totals have no breakdown by site; there are figures per component (bookings, marketing, accreditation). |
 
 ## 7. Implementation, difficulties and continuity
 
@@ -117,15 +119,15 @@ The figures are reported in the team statistics sheet (cut-off 7 December 2026);
 | --- | --- | --- | --- |
 | E01 | Public page of the booking service. | Existence and offering. | Public. |
 | E02 | Tracking dashboard entry, 9 October 2026. | The states of the components. | Internal. |
-| E04 | Team statistics sheet, 7 December 2026. | 10,255 bookings (19 May 2025 to 9 November 2026), 74 marketing requests, 15 accreditation requests from 3 programmes; training with no data. | Internal. |
+| E04 | Usage statistics, 7 December 2026. | 10,255 bookings and 2,635 users (497 teaching staff and 1,997 students) from 19 May 2025 to 9 November 2026, 74 marketing requests, 15 accreditation requests from 3 programmes; training with no data. | Internal. |
 | E03 | Public route to request accreditation support. | Existence of the route, not of automation. | Public. |
 
 ## 9. Data pending validation
 
 - Entry forms and the path of a request in marketing, accreditation and user training.
 - Who answers each request and how quickly; previous baseline.
-- Period of the marketing and accreditation totals (the statistics sheet gives none) and definition of each figure.
-- Users reached in space booking and any user-training data: the sheet has none.
+- Period of the marketing and accreditation totals (none is given) and definition of each figure.
+- The 141 space-booking users with no reported type and any user-training data: not reported.
 - Date for bringing accreditation and user training into operation.
 - Sheet code, start date, those responsible, budget and completion metrics.
 
