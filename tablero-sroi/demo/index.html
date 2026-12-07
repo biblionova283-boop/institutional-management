@@ -91,6 +91,22 @@ main{margin-bottom:14rem}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{.top,.guia,.aviso{display:none}}
 </style>
+<style id="guia-unif">
+.guia{padding-top:.85rem}
+.guia #gs,.guia .gs{position:absolute;top:.6rem;right:.7rem;margin:0;min-height:2rem;padding:.35rem .8rem;font-size:.74rem}
+.guia .gk{padding-right:5.5rem}
+.guia .gnav{display:flex;gap:.5rem;margin-top:.7rem}
+.guia .gnav button{flex:1 1 0;justify-content:center;min-height:2.6rem;font-size:.88rem}
+.guia .gtools{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.5rem}
+.guia .gtools>*{display:inline-flex;align-items:center;justify-content:center;min-height:2.4rem;padding:.45rem .95rem;border:1px solid rgba(255,255,255,.4);border-radius:999px;background:transparent;color:#fff;text-decoration:none;font:500 .82rem/1 var(--sans,system-ui,sans-serif);cursor:pointer;white-space:nowrap}
+.guia .gtools>*:hover{background:rgba(255,255,255,.14)}
+.guia .gtools>[hidden]{display:none}
+.guia .gtools>[aria-pressed=true]{background:rgba(255,255,255,.22);border-color:#fff}
+.guia .gtools>.rep{background:var(--verde,#7FB536);border-color:var(--verde,#7FB536);color:#1d2b0b;font-weight:600}
+@media (max-width:36rem){.guia .gnav button{min-height:46px;font-size:.9rem}.guia .gtools{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}.guia .gtools>*{min-height:44px;padding:.4rem .5rem;font-size:.78rem}.guia .gk{padding-right:5rem}}
+.guia .gtools{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr))!important;gap:.45rem!important}
+.guia .gtools>.rep{order:2}
+</style>
 </head>
 <body>
 <header class="top">
@@ -152,13 +168,11 @@ main{margin-bottom:14rem}}
 </main>
 
 <div class="guia" id="guia" role="region" aria-label="Guía" hidden>
-  <div class="gp"><i></i></div>
-  <p class="gk"></p><p class="gt"></p><p class="gx"></p>
-  <div class="gb">
-    <button type="button" id="ga"></button><button type="button" id="gn" class="pr"></button><button type="button" id="gs"></button>
-    <button type="button" id="gv" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 00-2.5-4v8a4.5 4.5 0 002.5-4z"/></svg><span id="gvt"></span></button>
-    <a id="gh" href="https://docs.google.com/document/d/1ermUmBkErbYgd1n7f4aAujtP0gOY0asQ87sz7IHNSQE/preview" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6V2zm8 1.5V8h4.5L14 3.5zM8 12h8v1.6H8V12zm0 3.4h8V17H8v-1.6z"/></svg><span></span></a>
-  </div>
+  <button type="button" id="gs"></button>
+  <div class="gp" aria-hidden="true"><i></i></div>
+  <p class="gk"></p><p class="gt"></p><p class="gx" aria-live="polite"></p>
+  <div class="gnav"><button type="button" id="ga"></button><button type="button" id="gn" class="pr"></button></div>
+  <div class="gtools"><button type="button" id="gv" aria-pressed="false"><span id="gvt"></span></button></div>
 </div>
 
 <script>
@@ -371,7 +385,7 @@ main{margin-bottom:14rem}}
     panel.querySelector(".gp i").style.width = ((paso + 1) / G.length * 100) + "%";
     var a = document.getElementById("ga"), s = document.getElementById("gn");
     a.textContent = U.prev; a.disabled = paso === 0; s.textContent = paso === G.length - 1 ? U.fin : U.next; document.getElementById("gs").textContent = U.close;
-    document.getElementById("gvt").textContent = U.voz; panel.querySelector("#gh span").textContent = U.gh;
+    document.getElementById("gvt").textContent = U.voz;
     say();
   }
   function paint2() { var keep = panel.hidden; var p = paso; panelHold = true; paintCore(); panelHold = false; }
