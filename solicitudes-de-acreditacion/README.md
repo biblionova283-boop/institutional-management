@@ -2,67 +2,123 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 11 · Solicitudes de acreditación
+# No. 10 · Solicitudes de acreditación
 
-**Registered state:** ○ To document · **Pillar:** Institutional management
+**Status:** ◌ To be documented · **Pillar:** Institutional management · **Version:** 1.0 · **Data cut-off:** 9 October 2026 (tracking dashboard) and 4 December 2026 (review)
 
-> Route to request support in accreditation processes.
+> This route gives a clear entry point to request the library's support in an accreditation process.
 
-## For whom
-
-To document.
-
-## Why it was created (per the registry)
-
-To document.
+**Full technical sheet:** [Google Docs](https://docs.google.com/document/d/1ry0JrrUaa2xpnrJ6Y8jwtuLI1XZn5LC4BjReIAGktFs/preview)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Library tracking panel (cut-off 9 October 2026)
+## 1. Identification of the initiative
 
-Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+| Field | Information |
+| --- | --- |
+| Name | Solicitudes de acreditación: a route to request support in accreditation processes. |
+| Institution and unit | Higher-education institution - Library Area. |
+| Pillar in BiblioNova | Institutional management. |
+| Status | To be documented according to the tracking dashboard (9 October 2026). No link published on the dashboard. |
+| Audience | Programs and areas undergoing accreditation processes (to be specified). |
+| Team | Libraries Team. |
+| Contact | biblionova283@gmail.com |
 
-State: **to document**, no published link.
+## 2. Problem and opportunity
 
-## Figures read
+Accreditation processes ask the library for evidence, figures and documents within short deadlines, and those requests tend to arrive in a scattered way.
 
-- **0** automated flows confirmed (not found or not tested)
+The opportunity is a clear route to request that support and handle it in an orderly way.
 
-## Documentation route
+There is no documentation of how these requests were handled before; it appears in section 9.
 
-| Step | State | Detail |
+## 3. Solution and innovation
+
+A route for requesting support in accreditation processes, which appears in the library's service offering. On the dashboard it is to be documented; it is not shown to be an automated flow.
+
+**What sets it apart**
+
+- A route visible within the library's service offering.
+- Intended to bring order to a type of request that tends to be urgent.
+
+**In one sentence:** This route gives a clear entry point to request the library's support in an accreditation process.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## 4. How it works and technology support
+
+The route appears in the service offering; an automated flow was not shown and the request was not tested.
+
+| Component | Function | Support |
 | --- | --- | --- |
-| 1 · The before | ◌ No baseline | To document: How these requests were handled |
-| 2 · What exists today | ● Seen | The route appears in the service offer |
-| 3 · The after | ◌ To validate | No before/after comparison |
-| 4 · The evidence | ● Seen | Access: open |
+| Request route | Receive requests for accreditation support. | Library services page. |
+| Automation | To be confirmed. | To be documented. |
+
+## 5. Results and available figures
+
+| Data point | Value | Date and source | How to read it |
+| --- | --- | --- | --- |
+| Status on the dashboard | To be documented | 9 October 2026. Library tracking dashboard. | No published link. |
+| Confirmed automated flows | 0 | 9 October 2026. | Not found or not tested. |
+
+There are no figures for requests handled; this sheet does not assume any.
+
+## 6. Impact on students, teachers and management
+
+| Group | Expected impact | Evidence to date |
+| --- | --- | --- |
+| Students | Indirect: programs with better evidence of library support. | No measurement. |
+| Teachers | An entry point to request library figures and evidence. | No measurement. |
+| Management | Handle accreditation requests in an orderly way. | No measurement. |
+
+The impact can be assessed once the volume of requests and the response times are documented.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## How it was built (technical)
+## 7. Implementation, difficulties and continuity
 
-Only what the sources record; nothing is inferred.
+| Milestone | Date | Status |
+| --- | --- | --- |
+| Entry in the tracking dashboard | 9 October 2026 | To be documented. |
+| Verification of the route in the service offering | 3 December 2026 | Done. |
 
-- ● The institutional page shows that a request route exists.
-- ◌ It is not shown to be an automated flow; at the cut of the earlier registry it was pending.
+**Difficulties**
 
-**Not documented yet, to confirm with the owner:**
+- It is not shown to be an automated flow.
+- Person responsible and volume handled undocumented.
 
-- ◌ Whether the flow is automated and with which tools
-- ◌ Who owns it and how many requests it handles
+**Continuity**
+
+- Next steps: document scope, person responsible, tools and volume of requests.
+- Sustainability: assign someone responsible for the flow.
+- Expansion: prepare reusable evidence packages for accreditation.
+- Replication: the route is reproducible in other libraries.
+
+## 8. Evidence for the application
+
+| Code | Evidence | What it supports | Access |
+| --- | --- | --- | --- |
+| E01 | Library service offering. | Existence of the route. | Public. |
+|  | Tracking dashboard entry, 9 October 2026. | Status of the initiative. | Internal. |
+
+## 9. Data pending validation
+
+- Audience, motivation and service baseline.
+- Whether the flow is automated and with what tools.
+- Who manages it and how many requests it handles.
+- Response times.
+- Sheet code, start date, those responsible, budget and completion metrics.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## What was seen, what is declared and what is missing
+## 10. Innovation narrative for WURI
 
-**● Seen**
+Every accreditation process requires evidence from the library in a short time. This route gives a clear entry point to request it.
 
-- The route appears in the service offer
+The intended innovation is to treat accreditation support as a service with its own route rather than an occasional request.
 
-**◌ To validate**
-
-- Automation, owner and volume handled
+Today the initiative is to be documented. The sheet presents it that way and lists what is needed to assess it.
 
 ---
 
-A service, a link or a form existing is not taken as proof of results. Counts describe what was read, not impact.
+Everything above comes from the current technical sheet; items marked pending are not verified.
