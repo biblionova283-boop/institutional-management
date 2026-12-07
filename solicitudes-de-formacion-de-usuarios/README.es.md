@@ -2,67 +2,120 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# N.º 12 · Solicitudes de formación de usuarios
+# N.º 11 · Solicitudes de formación de usuarios
 
-**Estado registrado:** ◐ En desarrollo · **Pilar:** Gestión institucional
+**Estado:** ◐ En desarrollo · **Pilar:** Gestión institucional · **Versión:** 1.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (revisión)
 
-> Flujo para solicitar capacitaciones de la biblioteca.
+> Este flujo reúne en un solo lugar los pedidos de capacitación a la biblioteca para programarlos y contarlos con orden.
 
-## Para quién
-
-Docentes, programas y dependencias.
-
-## Por qué se creó (según el registro)
-
-Centralizar y ordenar las solicitudes de capacitación.
+**Ficha técnica completa:** [Google Docs](https://docs.google.com/document/d/1ZOh7Ngc3qid3lhdpbtpwbHTFiuegNk_XEcXCP9eDCTI/preview)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Panel de seguimiento de la biblioteca (corte 9 de octubre de 2026)
+## 1. Identificación de la iniciativa
 
-Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
+| Campo | Información |
+| --- | --- |
+| Nombre | Solicitudes de formación de usuarios: flujo para solicitar capacitaciones de la biblioteca. |
+| Institución y unidad | Institución de Educación Superior - Área de Biblioteca. |
+| Pilar en BiblioNova | Gestión institucional. |
+| Estado | En desarrollo según el panel de seguimiento (9 de octubre de 2026). Sin enlace publicado en el panel. |
+| Público | Docentes, programas y dependencias. |
+| Equipo | Equipo de Bibliotecas. |
+| Contacto | biblionova283@gmail.com |
 
-En desarrollo («capacitaciones»), sin enlace publicado.
+## 2. Problema y oportunidad
 
-## Datos leídos
+Las capacitaciones de la biblioteca (búsqueda, citación, bases de datos, IA) se piden por canales distintos, lo que dificulta programarlas y contarlas.
 
-- **0** formularios confirmados (no encontrado o no probado)
+La oportunidad es centralizar y ordenar esas solicitudes en un solo flujo.
 
-## Ruta de documentación
+No se conoce cómo se recibían antes; figura en la sección 9.
 
-| Paso | Estado | Detalle |
+## 3. Solución e innovación
+
+Flujo para solicitar capacitaciones de la biblioteca, registrado en desarrollo. Su propósito es centralizar las solicitudes de docentes, programas y dependencias.
+
+**Qué lo diferencia**
+
+- Un solo punto de entrada para pedir capacitaciones.
+- Pensado para docentes, programas y dependencias.
+
+**En una frase:** Este flujo reúne en un solo lugar los pedidos de capacitación a la biblioteca para programarlos y contarlos con orden.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## 4. Funcionamiento y soporte tecnológico
+
+No hay un recorrido verificable: la iniciativa está en desarrollo, sin enlace ni formulario confirmado.
+
+| Componente | Función | Soporte |
 | --- | --- | --- |
-| 1 · El antes | ◌ Sin línea base | Por documentar: Cómo se recibían las solicitudes de capacitación |
-| 2 · Lo que existe hoy | ◐ Declarado | Registrado en desarrollo |
-| 3 · El después | ◌ Por validar | Sin comparación antes/después |
-| 4 · La evidencia | ◌ Por validar | Acceso: sin enlace |
+| Formulario de solicitud | Recibir el pedido de capacitación. | Por precisar. |
+| Registro | Ordenar y contar las solicitudes. | Por documentar. |
+
+## 5. Resultados y cifras disponibles
+
+| Dato | Valor | Fecha y fuente | Cómo leerlo |
+| --- | --- | --- | --- |
+| Estado en el panel | En desarrollo | 9 de octubre de 2026. Panel de seguimiento de la biblioteca. | Sin enlace publicado. |
+| Formularios confirmados | 0 | 9 de octubre de 2026. | No encontrado o no probado. |
+
+No hay cifras de solicitudes ni de capacitaciones realizadas; esta ficha no las supone.
+
+## 6. Impacto en estudiantes, docentes y gestión
+
+| Grupo | Impacto esperado | Evidencia hasta hoy |
+| --- | --- | --- |
+| Estudiantes | Indirecto: más capacitaciones programadas para sus cursos. | Ninguna medición. |
+| Docentes | Pedir una capacitación para su curso o programa en un solo paso. | Ninguna medición. |
+| Gestión | Programar la formación con base en las solicitudes recibidas. | Ninguna medición; iniciativa en desarrollo. |
+
+Los impactos son expectativas de diseño; la iniciativa está en desarrollo.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Cómo se construyó (técnico)
+## 7. Implementación, dificultades y continuidad
 
-Solo lo que registran las fuentes; no se infiere nada.
+| Hito | Fecha | Estado |
+| --- | --- | --- |
+| Registro en el panel de seguimiento | 9 de octubre de 2026 | En desarrollo. |
 
-- ◐ Registrada en desarrollo; el propósito es centralizar las solicitudes de capacitación de docentes, programas y dependencias.
-- ◌ No se vio evidencia de operación ni de cómo está construida.
+**Dificultades**
 
-**Aún sin documentar, por confirmar con quien lo gestiona:**
+- No hay evidencia de operación ni de cómo está construida.
+- Sin responsable ni fecha prevista.
 
-- ◌ El formulario de entrada y a qué se conecta
-- ◌ Responsable y fecha prevista de puesta en operación
+**Continuidad**
+
+- Próximos pasos: definir formulario, conexión con el calendario de capacitaciones y responsable.
+- Sostenibilidad: integrar el flujo con la programación de formación.
+- Ampliación: sumar seguimiento de asistencia y satisfacción.
+- Réplica: el flujo es reproducible en otras bibliotecas.
+
+## 8. Evidencias para la postulación
+
+| Cód. | Evidencia | Qué respalda | Acceso |
+| --- | --- | --- | --- |
+|  | Registro del panel de seguimiento, 9 de octubre de 2026. | Estado de la iniciativa. | Interno. |
+
+## 9. Datos pendientes de validación
+
+- Formulario de entrada y a qué se conecta.
+- Responsable y fecha prevista de puesta en operación.
+- Línea base de cómo se recibían las solicitudes.
+- Código de la ficha, fecha de inicio, responsables, presupuesto y métricas de finalización.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Qué se vio, qué se declara y qué falta
+## 10. Narrativa de innovación para WURI
 
-**◐ Declarado**
+La formación es un servicio central de la biblioteca, pero pedirla no siempre es fácil. Este flujo busca darle un solo punto de entrada.
 
-- Registrado en desarrollo
+La innovación prevista es sencilla: que programar una capacitación empiece con un formulario y no con una cadena de mensajes.
 
-**◌ Por validar**
-
-- Formulario, responsable y fecha de puesta en operación
+Hoy está en desarrollo. La ficha lo presenta así y nombra lo que falta para ponerlo en operación.
 
 ---
 
-Existir un servicio, un enlace o un formulario no se toma como prueba de resultados. Los conteos describen lo leído, no impacto.
+Todo lo que figura arriba procede de la ficha técnica vigente; lo marcado como pendiente no está verificado.
