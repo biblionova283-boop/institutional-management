@@ -4,76 +4,127 @@
 
 # N.º 05 · Tablero SROI
 
-**Estado registrado:** ● En operación · **Pilar:** Gestión institucional
+**Estado:** ● En operación · **Pilar:** Gestión institucional · **Versión:** 1.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (revisión)
 
-> Tablero de costos por recurso y año, pensado para estimar el retorno social de la inversión.
+> El Tablero SROI pone en un solo informe el costo y el uso de cada recurso, año por año, como base para valorar el retorno social de la inversión de la biblioteca.
 
-## Para quién
-
-Dirección de biblioteca, decanaturas y áreas administrativas.
-
-## Por qué se creó (según el registro)
-
-Convertir datos de uso en decisiones y evidenciar el valor social de la biblioteca.
+**Ficha técnica completa:** [Google Docs](https://docs.google.com/document/d/1ermUmBkErbYgd1n7f4aAujtP0gOY0asQ87sz7IHNSQE/preview) · **Réplica interactiva:** [abrir](https://biblionova283-boop.github.io/institutional-management/tablero-sroi/demo/?lang=es)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Panel de seguimiento de la biblioteca (corte 9 de octubre de 2026)
+## 1. Identificación de la iniciativa
 
-Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
+| Campo | Información |
+| --- | --- |
+| Nombre | Tablero SROI: costos por recurso y año para estimar el retorno social de la inversión. |
+| Institución y unidad | Institución de Educación Superior - Área de Biblioteca. |
+| Pilar en BiblioNova | Gestión institucional. |
+| Estado | En operación según el panel (9 de octubre de 2026). Informe público abierto el 3 de diciembre de 2026. |
+| Público | Dirección de biblioteca, decanaturas y áreas administrativas. |
+| Equipo | Equipo de Bibliotecas. |
+| Contacto | biblionova283@gmail.com |
 
-En operación («retorno social de la inversión»), con enlace publicado.
+## 2. Problema y oportunidad
 
-## Datos leídos
+Una biblioteca invierte cada año en bases de datos, libros y revistas, pero convertir ese gasto y el uso de los recursos en una valoración del retorno que recibe la institución no es una tarea trivial.
 
-- **7** años (2020–2026)
-- **97** filas en la tabla en pesos
-- **0** cálculos de retorno vistos (no encontrado o no probado)
+La oportunidad es reunir costos y uso por recurso y por año en un tablero que permita decidir qué mantener y mostrar el valor social de la biblioteca.
 
-- Dos tablas de costos por año, en dos monedas, con años de 2020 a 2026; el contador de la tabla en pesos marca 97 filas.
-- Encabezados en pesos: 2020, 2021, 2022, 2023, 2024, 2025, 2026. En dólares: 2020, 2021, 2021, 2023, 2024, 2025, 2026: el tercero repite 2021 donde se esperaría 2022.
-- En las 12 primeras filas leídas de la columna 2021 (pesos): 7 repiten el mismo valor, 3 muestran otro valor y 2 muestran cero. No se leyeron las 97 filas y no se publican importes.
-- No se vio un cálculo de retorno en la página leída.
+El método de valoración y los supuestos no están documentados; figuran en la sección 9.
 
-## Ruta de documentación
+## 3. Solución e innovación
 
-| Paso | Estado | Detalle |
+El tablero es un informe de Looker Studio con una página principal y una pestaña «SROI». Muestra el histórico de uso por recurso de 2020 a 2026 y dos tablas de costos por año, en dos monedas, como base para estimar el retorno social de la inversión.
+
+**Qué lo diferencia**
+
+- Costos y uso en un mismo lugar, por recurso y por año.
+- Serie de siete años (2020 a 2026) en dos monedas.
+- Pensado para convertir datos de uso en decisiones y en evidencia del valor social de la biblioteca.
+
+**En una frase:** El Tablero SROI pone en un solo informe el costo y el uso de cada recurso, año por año, como base para valorar el retorno social de la inversión de la biblioteca.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## 4. Funcionamiento y soporte tecnológico
+
+Una persona autorizada abre el informe, consulta el histórico de uso y las tablas de costos, y las filtra por recurso y año para comparar inversión y uso.
+
+| Componente | Función | Soporte |
 | --- | --- | --- |
-| 1 · El antes | ◌ Sin línea base | Por documentar: Cómo se valoraba el uso de los recursos |
-| 2 · Lo que existe hoy | ● Visto | Costos por recurso y año, en dos monedas |
-| 3 · El después | ◌ Por validar | Sin comparación antes/después |
-| 4 · La evidencia | ● Visto | Acceso: abierta |
+| Histórico de uso por recurso | Uso de 2020 a 2026. | Informe de Looker Studio. |
+| Tabla de costos en pesos | Costo por recurso y año; el contador marca 97 filas. | Informe de Looker Studio. |
+| Tabla de costos en dólares | Costo por recurso y año en otra moneda. | Informe de Looker Studio. |
+| Pestaña «SROI» | Prevista para el cálculo del retorno. | No revisada. |
+
+## 5. Resultados y cifras disponibles
+
+| Dato | Valor | Fecha y fuente | Cómo leerlo |
+| --- | --- | --- | --- |
+| Años cubiertos | 7 | 3 de diciembre de 2026. Informe público. | 2020 a 2026. |
+| Filas en la tabla en pesos | 97 | 3 de diciembre de 2026. | Contador de la tabla; no se leyeron todas. |
+| Cálculos de retorno vistos | 0 | 3 de diciembre de 2026. | No se vio un cálculo en la página leída. |
+| Estado en el panel | En operación | 9 de octubre de 2026. Panel de seguimiento de la biblioteca. | Con enlace publicado. |
+
+No se publican importes. En la lectura se observaron valores repetidos en la columna de 2021 y un encabezado de año duplicado en la tabla en dólares; se listan en la sección 9. Un tablero de costos no es todavía un cálculo de retorno.
+
+## 6. Impacto en estudiantes, docentes y gestión
+
+| Grupo | Impacto esperado | Evidencia hasta hoy |
+| --- | --- | --- |
+| Estudiantes | Indirecto: decisiones de suscripción mejor informadas. | Ninguna medición. |
+| Docentes | Indirecto: continuidad de los recursos más usados en su área. | Ninguna medición. |
+| Gestión | Comparar costo y uso por recurso para decidir renovaciones y justificar la inversión. | Informe con siete años de costos y uso; sin cálculo de retorno. |
+
+El impacto en gestión es una expectativa de diseño. Se confirmará cuando exista un método de retorno documentado y decisiones tomadas con él.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Cómo se construyó (técnico)
+## 7. Implementación, dificultades y continuidad
 
-Solo lo que registran las fuentes; no se infiere nada.
+| Hito | Fecha | Estado |
+| --- | --- | --- |
+| Registro en el panel de seguimiento | 9 de octubre de 2026 | En operación, con enlace publicado. |
+| Lectura del informe público | 3 de diciembre de 2026 | Realizada. |
 
-- ● Un informe de Looker Studio, abierto públicamente sin iniciar sesión el 3 de diciembre de 2026, titulado como una vista de costo-beneficio de recursos de biblioteca, con una página principal y una pestaña de menú llamada «SROI».
-- ● Muestra el histórico de uso por recurso de 2020 a 2026 y dos tablas de costos por año en dos monedas.
-- ● Existen dos ID de informe distintos: el enlazado por el hub original y el enviado para esta revisión; se documentan como referencias separadas.
-- ◌ No se vio un cálculo de retorno social (método, supuestos, razón costo-beneficio) en la página leída; la pestaña «SROI» no se revisó.
+**Dificultades**
 
-**Aún sin documentar, por confirmar con quien lo gestiona:**
+- No se vio el cálculo de retorno ni su método.
+- Existen dos identificadores de informe distintos; no se sabe cuál es el vigente.
+- Valores repetidos y un encabezado de año duplicado por validar.
 
-- ◌ La fuente de datos del informe y quién lo mantiene
-- ◌ El método SROI, los supuestos y el periodo
+**Continuidad**
+
+- Próximos pasos: documentar método, supuestos y periodo del SROI; corregir los valores repetidos y el encabezado; definir la fuente de datos y quién lo mantiene.
+- Sostenibilidad: automatizar la actualización anual de costos y uso.
+- Ampliación: sumar indicadores de valor social y comparación entre recursos.
+- Réplica: la estructura de costos y uso por recurso puede reutilizarse en otras bibliotecas.
+
+## 8. Evidencias para la postulación
+
+| Cód. | Evidencia | Qué respalda | Acceso |
+| --- | --- | --- | --- |
+| E01 | Informe público de Looker Studio, abierto el 3 de diciembre de 2026. | Costos por recurso y año en dos monedas. | Público. |
+|  | Registro del panel de seguimiento, 9 de octubre de 2026. | Estado de la iniciativa. | Interno. |
+
+## 9. Datos pendientes de validación
+
+- Fuente de datos del informe y responsable de su mantenimiento.
+- Método SROI, supuestos y periodo; revisión de la pestaña «SROI».
+- Validación de los valores repetidos y del encabezado de año duplicado.
+- Cuál de los dos identificadores de informe es el vigente.
+- Código de la ficha, fecha de inicio, responsables, presupuesto y métricas de finalización.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Qué se vio, qué se declara y qué falta
+## 10. Narrativa de innovación para WURI
 
-**● Visto**
+Las bibliotecas suelen saber cuánto cuestan sus recursos, pero rara vez muestran qué retorno devuelven a la institución. El Tablero SROI es el primer paso: poner costo y uso por recurso, año por año, en un mismo informe.
 
-- Costos por recurso y año, en dos monedas
+La innovación está en orientar el tablero hacia el retorno social de la inversión, no solo hacia el gasto, para que la biblioteca pueda justificar sus decisiones con datos.
 
-**◌ Por validar**
-
-- Cálculo del retorno: método, periodo y supuestos
-- Validar los valores repetidos y el encabezado duplicado
-- Cuál de dos referencias del informe es la vigente
+Hoy el tablero está en operación con siete años de costos y uso. El cálculo de retorno aún no se ha visto ni documentado, y la ficha lo declara abiertamente.
 
 ---
 
-Existir un servicio, un enlace o un formulario no se toma como prueba de resultados. Los conteos describen lo leído, no impacto.
+Todo lo que figura arriba procede de la ficha técnica vigente; lo marcado como pendiente no está verificado.
